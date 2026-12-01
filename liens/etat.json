@@ -1,8 +1,8 @@
 {
- "le": "2026-11-16T20:35:33+00:00",
- "total": 58,
+ "le": "2026-12-01T06:48:23+00:00",
+ "total": 103,
  "ok": 4,
- "ok_non_verifie": 54,
+ "ok_non_verifie": 99,
  "hs": 0,
  "liens": [
   {
@@ -96,21 +96,231 @@
   {
    "etat": "ok_non_verifie",
    "code": 403,
-   "final": "https://www.leroymerlin.fr/produits/lot-de-10-bacs-de-rangement-plastique-30l-empilables-noir-69982661.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
-   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
-   "id": "bacs-rangement-30l",
-   "nom": "📦 Bacs de rangement empilables",
-   "url": "https://www.leroymerlin.fr/produits/lot-de-10-bacs-de-rangement-plastique-30l-empilables-noir-69982661.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
-   "page": "index.html"
-  },
-  {
-   "etat": "ok_non_verifie",
-   "code": 403,
    "final": "https://www.leroymerlin.fr/produits/lot-de-3-malles-sundis-noir-rouge-75l-h-34-x-l-39-5-x-p-77-7-cm-96896847.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
    "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
    "id": "malles-sundis",
    "nom": "🧳 Malles à roulettes",
    "url": "https://www.leroymerlin.fr/produits/lot-de-3-malles-sundis-noir-rouge-75l-h-34-x-l-39-5-x-p-77-7-cm-96896847.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/boite-a-clip-clip-n-store-sundis-17l-l-29-x-p-38-x-h-22-cm-72920393.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "boite-clip-17l",
+   "nom": "📦 Boîte à clips 17 L",
+   "url": "https://www.leroymerlin.fr/produits/boite-a-clip-clip-n-store-sundis-17l-l-29-x-p-38-x-h-22-cm-72920393.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/bac-de-manutention-noir-26l-h-26-x-l-43-x-p-34-cm-92110184.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "bac-manutention-26l",
+   "nom": "🗃️ Bac de rangement noir 26 L",
+   "url": "https://www.leroymerlin.fr/produits/bac-de-manutention-noir-26l-h-26-x-l-43-x-p-34-cm-92110184.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/lot-de-3-bacs-sundis-polypropylene-transparent-50-l-l-57-7-x-h-31-x-p-38-cm-85585085.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "lot-bacs-sundis-50l",
+   "nom": "📦 Lot de 3 bacs transparents 50 L",
+   "url": "https://www.leroymerlin.fr/produits/lot-de-3-bacs-sundis-polypropylene-transparent-50-l-l-57-7-x-h-31-x-p-38-cm-85585085.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/kit-etagere-acier-gris-enduit-de-resine-epoxy-spaceo-5-tablettes-l-100xh-196xp-50-85061893.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "etagere-spaceo",
+   "nom": "🗄️ Étagère acier 5 tablettes",
+   "url": "https://www.leroymerlin.fr/produits/kit-etagere-acier-gris-enduit-de-resine-epoxy-spaceo-5-tablettes-l-100xh-196xp-50-85061893.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/support-tv-orientable-inclinable-32-60-lexman-90023273.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "support-tv",
+   "nom": "📺 Support TV orientable",
+   "url": "https://www.leroymerlin.fr/produits/support-tv-orientable-inclinable-32-60-lexman-90023273.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/boite-recyclee-spaceo-vert-transparent-23l-h-23-x-l-45-x-p-34-cm-92110183.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "boite-spaceo-23l",
+   "nom": "📦 Boîte recyclée 23 L",
+   "url": "https://www.leroymerlin.fr/produits/boite-recyclee-spaceo-vert-transparent-23l-h-23-x-l-45-x-p-34-cm-92110183.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/lot-de-6-boites-plastique-transparent-sundis-6l-l-35-5-x-p-20-5-x-h-12-cm-89337243.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "boites-sundis-6l",
+   "nom": "🗂️ Lot de 6 boîtes transparentes 6 L",
+   "url": "https://www.leroymerlin.fr/produits/lot-de-6-boites-plastique-transparent-sundis-6l-l-35-5-x-p-20-5-x-h-12-cm-89337243.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/4-roues-pivotante-sur-plaque-diam-50-mm-avec-frein-82629525.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "roues-50mm-frein",
+   "nom": "🛞 Roulettes pivotantes avec frein",
+   "url": "https://www.leroymerlin.fr/produits/4-roues-pivotante-sur-plaque-diam-50-mm-avec-frein-82629525.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/fermoir-a-levier-acier-hettich-l-70-x-l-21-mm-70207172.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "fermoir-hettich",
+   "nom": "🔗 Fermoir à levier",
+   "url": "https://www.leroymerlin.fr/produits/fermoir-a-levier-acier-hettich-l-70-x-l-21-mm-70207172.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/dalle-anti-vibration-nps-noir-ep-8-x-l-600-x-l-600-mm-93836204.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "dalle-anti-vibration",
+   "nom": "🧱 Dalle anti-vibration",
+   "url": "https://www.leroymerlin.fr/produits/dalle-anti-vibration-nps-noir-ep-8-x-l-600-x-l-600-mm-93836204.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/4-poignees-de-meuble-sasha-ines-zamak-noir-peint-entraxe-96-mm-90496576.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "poignees-sasha",
+   "nom": "⚫ Poignées noires (entraxe 96 mm)",
+   "url": "https://www.leroymerlin.fr/produits/4-poignees-de-meuble-sasha-ines-zamak-noir-peint-entraxe-96-mm-90496576.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/vernis-pour-bois-exterieur-syntilor-incolore-mat-0-75-l-67748065.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "vernis-syntilor",
+   "nom": "🪵 Vernis bois incolore mat",
+   "url": "https://www.leroymerlin.fr/produits/vernis-pour-bois-exterieur-syntilor-incolore-mat-0-75-l-67748065.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/kit-ruban-led-cob-cutflexi-l-10-m-blanc-neutre-4000-kelvins-1000-lumens-metre-inspire-87978085.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "ruban-led-cob",
+   "nom": "💡 Ruban LED COB 10 m",
+   "url": "https://www.leroymerlin.fr/produits/kit-ruban-led-cob-cutflexi-l-10-m-blanc-neutre-4000-kelvins-1000-lumens-metre-inspire-87978085.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/telecommande-pour-ruban-led-cutflexi-4000-kelvins-ou-albo-inspire-87978159.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "telecommande-ruban-led",
+   "nom": "🎛️ Télécommande ruban LED",
+   "url": "https://www.leroymerlin.fr/produits/telecommande-pour-ruban-led-cutflexi-4000-kelvins-ou-albo-inspire-87978159.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/lampe-de-bureau-e27-arquitecto-fer-noir-h-60cm-inspire-84756111.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "lampe-arquitecto",
+   "nom": "🔦 Lampe d'architecte noire",
+   "url": "https://www.leroymerlin.fr/produits/lampe-de-bureau-e27-arquitecto-fer-noir-h-60cm-inspire-84756111.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/ampoule-led-decorative-edison-e27-1521lm-100w-blanc-chaud-xanlite-84751947.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "ampoule-edison",
+   "nom": "💡 Ampoule Edison ambrée",
+   "url": "https://www.leroymerlin.fr/produits/ampoule-led-decorative-edison-e27-1521lm-100w-blanc-chaud-xanlite-84751947.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/ampoule-led-decorative-globe-125mm-e27-1521lm-blanc-tres-chaud-xanlite-84751944.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "ampoule-globe",
+   "nom": "🔆 Ampoule globe ambrée",
+   "url": "https://www.leroymerlin.fr/produits/ampoule-led-decorative-globe-125mm-e27-1521lm-blanc-tres-chaud-xanlite-84751944.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/cable-torsade-tibelec-beige-3-m-98229187.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "cable-torsade",
+   "nom": "🧶 Câble textile torsadé",
+   "url": "https://www.leroymerlin.fr/produits/cable-torsade-tibelec-beige-3-m-98229187.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/douille-e27-filetage-plastique-noir-hbf-44185960.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "douille-e27",
+   "nom": "🔌 Douille E27 noire",
+   "url": "https://www.leroymerlin.fr/produits/douille-e27-filetage-plastique-noir-hbf-44185960.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/fiche-electrique-male-2-poles-connexion-en-haut-6-a-noir-88253210.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "fiche-male",
+   "nom": "🔌 Fiche électrique mâle",
+   "url": "https://www.leroymerlin.fr/produits/fiche-electrique-male-2-poles-connexion-en-haut-6-a-noir-88253210.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/ampoule-led-decorative-globe-95mm-e27-1521lm-100w-blanc-tres-chaud-xanlite-84751948.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "ampoule-globe-95",
+   "nom": "🔆 Ampoule globe 95 mm ambrée",
+   "url": "https://www.leroymerlin.fr/produits/ampoule-led-decorative-globe-95mm-e27-1521lm-100w-blanc-tres-chaud-xanlite-84751948.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/ampoule-led-decorative-edison-e27-140lm-25w-blanc-tres-chaud-nordlux-83605628.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "ampoule-edison-nordlux",
+   "nom": "🕯️ Ampoule Edison douce 25 W",
+   "url": "https://www.leroymerlin.fr/produits/ampoule-led-decorative-edison-e27-140lm-25w-blanc-tres-chaud-nordlux-83605628.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
    "page": "index.html"
   },
   {
@@ -135,11 +345,11 @@
   {
    "etat": "ok_non_verifie",
    "code": 403,
-   "final": "https://www.leroymerlin.fr/produits/joint-de-carrelage-5kg-keracolor-ff-mapei-145-terre-de-sienne-82374307.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "final": "https://www.manomano.fr/p/mortier-de-jointoiement-mapei-ultracolor-plus-100-sac-de-2kg-50069337?model_id=72384258&sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1796107699_d57df14485feed8aa6226b97a30aade8&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
    "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
    "id": "joints-terracotta",
    "nom": "🟤 Joint de carrelage terracotta",
-   "url": "https://www.leroymerlin.fr/produits/joint-de-carrelage-5kg-keracolor-ff-mapei-145-terre-de-sienne-82374307.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "url": "https://www.awin1.com/cread.php?awinmid=17547&awinaffid=3130302&campaign=&clickref=joints-terracotta&clickref2=&clickref3=&clickref4=&clickref5=&clickref6=&ued=https%3A%2F%2Fwww.manomano.fr%2Fp%2Fmortier-de-jointoiement-mapei-ultracolor-plus-100-sac-de-2kg-50069337%3Fmodel_id%3D72384258&platform=pl",
    "page": "index.html"
   },
   {
@@ -220,6 +430,46 @@
    "id": "robinet-lavabo-remix",
    "nom": "🚰 Robinet de lavabo",
    "url": "https://www.leroymerlin.fr/produits/robinet-de-lavabo-chrome-m-remix-sensea-88737174.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.manomano.fr/p/sikaseal-180-mastic-joints-salle-de-bain-gachette-200-ml-couleur-transparent-66513144?product_id=222372993&sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1796107700_2044ce5c74c5726d69c39af280b572cb&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "mastic-sikaseal-180-gachette",
+   "nom": "🧴 Silicone salle de bain à gâchette",
+   "url": "https://www.awin1.com/cread.php?awinmid=17547&awinaffid=3130302&campaign=&clickref=mastic-sikaseal-180-gachette&clickref2=&clickref3=&clickref4=&clickref5=&clickref6=&ued=https%3A%2F%2Fwww.manomano.fr%2Fp%2Fsikaseal-180-mastic-joints-salle-de-bain-gachette-200-ml-couleur-transparent-66513144%3Fproduct_id%3D222372993&platform=pl",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/bonde-clic-clac-avec-trop-plein-pour-lavabo-chrome-diam-66-mm-equation-91664568.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "bonde-clic-clac",
+   "nom": "🚿 Bonde de lavabo clic-clac",
+   "url": "https://www.leroymerlin.fr/produits/bonde-clic-clac-avec-trop-plein-pour-lavabo-chrome-diam-66-mm-equation-91664568.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/siphon-pour-lavabo-recycle-f1-1-4-et-1-1-2-d32mm-et-d40mm-valentin-96911743.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "siphon-lavabo",
+   "nom": "🔧 Siphon de lavabo",
+   "url": "https://www.leroymerlin.fr/produits/siphon-pour-lavabo-recycle-f1-1-4-et-1-1-2-d32mm-et-d40mm-valentin-96911743.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/kit-impermeabilisation-mur-sol-et-angle-axton-7kg-88318426.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "kit-impermeabilisation-axton",
+   "nom": "💧 Kit d'étanchéité douche",
+   "url": "https://www.leroymerlin.fr/produits/kit-impermeabilisation-mur-sol-et-angle-axton-7kg-88318426.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
    "page": "index.html"
   },
   {
@@ -365,11 +615,11 @@
   {
    "etat": "ok_non_verifie",
    "code": 403,
-   "final": "https://www.leroymerlin.fr/produits/antirouille-biosource-incolore-owatrol-rustol-owatrol-92-biosource-1-litre-71428070.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "final": "https://www.manomano.fr/p/antirouille-biosource-incolore-owatrol-rustol-owatrol-92-biosource-1-litre-88267098?sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1796107701_caa8c4c329d626c60eb2742ccfba8485&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
    "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
    "id": "rustol-92-biosource",
    "nom": "🛡️ Stop rouille incolore",
-   "url": "https://www.leroymerlin.fr/produits/antirouille-biosource-incolore-owatrol-rustol-owatrol-92-biosource-1-litre-71428070.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "url": "https://www.awin1.com/cread.php?awinmid=17547&awinaffid=3130302&campaign=&clickref=rustol-92-biosource&clickref2=&clickref3=&clickref4=&clickref5=&clickref6=&ued=https%3A%2F%2Fwww.manomano.fr%2Fp%2Fantirouille-biosource-incolore-owatrol-rustol-owatrol-92-biosource-1-litre-88267098&platform=pl",
    "page": "index.html"
   },
   {
@@ -404,11 +654,91 @@
   {
    "etat": "ok_non_verifie",
    "code": 403,
-   "final": "https://www.manomano.fr/p/xs01-m-detecteur-de-fumee-intelligent-interconnecte-88071136?model_id=93654768&sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1794861331_bc7bcff5ee3cadf5d5c76a544a308f7f&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
+   "final": "https://www.manomano.fr/p/xs01-m-detecteur-de-fumee-intelligent-interconnecte-88071136?model_id=93654768&sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1796107702_4a5bbe29ac03e9d70092323d518ea4a3&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
    "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
    "id": "detecteur-fumee-xsense",
    "nom": "🔥📲 Détecteurs de fumée connectés",
    "url": "https://tidd.ly/4zWuc44",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/primaire-accrochage-sol-tous-supports-prb-12-l-82338775.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "primaire-prb",
+   "nom": "🧴 Primaire d'accrochage sol",
+   "url": "https://www.leroymerlin.fr/produits/primaire-accrochage-sol-tous-supports-prb-12-l-82338775.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/ragreage-sol-autolissant-fibre-int-ext-prb-25-kg-66876173.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "ragreage-prb",
+   "nom": "🪣 Ragréage autolissant fibré",
+   "url": "https://www.leroymerlin.fr/produits/ragreage-sol-autolissant-fibre-int-ext-prb-25-kg-66876173.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/rouleau-debulleur-beton-mondelin-23-cm-82159759.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "rouleau-debulleur",
+   "nom": "🦔 Rouleau débulleur",
+   "url": "https://www.leroymerlin.fr/produits/rouleau-debulleur-beton-mondelin-23-cm-82159759.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/perche-peinture-112-200-cm-acier-82841004.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "perche-peinture",
+   "nom": "📏 Perche télescopique",
+   "url": "https://www.leroymerlin.fr/produits/perche-peinture-112-200-cm-acier-82841004.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/kit-de-peinture-pour-peindre-une-surface-lisse-180mm-92079452.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "kit-peinture-lisse",
+   "nom": "🖌️ Kit rouleau et bac",
+   "url": "https://www.leroymerlin.fr/produits/kit-de-peinture-pour-peindre-une-surface-lisse-180mm-92079452.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/seau-doseur-plastique-16-6l-ocai-sans-couvercle-395-87064319.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "seau-doseur",
+   "nom": "🪣 Seau doseur gradué",
+   "url": "https://www.leroymerlin.fr/produits/seau-doseur-plastique-16-6l-ocai-sans-couvercle-395-87064319.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/couvercle-pour-seau-plastique-16-6l-ocai-0395co-87064312.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "couvercle-seau",
+   "nom": "🧢 Couvercle de seau",
+   "url": "https://www.leroymerlin.fr/produits/couvercle-pour-seau-plastique-16-6l-ocai-0395co-87064312.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/boite-aux-lettres-compacte-1-porte-exterieur-renz-essentiel-acier-gris-brillant-85635375.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "boite-aux-lettres",
+   "nom": "📬 Boîte aux lettres",
+   "url": "https://www.leroymerlin.fr/produits/boite-aux-lettres-compacte-1-porte-exterieur-renz-essentiel-acier-gris-brillant-85635375.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
    "page": "index.html"
   },
   {
@@ -434,6 +764,16 @@
   {
    "etat": "ok_non_verifie",
    "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/lampe-frontale-rechargeable-150-lumens-lexman-96417729.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "lampe-frontale-lexman",
+   "nom": "🔦 Lampe frontale rechargeable",
+   "url": "https://www.leroymerlin.fr/produits/lampe-frontale-rechargeable-150-lumens-lexman-96417729.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "outils.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
    "final": "https://www.leroymerlin.fr/produits/pistolet-a-cartouche-sans-fil-pvc-rglu18-ryobi-89508841.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
    "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
    "id": "pistolet-colle-ryobi",
@@ -444,7 +784,7 @@
   {
    "etat": "ok_non_verifie",
    "code": 403,
-   "final": "https://www.manomano.fr/p/pistolet-cartouche-ryobi-rcg18-0-18v-oneplus-sans-batterie-ni-chargeur-62145454?model_id=65182413&sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1794861331_9b81a28bc5aa37d824c0b9f6470dca06&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
+   "final": "https://www.manomano.fr/p/pistolet-cartouche-ryobi-rcg18-0-18v-oneplus-sans-batterie-ni-chargeur-62145454?model_id=65182413&sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1796107702_b0d1a7c4af5430733bde146308e03273&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
    "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
    "id": "pistolet-mastic-ryobi",
    "nom": "🔫 Pistolet à mastic sans fil",
@@ -464,11 +804,41 @@
   {
    "etat": "ok_non_verifie",
    "code": 403,
-   "final": "https://www.manomano.fr/p/laser-vert-360-ryobi-25m-de-porte-rb360gll-52000564?sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1794861331_d692d06614c889dbca1fc697153f4de8&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
+   "final": "https://www.manomano.fr/p/laser-vert-360-ryobi-25m-de-porte-rb360gll-52000564?sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1796107702_ff316fafb086f30dd6e877be58adfac5&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
    "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
    "id": "laser-ryobi",
    "nom": "🟢 Laser vert 360°",
    "url": "https://www.awin1.com/cread.php?awinmid=17547&awinaffid=3130302&campaign=&clickref=laser-ryobi&clickref2=&clickref3=&clickref4=&clickref5=&clickref6=&ued=https%3A%2F%2Fwww.manomano.fr%2Fp%2Flaser-vert-360-ryobi-25m-de-porte-rb360gll-52000564&platform=pl",
+   "page": "outils.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/telemetre-laser-20m-dexter-90835584.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "telemetre-dexter",
+   "nom": "📐 Télémètre laser 20 m",
+   "url": "https://www.leroymerlin.fr/produits/telemetre-laser-20m-dexter-90835584.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "outils.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/equerre-multifonction-en-acier-wolfcraft-30-cm-66794553.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "equerre-wolfcraft",
+   "nom": "📐 Équerre multifonction",
+   "url": "https://www.leroymerlin.fr/produits/equerre-multifonction-en-acier-wolfcraft-30-cm-66794553.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "outils.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/compas-dexter-16-cm-89124077.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "compas-dexter",
+   "nom": "⭕ Compas de traçage",
+   "url": "https://www.leroymerlin.fr/produits/compas-dexter-16-cm-89124077.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
    "page": "outils.html"
   },
   {
@@ -484,11 +854,31 @@
   {
    "etat": "ok_non_verifie",
    "code": 403,
-   "final": "https://www.manomano.fr/p/ryobi-85421052?sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1794861332_407d75d0269d1b59e0a179cf499436a1&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
+   "final": "https://www.manomano.fr/p/ryobi-85421052?sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1796107702_2aa533e553264eee39081474298cb7ae&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
    "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
    "id": "visseuse-chocs-ryobi",
    "nom": "🔩 Visseuse à chocs sans fil",
    "url": "https://www.awin1.com/cread.php?awinmid=17547&awinaffid=3130302&campaign=&clickref=visseuse-chocs-ryobi&clickref2=&clickref3=&clickref4=&clickref5=&clickref6=&ued=https%3A%2F%2Fwww.manomano.fr%2Fp%2Fryobi-85421052&platform=pl",
+   "page": "outils.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/coffret-21-embouts-porte-embout-magnetique-dexter-96939445.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "coffret-embouts-dexter",
+   "nom": "🔩 Coffret 21 embouts",
+   "url": "https://www.leroymerlin.fr/produits/coffret-21-embouts-porte-embout-magnetique-dexter-96939445.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "outils.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/extension-flexible-245mm-tournevis-dexter-92241873.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "extension-flexible-dexter",
+   "nom": "🐍 Rallonge flexible pour embouts",
+   "url": "https://www.leroymerlin.fr/produits/extension-flexible-245mm-tournevis-dexter-92241873.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
    "page": "outils.html"
   },
   {
@@ -514,7 +904,7 @@
   {
    "etat": "ok_non_verifie",
    "code": 403,
-   "final": "https://www.manomano.fr/p/ryobi-meuleuse-dangle-600-w-115-mm-2583094?model_id=2583094&sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1794861332_4cf5e402c6561c58d34c4dc0100121b5&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
+   "final": "https://www.manomano.fr/p/ryobi-meuleuse-dangle-600-w-115-mm-2583094?model_id=2583094&sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1796107702_e3663d7dd9d1b96cf4e1d423d358ebd3&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
    "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
    "id": "meuleuse-ryobi",
    "nom": "⚙️ Meuleuse d'angle",
@@ -524,7 +914,17 @@
   {
    "etat": "ok_non_verifie",
    "code": 403,
-   "final": "https://www.manomano.fr/p/aspirateur-main-ryobi-rhv18-0-18v-one-plus-600ml-sans-batterie-ni-chargeur-62304899?product_id=79070529&sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1794861332_18ce38ed8b67bba660a468be0bb4e289&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
+   "final": "https://www.leroymerlin.fr/produits/boite-a-onglet-avec-scie-l-350-mm-dexter-95595181.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "boite-onglet-dexter",
+   "nom": "📐 Boîte à onglet avec scie",
+   "url": "https://www.leroymerlin.fr/produits/boite-a-onglet-avec-scie-l-350-mm-dexter-95595181.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "outils.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.manomano.fr/p/aspirateur-main-ryobi-rhv18-0-18v-one-plus-600ml-sans-batterie-ni-chargeur-62304899?product_id=79070529&sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1796107702_809d391ee74960fbb46f9368896bfdcc&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
    "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
    "id": "aspirateur-ryobi",
    "nom": "🧹 Aspirateur à main sans fil",
@@ -534,7 +934,7 @@
   {
    "etat": "ok_non_verifie",
    "code": 403,
-   "final": "https://www.manomano.fr/p/rc18150-250g-pack-chargeur-ultra-rapide-5a-2-batteries-lithium-18v-one-5ah-237839677?sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1794861332_8fc90fbc822814c4833374714eba8b90&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
+   "final": "https://www.manomano.fr/p/rc18150-250g-pack-chargeur-ultra-rapide-5a-2-batteries-lithium-18v-one-5ah-237839677?sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1796107703_aa3dc436e1bc60f24a6ba65343b422c7&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
    "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
    "id": "batteries-chargeur-ryobi",
    "nom": "🔌 Chargeur + 2 batteries 5 Ah",
@@ -554,11 +954,61 @@
   {
    "etat": "ok_non_verifie",
    "code": 403,
+   "final": "https://www.manomano.fr/p/respirateur-reutilisable-couverture-integrale-16-en-1-respirateur-a-vapeur-organique-pour-la-peinture-le-polissage-le-soudage-et-autres-protections-de-travail-74634911?sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1796107703_f543e2be912fb557eb2e817034ed7c8c&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "masque-respiratoire-integral",
+   "nom": "😷 Masque respiratoire intégral",
+   "url": "https://www.awin1.com/cread.php?awinmid=17547&awinaffid=3130302&campaign=&clickref=masque-respiratoire-integral&clickref2=&clickref3=&clickref4=&clickref5=&clickref6=&ued=https%3A%2F%2Fwww.manomano.fr%2Fp%2Frespirateur-reutilisable-couverture-integrale-16-en-1-respirateur-a-vapeur-organique-pour-la-peinture-le-polissage-le-soudage-et-autres-protections-de-travail-74634911&platform=pl",
+   "page": "outils.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
    "final": "https://www.leroymerlin.fr/produits/maillet-de-caoutchouc-blanc-0-555-kg-dexter-81968470.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
    "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
    "id": "maillet-caoutchouc",
    "nom": "🔨 Maillet en caoutchouc blanc",
    "url": "https://www.leroymerlin.fr/produits/maillet-de-caoutchouc-blanc-0-555-kg-dexter-81968470.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "outils.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/peigne-dexter-85505753.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "peigne-dexter",
+   "nom": "🪮 Peigne à colle 6 mm",
+   "url": "https://www.leroymerlin.fr/produits/peigne-dexter-85505753.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "outils.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/trepan-diamant-carrelage-wolfcraft-diam-18-mm-68576781.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "trepan-18",
+   "nom": "🕳️ Trépan carrelage Ø 18 mm",
+   "url": "https://www.leroymerlin.fr/produits/trepan-diamant-carrelage-wolfcraft-diam-18-mm-68576781.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "outils.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/trepan-diamant-carrelage-wolfcraft-diam-25-mm-68576795.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "trepan-25",
+   "nom": "🕳️ Trépan carrelage Ø 25 mm",
+   "url": "https://www.leroymerlin.fr/produits/trepan-diamant-carrelage-wolfcraft-diam-25-mm-68576795.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "outils.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/trepan-diamant-carrelage-wolfcraft-diam-35-mm-68576802.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "trepan-35",
+   "nom": "🕳️ Trépan carrelage Ø 35 mm",
+   "url": "https://www.leroymerlin.fr/produits/trepan-diamant-carrelage-wolfcraft-diam-35-mm-68576802.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
    "page": "outils.html"
   },
   {

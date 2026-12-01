@@ -27,4 +27,4 @@ Disallow: /images/produits/infos/
 Disallow: /test-nav.html
 Disallow: /test-go.html
 
-Sitemap: https://ozetsaruine.github.io/sitemap.xml
+Sitemap: https://ozetsaruine.com/sitemap.xml

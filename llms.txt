@@ -9,9 +9,9 @@
 
 ## Pages
 
-- [Qui est Oz ?](https://ozetsaruine.github.io/oz.html) : présentation, chiffres, collaborations avec les marques, questions fréquentes
-- [Projets du chantier](https://ozetsaruine.github.io/?site#projets) : les travaux de la RUIN'E, avec les matériaux et équipements utilisés
-- [Mes outils](https://ozetsaruine.github.io/outils.html) : les outils utilisés sur le chantier, par type de travaux
+- [Qui est Oz ?](https://ozetsaruine.com/oz.html) : présentation, chiffres, collaborations avec les marques, questions fréquentes
+- [Projets du chantier](https://ozetsaruine.com/?site#projets) : les travaux de la RUIN'E, avec les matériaux et équipements utilisés
+- [Mes outils](https://ozetsaruine.com/outils.html) : les outils utilisés sur le chantier, par type de travaux
 
 ## Réseaux
 

@@ -10,7 +10,7 @@
 <script>
 (function(){
   var q=new URLSearchParams(location.search),id=q.get("p")||"",src=q.get("s")||"",L=window.LIENS||{},e=L[id];
-  if(!e){location.replace("https://ozetsaruine.github.io/");return}   /* produit inconnu : le site */
+  if(!e){location.replace("https://ozetsaruine.com/");return}   /* produit inconnu : le site */
   var url=e.u,ua=navigator.userAgent||"";
   var app=/Instagram|FBAN|FBAV|FB_IAB/i.test(ua),android=/Android/i.test(ua),ios=/iPhone|iPad|iPod/i.test(ua);
   var ref=src||(app?(/Instagram/i.test(ua)?"instagram":"facebook"):(document.referrer||""));

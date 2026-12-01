@@ -1,5 +1,5 @@
 """Régénère go/liens.js : la table id -> lien affilié utilisée par les liens courts
-https://ozetsaruine.github.io/go/?p=<id>. Prend tous les liens affiliés du site
+https://ozetsaruine.com/go/?p=<id>. Prend tous les liens affiliés du site
 (PROJETS dans index.html, OUTILS dans outils.html) + go/extra.json (liens hors site)."""
 import json, re, os
 L = {}

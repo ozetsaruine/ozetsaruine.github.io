@@ -14,7 +14,7 @@
   "taille_ko": 31,
   "page": "https://www.leroymerlin.fr/produits/pistolet-a-peinture-haute-pression-wagner-hea-control-pro-250r-550w-79541924.html"
  },
- "_le": "2026-12-02T17:13:26+00:00",
+ "_le": "2026-12-02T17:17:09+00:00",
  "chaux-hydraulique-prb": {
   "ok": true,
   "taille_ko": 46,
@@ -863,5 +863,35 @@
   "ok": true,
   "taille_ko": 12,
   "page": "https://www.carrefour.fr/p/gnome-de-noel-h43-cm-carrefour-home-3617702915937"
+ },
+ "cmp-f-rouge": {
+  "ok": true,
+  "taille_ko": 12,
+  "page": "https://media.carrefour.fr/media/referential/media/b6333590bd2c4c0d9a261c326cfe12e3/p_540x540/3617703179970_0.jpg"
+ },
+ "cmp-f-vert": {
+  "ok": true,
+  "taille_ko": 13,
+  "page": "https://media.carrefour.fr/media/referential/media/e6b597ff42e545c7b8a7a5239d3b9b7a/p_540x540/3617703197202_0.jpg"
+ },
+ "cmp-f-marine": {
+  "ok": true,
+  "taille_ko": 11,
+  "page": "https://media.carrefour.fr/media/referential/media/28fe80eb06614ef6bbfc813f2b7a7f72/p_540x540/3617703179796_0.jpg"
+ },
+ "cmp-mc-rose": {
+  "ok": true,
+  "taille_ko": 40,
+  "page": "https://media.carrefour.fr/media/referential/media/1090560520df4bc0a4ff88908c7028c2/p_540x540/5060556719943_0.jpg"
+ },
+ "cmp-mc-marine": {
+  "ok": true,
+  "taille_ko": 25,
+  "page": "https://media.carrefour.fr/media/referential/media/d5a945541ceb4898b4843ce5383266a6/p_540x540/5060556719905_0.jpg"
+ },
+ "cmp-minnie": {
+  "ok": true,
+  "taille_ko": 13,
+  "page": "https://media.carrefour.fr/media/referential/media/f961c899dce946d39b7a84a59cb13df9/p_540x540/3617703115923_0.jpg"
  }
 }

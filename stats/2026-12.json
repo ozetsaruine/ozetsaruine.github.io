@@ -1,10 +1,35 @@
 {
  "jours": {
   "2026-12-01": {
-   "v": 0,
-   "p": 0,
-   "c": {},
-   "s": {}
+   "v": 20,
+   "p": 20,
+   "c": {
+    "item-plan-travail-chene": 1,
+    "autre-video-01": 1
+   },
+   "s": {
+    "Accès direct": 21,
+    "ig": 1,
+    "Facebook": 1
+   }
+  },
+  "2026-12-02": {
+   "v": 10,
+   "p": 10,
+   "c": {
+    "item-evier-multifonction": 1,
+    "nav-ios-tente": 1,
+    "autre-page-outils": 1,
+    "nav-ios-refuse": 1,
+    "item-plan-travail-chene": 1,
+    "item-robinet-cuisine-douchette": 1,
+    "item-radiateur-cuisine": 1
+   },
+   "s": {
+    "Accès direct": 3,
+    "Facebook": 3,
+    "Google": 1
+   }
   }
  }
 }

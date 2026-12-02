@@ -14,7 +14,7 @@
   "taille_ko": 31,
   "page": "https://www.leroymerlin.fr/produits/pistolet-a-peinture-haute-pression-wagner-hea-control-pro-250r-550w-79541924.html"
  },
- "_le": "2026-12-02T13:51:32+00:00",
+ "_le": "2026-12-02T14:11:44+00:00",
  "chaux-hydraulique-prb": {
   "ok": true,
   "taille_ko": 46,
@@ -628,5 +628,20 @@
   "ok": true,
   "taille_ko": 20,
   "page": "https://www.carrefour.fr/p/suspension-clochettes-metal-rouge-ou-blanc-avec-motif-feuille-coloris-aleatoire-carrefour-home-3617702746449"
+ },
+ "noel-lego-pain-epices": {
+  "ok": true,
+  "taille_ko": 51,
+  "page": "https://www.cultura.com/p-legor-40809-la-maison-en-pain-d-epices-festiv-lego-13045049.html"
+ },
+ "noel-kit-pain-epices": {
+  "ok": true,
+  "taille_ko": 21,
+  "page": "https://www.cultura.com/p-kit-maison-pain-d-epices-emporte-pieces-et-ingredients-12698029.html"
+ },
+ "noel-canon-zoemini-2": {
+  "ok": true,
+  "taille_ko": 6,
+  "page": "https://www.darty.com/nav/achat/informatique/imprimante-imprimante/imprimante_photo/canon_zoemini_2_rose_dore.html"
  }
 }

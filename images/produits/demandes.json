@@ -831,5 +831,47 @@
   "url": "https://www.carrefour.fr/p/bougies-led-blanche-carrefour-home-3560238556948",
   "image": "https://media.carrefour.fr/medias/d33d21b2613434e9b6ef83ad7ab3b1bb/p_540x540/3560238556948-0.jpg",
   "page": "https://www.carrefour.fr/p/bougies-led-blanche-carrefour-home-3560238556948"
+ },
+ {
+  "id": "cmp-mdm-mug",
+  "url": "https://www.maisonsdumonde.com/FR/fr/p/mug-renne-en-gres-marron-blanc-et-rouge-244617.htm",
+  "image": "https://medias.maisonsdumonde.com/image/upload/ar_1:1,c_fill,f_auto,q_auto,w_425/v1/img/mug-renne-en-gres-marron-blanc-et-rouge-1000-4-11-244617_1.jpg",
+  "page": "https://www.maisonsdumonde.com/FR/fr/p/mug-renne-en-gres-marron-blanc-et-rouge-244617.htm"
+ },
+ {
+  "id": "cmp-mdm-chaussette",
+  "url": "https://www.maisonsdumonde.com/FR/fr/p/chaussette-de-noel-motifs-tartan-rouge-et-vert-237155.htm",
+  "image": "https://medias.maisonsdumonde.com/image/upload/ar_1:1,c_fill,f_auto,q_auto,w_425/v1/img/chaussette-de-noel-motifs-tartan-rouge-et-vert-1000-5-11-237155_1.jpg",
+  "page": "https://www.maisonsdumonde.com/FR/fr/p/chaussette-de-noel-motifs-tartan-rouge-et-vert-237155.htm"
+ },
+ {
+  "id": "cmp-mdm-flocon",
+  "url": "https://www.maisonsdumonde.com/FR/fr/p/suspension-flocon-blanc-et-marron-noel-208443.htm",
+  "image": "https://medias.maisonsdumonde.com/image/upload/ar_1:1,c_fill,f_auto,q_auto,w_425/v1/img/suspension-flocon-blanc-et-marron-1000-6-40-208443_1.jpg",
+  "page": "https://www.maisonsdumonde.com/FR/fr/p/suspension-flocon-blanc-et-marron-noel-208443.htm"
+ },
+ {
+  "id": "cmp-mdm-papier",
+  "url": "https://www.maisonsdumonde.com/FR/fr/p/papier-cadeau-de-noel-motif-tartan-rouge-vert-et-dore-l200-traditional-christmas-245720.htm",
+  "image": "https://medias.maisonsdumonde.com/image/upload/ar_1:1,c_fill,f_auto,q_auto,w_425/v1/img/papier-cadeau-de-noel-motif-tartan-rouge-vert-et-dore-l200-1000-2-7-245720_1.jpg",
+  "page": "https://www.maisonsdumonde.com/FR/fr/p/papier-cadeau-de-noel-motif-tartan-rouge-vert-et-dore-l200-traditional-christmas-245720.htm"
+ },
+ {
+  "id": "cmp-mono-mug",
+  "url": "https://www.monoprix.fr/p/maison/tasses-mugs/mug-avec-pere-noel-50cl-6943748.html",
+  "image": "https://media.monoprix.fr/assets/images/fashion/3614915426779/1/1900x1900.jpg?id=6aebbde415010b8427c43fc3&twic=v1/resize=750",
+  "page": "https://www.monoprix.fr/p/maison/tasses-mugs/mug-avec-pere-noel-50cl-6943748.html"
+ },
+ {
+  "id": "cmp-mono-chaussette",
+  "url": "https://www.monoprix.fr/p/chaussette-de-noel-a-suspendre----modele-aleatoire---37-cm-6639487.html",
+  "image": "https://media.monoprix.fr/assets/images/fashion/3614913530829/0/1900x1900.jpg?id=656435ab97cad90a135fb457",
+  "page": "https://www.monoprix.fr/p/chaussette-de-noel-a-suspendre----modele-aleatoire---37-cm-6639487.html"
+ },
+ {
+  "id": "cmp-carr-flocon",
+  "url": "https://www.carrefour.fr/p/2-flocons-de-neige-3d-en-bois-pour-sapin-de-noel-4006166797767",
+  "image": "https://media.carrefour.fr/medias/b37e9ab18bb0468291b2986fde40b29a/p_1500x1500/89d3dc6c19494c82a55b4532f2b1a57b_image.jpg",
+  "page": "https://www.carrefour.fr/p/2-flocons-de-neige-3d-en-bois-pour-sapin-de-noel-4006166797767"
  }
 ]

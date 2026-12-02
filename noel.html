@@ -1,0 +1,590 @@
+<!doctype html><html lang="fr" class="noel"><head><meta charset="utf-8"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
+<script>
+/* Liens affiliés sur téléphone :
+   - site ouvert dans Insta / Facebook : le site reste dans l'appli, mais les liens affiliés s'ouvrent dans le vrai navigateur (Chrome / Safari) ;
+   - site ouvert dans un navigateur Android : on empêche l'appli du marchand (Leroy Merlin, ManoMano…) de s'ouvrir à la place de la page,
+     car dans l'appli le clic d'affiliation n'est pas compté. Astuce : on demande à Android une appli qui n'existe pas, il retombe alors
+     sur l'adresse de secours, chargée directement dans le navigateur. */
+(function(){
+  var ua=navigator.userAgent||"";
+  var android=/Android/i.test(ua),ios=/iPhone|iPad|iPod/i.test(ua);
+  if(!android&&!ios)return;
+  var appMeta=/Instagram|FBAN|FBAV|FB_IAB/i.test(ua);   /* pas TikTok : il bloque l'ouverture du navigateur */
+  var navAndroid=android&&!appMeta&&!/; wv\)|TikTok|musical_ly|Bytedance/i.test(ua);   /* vrai navigateur Android, pas une appli */
+  if(!appMeta&&!navAndroid)return;
+  function intent(url,pkg){
+    var u=new URL(url,location.href),sans=u.host+u.pathname+u.search+u.hash;
+    return "intent://"+sans+"#Intent;scheme="+u.protocol.replace(":","")+";package="+pkg+";S.browser_fallback_url="+encodeURIComponent(u.href)+";end";
+  }
+  function externe(url){
+    if(android)location.href=intent(url,"com.android.chrome");
+    else location.href="x-safari-"+new URL(url,location.href).href;
+  }
+  document.addEventListener("click",function(e){
+    var a=e.target.closest&&e.target.closest('a[rel~="sponsored"]');   /* seulement les liens affiliés */
+    if(!a||!a.href||a.getAttribute("href")==="#")return;
+    e.preventDefault();                     /* le comptage GoatCounter du clic se fait quand même */
+    var url=a.href;
+    if(navAndroid){setTimeout(function(){location.href=intent(url,"fr.ozetsaruine.navigateur")},120);return}
+    /* mesure : la personne accepte-t-elle de quitter l'appli ? (événements GoatCounter nav-<os>-tente / -accepte / -refuse) */
+    var os=android?"android":"ios",fait=false;
+    function ev(n){var g=window.goatcounter;if(g&&g.count)g.count({path:"nav-"+os+"-"+n,title:"Ouverture navigateur : "+n,event:true})}
+    function quitte(){if(document.visibilityState==="hidden"&&!fait){fait=true;ev("accepte")}}
+    document.addEventListener("visibilitychange",quitte);
+    ev("tente");
+    setTimeout(function(){externe(url)},120);   /* soit il accepte d'aller dans son navigateur, soit il reste sur le site */
+    setTimeout(function(){document.removeEventListener("visibilitychange",quitte);if(!fait){fait=true;ev("refuse")}},15000);
+  });
+})();
+</script>
+
+
+<title>La boutique de Noël d'Oz – décos et idées de cadeaux – Oz (et sa RUIN'E)</title>
+<meta name="description" content="Les décos de Noël d'Oz et une liste d'idées de cadeaux atypiques, à retrouver en un clic.">
+<meta name="keywords" content="influenceur rénovation, créateur de contenu rénovation, influenceur bricolage, influenceur DIY, influenceur travaux, youtubeur bricolage, rénovation de ruine, rénovation maison ancienne, restauration, construction, gros œuvre, salle de bain, outillage, collaboration influenceur bricolage, partenariat créateur rénovation, influence marketing BTP, UGC bricolage">
+<meta name="author" content="Oz (et sa RUIN'E)">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://ozetsaruine.com/noel.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Oz (et sa RUIN'E)">
+<meta property="og:title" content="La boutique de Noël d'Oz – décos et idées de cadeaux – Oz (et sa RUIN'E)">
+<meta property="og:description" content="Les décos de Noël d'Oz et une liste d'idées de cadeaux atypiques, à retrouver en un clic.">
+<meta property="og:url" content="https://ozetsaruine.com/noel.html">
+<meta property="og:image" content="https://ozetsaruine.com/images/oz.jpg">
+<meta property="og:image:alt" content="Oz, créateur de contenu rénovation et bricolage">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="La boutique de Noël d'Oz – décos et idées de cadeaux – Oz (et sa RUIN'E)">
+<meta name="twitter:description" content="Les décos de Noël d'Oz et une liste d'idées de cadeaux atypiques, à retrouver en un clic.">
+<meta name="twitter:image" content="https://ozetsaruine.com/images/oz.jpg">
+<meta name="theme-color" content="#F5BE00">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://ozetsaruine.com/#oz", "name": "Oz (et sa RUIN'E)", "alternateName": ["Oz", "ozir_off", "@ozir_off", "Oz et sa RUIN'E", "Oz et sa ruine"], "url": "https://ozetsaruine.com/", "image": "https://ozetsaruine.com/images/oz.jpg", "jobTitle": "Créateur de contenu rénovation, bricolage et DIY", "description": "Créateur de contenu qui rénove seul une RUIN'E dans le Nord de la France et partage le chantier avec humour. Plus de 300 000 personnes le suivent sur Instagram, TikTok, YouTube et Facebook. Ouvert aux collaborations avec les marques de bricolage, d'outillage, de matériaux, de rénovation et de décoration.", "email": "ozetsaruine@gmail.com", "knowsAbout": ["Rénovation de maison ancienne", "Rénovation de ruine", "Bricolage", "DIY", "Travaux", "Gros œuvre", "Maçonnerie", "Enduit à la chaux", "Rénovation de salle de bain", "Douche à l'italienne", "Carrelage", "Peinture", "Isolation", "Menuiserie", "Outillage", "Aménagement intérieur", "Décoration", "Restauration de bâtiment", "Construction"], "sameAs": ["https://www.instagram.com/ozir_off/", "https://www.tiktok.com/@ozir_off", "https://www.youtube.com/@ozir_off", "https://www.facebook.com/profile.php?id=61568047780212"], "homeLocation": {"@type": "Place", "name": "Nord, Hauts-de-France, France"}, "subjectOf": {"@id": "https://ozetsaruine.com/oz.html#page"}}, {"@type": "WebSite", "@id": "https://ozetsaruine.com/#site", "url": "https://ozetsaruine.com/", "name": "Oz (et sa RUIN'E)", "inLanguage": "fr-FR", "publisher": {"@id": "https://ozetsaruine.com/#oz"}}, {"@type": "CollectionPage", "@id": "https://ozetsaruine.com/noel.html#page", "url": "https://ozetsaruine.com/noel.html", "name": "La boutique de Noël d'Oz", "description": "Les décos de Noël d'Oz et une liste d'idées de cadeaux atypiques, à retrouver en un clic.", "inLanguage": "fr-FR", "isPartOf": {"@id": "https://ozetsaruine.com/#site"}, "about": {"@id": "https://ozetsaruine.com/#oz"}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap">
+<style>
+/* Layout : une colonne centrée. Héro jaune, mot de transparence, projets en cartes empilées (photo inclinée + listes de références), vidéos Insta, contact, pied de page. */
+:root{
+  --jaune:#F5BE00; --jaune-fonce:#D99A00; --creme:#F6F4EE; --carte:#FAF9F5; --bord:#E6E1D6;
+  --sous-bloc:#EFEBE3; --pastille:#FBEFB4; --encre:#1C1D1F; --gris:#5E5A52; --or:#8A6A00;
+  --f-titre:"Oswald","Arial Narrow",Impact,sans-serif;
+  --f-texte:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--creme);color:var(--encre);font-family:var(--f-texte);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:720px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--f-titre);font-weight:700;line-height:1.1;margin:0;text-wrap:balance}
+:focus-visible{outline:3px solid var(--encre);outline-offset:3px}
+
+/* Barre de navigation */
+.nav{background:var(--creme);border-bottom:1px solid var(--bord);padding-block:calc(14px + env(safe-area-inset-top,0px)) 14px;position:relative;z-index:5}
+.nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:10px 24px}
+.marque{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
+.logo{width:44px;height:44px;border-radius:10px;background:var(--jaune);display:grid;place-items:center;flex:none}
+.marque span{font-family:var(--f-titre);font-weight:600;font-size:22px}
+.liens{display:flex;gap:18px;font-size:16px}
+.liens a{text-decoration:none;color:#3f3c36}
+.liens a:hover{color:var(--encre);text-decoration:underline;text-underline-offset:4px}
+.reseaux{position:relative}
+.reseaux>button{display:inline-flex;align-items:center;gap:8px;background:var(--jaune);border:0;border-radius:999px;padding:11px 18px;font:600 16px var(--f-texte);color:var(--encre);cursor:pointer}
+.reseaux>button svg{transition:transform .2s}
+.reseaux>button[aria-expanded="true"] svg{transform:rotate(180deg)}
+.menu{position:absolute;right:0;top:calc(100% + 10px);background:#FAF9F5;border:1px solid var(--bord);border-radius:16px;box-shadow:0 12px 30px rgba(0,0,0,.12);padding:8px;min-width:230px;list-style:none;margin:0}
+.menu a{display:flex;align-items:center;gap:14px;padding:12px 14px;border-radius:10px;text-decoration:none;font-weight:600;font-size:16px}
+.menu a:hover{background:var(--sous-bloc)}
+.burger{display:none}
+.tiroir{display:contents}
+@media (max-width:759px){
+  .nav .wrap{display:flex;flex-wrap:nowrap}
+  .marque span{font-size:20px}
+  .burger{display:inline-flex;flex-direction:column;justify-content:center;gap:5px;width:46px;height:46px;border:0;border-radius:12px;background:var(--jaune);cursor:pointer;padding:0 12px;flex:none}
+  .burger span{display:block;height:2.5px;border-radius:2px;background:var(--encre);transition:transform .2s,opacity .2s}
+  .nav.ouvert .burger span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
+  .nav.ouvert .burger span:nth-child(2){opacity:0}
+  .nav.ouvert .burger span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+  .tiroir{display:none;position:absolute;left:0;right:0;top:100%;background:var(--creme);border-bottom:1px solid var(--bord);box-shadow:0 14px 24px rgba(0,0,0,.10);padding:8px 20px 18px}
+  .nav.ouvert .tiroir{display:block}
+  .tiroir .liens{display:flex;flex-direction:column;gap:0;font-size:18px}
+  .tiroir .liens a{padding:13px 4px;border-bottom:1px solid var(--bord)}
+  .tiroir .reseaux>button{display:none}
+  .tiroir .menu,.tiroir .menu[hidden]{display:grid!important;grid-template-columns:1fr 1fr;gap:4px;position:static;box-shadow:none;border:0;background:none;padding:12px 0 0;min-width:0}
+  .tiroir .menu a{padding:10px 8px;font-size:15px}
+}
+
+
+/* Héro */
+.surtitre-hero{font-weight:700;font-size:14px;letter-spacing:.18em;text-transform:uppercase;margin:0 0 16px;color:#2b240c}
+.hero{background:var(--jaune);padding-block:36px 0}
+.hero h1{font-size:clamp(40px,9vw,64px);letter-spacing:-.01em}
+.hero .accroche{font-size:18px;color:#3d3313;margin:16px 0 26px;max-width:46ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:var(--f-texte);font-weight:700;font-size:17px;text-decoration:none;border:0;border-radius:8px;padding:14px 24px;cursor:pointer}
+.btn-noir{background:var(--encre);color:#fff}
+.btn-noir:hover{background:#000}
+.recherche{margin-top:22px;display:flex;align-items:center;gap:12px;background:#FFF3C4;border-radius:8px;padding:0 16px}
+.recherche svg{flex:none;color:#3d3313}
+.recherche input{flex:1;min-width:0;border:0;background:transparent;font:inherit;font-size:17px;padding:16px 0;color:var(--encre)}
+.recherche input::placeholder{color:#7a6c3c}
+.recherche input:focus{outline:none}
+.recherche:focus-within{box-shadow:0 0 0 3px var(--encre)}
+.aide{font-size:14px;color:#5a4c1c;margin:10px 0 0}
+.portrait{margin-top:36px;border-radius:18px;overflow:hidden;aspect-ratio:4/5;background:#2d3a2e;position:relative;transform:translateY(0)}
+.portrait img{width:100%;height:100%;object-fit:cover}
+.hero-bas{height:28px}
+@media (min-width:900px){
+  .nav .wrap,.hero .wrap{max-width:1280px}
+  .hero{padding-block:56px}
+  .hero-bas{display:none}
+  .hero-grille{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:56px;align-items:center}
+  .hero-texte{min-width:0}
+  .portrait{margin-top:0}
+}
+
+/* Transparence */
+.transparence{text-align:center;font-size:15px;color:var(--gris);padding-block:28px 8px;max-width:60ch;margin:0 auto}
+
+/* Titres de section */
+.surtitre{font-family:var(--f-texte);font-weight:700;font-size:14px;letter-spacing:.22em;text-transform:uppercase;color:var(--or);text-align:center;margin:40px 0 14px}
+.section-titre{text-align:center;font-size:clamp(28px,6vw,40px);text-transform:uppercase;letter-spacing:.06em}
+.section-intro{text-align:center;color:var(--gris);font-size:17px;margin:14px auto 28px;max-width:52ch}
+
+/* Projets */
+.projets{display:flex;flex-direction:column;gap:22px;padding-bottom:40px}
+.projet{background:var(--carte);border:1px solid var(--bord);border-radius:22px;padding:18px 18px 22px}
+.projet[hidden]{display:none}
+.pile{position:relative;margin:4px 8px 30px 0}
+.pile::before{content:"";position:absolute;inset:10px -10px -18px 14px;border-radius:6px;background:var(--pile,#c9c3b6);transform:rotate(2.2deg);opacity:.85}
+.photo{position:relative;border:5px solid #fff;border-radius:6px;box-shadow:0 10px 24px rgba(0,0,0,.18);aspect-ratio:16/10;overflow:hidden;background:var(--fond-photo,#d8d2c4);transform:rotate(-1deg)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.photo .vide{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--f-titre);font-size:22px;color:rgba(0,0,0,.35);text-transform:uppercase;letter-spacing:.06em}
+.projet h3{font-size:clamp(28px,6vw,36px);margin-bottom:10px}
+.projet .desc{color:var(--gris);margin:0 0 16px}
+.meta{display:flex;gap:6px 10px;flex-wrap:wrap;color:var(--gris);margin:0 0 12px}
+.meta b{color:var(--encre);font-weight:700}
+.groupe{background:var(--sous-bloc);border-radius:14px;padding:14px 14px 12px;margin-top:12px}
+.groupe h4{margin:0 0 10px;font-size:16px;font-weight:700}
+.refs{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.ref{display:grid;grid-template-columns:1fr;gap:10px;align-items:stretch}
+.ref a.lien{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--pastille);border-radius:8px;padding:11px 14px;text-decoration:none;color:#4a4330;min-width:0}
+.ref a.lien span{overflow-wrap:anywhere}
+.ref a.lien:hover{background:#F8E58C;color:var(--encre)}
+.ref a.lien svg{flex:none;opacity:.6}
+.oeil{width:46px;border:0;border-radius:8px;background:var(--jaune);display:grid;place-items:center;cursor:pointer;color:var(--encre)}
+.oeil:hover{background:var(--jaune-fonce)}
+.oeil[aria-expanded="true"]{background:var(--encre);color:var(--jaune)}
+.detail{grid-column:1/-1;background:#fff;border:1px solid var(--bord);border-radius:8px;padding:10px 14px;font-size:15px;color:var(--gris)}
+.attente{color:var(--gris);font-size:15px;margin:4px 0 0}
+/* Grand écran : photo à gauche, sous-catégories en deux colonnes, détail au survol */
+@media (min-width:1000px){
+  .projets{width:min(1240px,calc(100vw - 40px));position:relative;left:50%;transform:translateX(-50%);gap:32px}
+  .projet{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1.38fr);column-gap:56px;align-items:start;padding:44px 44px 48px;border-radius:28px}
+  .projet>.pile{grid-column:1;grid-row:1/span 3;margin:8px 14px 0 0}
+  .projet>:not(.pile){grid-column:2}
+  .photo{aspect-ratio:5/6}
+  .pile::before{inset:30px -22px -30px 30px;transform:rotate(3deg)}
+  .projet h3{font-size:clamp(40px,4vw,56px);margin:6px 0 12px}
+  .projet .desc,.meta{font-size:18px;margin-bottom:26px}
+  .groupes{columns:2;column-gap:28px}
+  .groupes>.groupe{break-inside:avoid;display:inline-block;width:100%;vertical-align:top;margin:0 0 28px}
+  .groupe{margin-top:0;padding:24px 24px 26px;border-radius:18px}
+  .groupe h4{font-size:19px;margin-bottom:16px}
+  .refs{gap:14px}
+  .ref a.lien{padding:18px 20px;font-size:18px;border-radius:10px}
+}
+@media (min-width:1000px) and (hover:hover){
+  .ref{grid-template-columns:1fr}
+  .oeil{display:none}
+  .ref a.lien{transition:background .15s}
+  .ref.actif a.lien,.ref a.lien:focus-visible{background:#F8E58C;color:var(--encre)}
+}
+/* Fiche produit au survol (ordinateur) */
+.fiche{cursor:pointer;position:absolute;z-index:20;width:320px;background:var(--carte);border:1px solid var(--bord);border-radius:20px;padding:18px;box-shadow:0 18px 40px rgba(0,0,0,.16);display:flex;flex-direction:column;gap:10px}
+.fiche-photo{aspect-ratio:4/3;border-radius:12px;overflow:hidden;background:#fff repeating-linear-gradient(135deg,#ECEAE5 0 10px,#E3E0D9 10px 11px);display:grid;place-items:center}
+.fiche-photo img{width:100%;height:100%;object-fit:contain;background:#fff}
+.fiche-photo span{background:#F3F1EC;color:var(--gris);font-size:14px;padding:6px 12px;border-radius:6px}
+.fiche h5{font-family:var(--f-titre);font-weight:600;font-size:26px;line-height:1.08;margin:6px 0 2px}
+.fiche p{margin:0;color:var(--gris);font-size:15px;line-height:1.5}
+.fiche .f-prix{color:var(--encre);font-weight:700}
+.fiche .f-avis{background:var(--pastille);border-radius:12px;padding:10px 12px}
+.fiche .f-avis b{display:block;color:var(--encre);font-size:14px;margin-bottom:3px}
+.fiche .f-avis p{color:#4a4330;font-size:14px}
+.fiche .f-mention{font-size:13px}
+.fiche-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:4px}
+.fiche-actions a,.fiche-actions button{border:0;border-radius:8px;padding:10px 14px;font:inherit;font-size:15px;font-weight:600;cursor:pointer;text-decoration:none}
+.fiche-actions a{background:var(--jaune);color:var(--encre)}
+.fiche-actions button{background:var(--sous-bloc);color:var(--encre)}
+.detail .f-prix{color:var(--encre);font-weight:700}
+.detail p{margin:0 0 6px}.detail p:last-child{margin:0}
+.aucun{text-align:center;color:var(--gris);padding:20px;border:1px dashed var(--bord);border-radius:14px}
+
+/* Instagram */
+.videos{display:grid;gap:20px;padding-bottom:48px}
+.video{position:relative;display:flex;flex-direction:column;justify-content:flex-end;aspect-ratio:4/5;max-height:620px;border-radius:22px;padding:22px;text-decoration:none;color:#fff;overflow:hidden}
+.video .num{position:absolute;top:18%;left:0;right:0;text-align:center;font-family:var(--f-texte);font-weight:800;font-size:clamp(56px,14vw,84px);letter-spacing:-.02em}
+.video h3{font-size:clamp(22px,5vw,28px)}
+.video p{margin:6px 0 0;font-size:15px;opacity:.9}
+.v1{background:linear-gradient(160deg,#F5BE00 0%,#D49A0A 55%,#B0702A 100%);color:var(--encre)}
+.v2{background:linear-gradient(160deg,#2A2C31 0%,#1A1B1E 100%)}
+.v2 .num{color:var(--jaune)}
+.v3{background:linear-gradient(160deg,#A26C4D 0%,#6A4430 100%)}
+.video.has-thumb{background-size:cover;background-position:center;color:#fff}
+.video.has-thumb::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(0,0,0,.55) 62%,rgba(0,0,0,.88) 100%)}
+.video.has-thumb>*{position:relative}
+.video.has-thumb .num{display:none}
+.video.has-thumb h3{font-size:clamp(18px,2.2vw,22px);text-shadow:0 1px 6px rgba(0,0,0,.5)}
+.video.has-thumb p{font-size:14px}
+.video.has-thumb .play{position:absolute;top:16px;right:16px;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.92);display:grid;place-items:center}
+.video:hover{transform:translateY(-2px)}
+@media (prefers-reduced-motion:no-preference){.video{transition:transform .2s}}
+@media (min-width:760px){.videos{grid-template-columns:repeat(3,1fr)}.video{aspect-ratio:3/4}}
+
+/* Contact */
+.contact{background:linear-gradient(135deg,#FFF6D2 0%,#F7F1DE 100%);border:1px solid #EFE4BE;border-radius:24px;text-align:center;padding:40px 22px 44px}
+.contact .surtitre{color:var(--gris);letter-spacing:.06em;font-weight:500;margin-top:0}
+.contact h2{font-size:clamp(32px,7vw,44px);margin-bottom:16px}
+.contact p{color:var(--gris);max-width:48ch;margin:0 auto 18px}
+.pill{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:12px 26px;font-weight:600;text-decoration:none;font-size:17px;border:0;cursor:pointer;font-family:var(--f-texte)}
+.pill-jaune{background:var(--jaune);color:var(--encre)}
+.pill-noir{background:var(--encre);color:#fff}
+.copie{display:block;font-size:13px;color:var(--gris);margin:-8px 0 22px;min-height:1em}
+
+/* Encart et page Mes outils */
+.vers-outils{display:flex;align-items:center;gap:16px;background:var(--jaune);color:var(--encre);border-radius:18px;padding:18px 22px;text-decoration:none;margin:4px 0 8px;font-size:16px;line-height:1.35}
+.vers-outils b{font-family:var(--f-titre);font-size:22px;font-weight:600;text-transform:uppercase;letter-spacing:.02em}
+.vo-emoji{font-size:34px;flex:none}
+.vo-fleche{margin-left:auto;font-size:26px;flex:none}
+.vers-outils:hover{background:var(--jaune-fonce)}
+.outils{column-gap:18px;padding-block:8px 40px}.outils>.groupe{break-inside:avoid;display:inline-block;width:100%;vertical-align:top;margin:0 0 18px}
+.outils .groupe{margin-top:0;background:var(--carte);border:1px solid var(--bord)}
+.outils .groupe h4{font-family:var(--f-titre);font-weight:600;font-size:22px;text-transform:uppercase;letter-spacing:.03em}
+.outils-vide{color:var(--gris);text-align:center}
+@media (min-width:760px){.outils{columns:2}}
+@media (min-width:1000px){.outils{width:min(1240px,calc(100vw - 40px));position:relative;left:50%;transform:translateX(-50%);columns:3;column-gap:24px}.outils>.groupe{padding:24px;margin-bottom:24px}.outils .ref a.lien{padding:16px 18px;font-size:17px}}
+footer{text-align:center;color:var(--gris);font-size:15px;padding-block:56px calc(40px + env(safe-area-inset-bottom,0px))}
+footer p{margin:0 auto 18px;max-width:52ch}
+</style>
+<link rel="stylesheet" href="noel.css">
+<script src="noel.js"></script>
+<style>
+.hero{background:linear-gradient(160deg,#C8102E 0%,#9E0B23 100%);color:#fff}
+.hero .accroche{color:#FFE9EC}
+.hero h1{color:#fff}
+html.noel .hero h1::after{content:""}
+.outils .groupe h4{color:#C8102E}
+.boules-pendues{position:absolute;top:0;right:0;width:min(420px,42vw);aspect-ratio:420/230;background:url(images/noel/boules.svg) top right/100% auto no-repeat;pointer-events:none;z-index:0}
+@media (max-width:760px){.boules-pendues{width:44vw;opacity:.95}}
+@media (prefers-reduced-motion:no-preference){.boules-pendues{transform-origin:top center;animation:balance 6s ease-in-out infinite alternate}}
+@keyframes balance{from{transform:rotate(-.6deg)}to{transform:rotate(.6deg)}}
+.choix-noel{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px;position:relative;z-index:4}
+.choix-noel a{display:flex;align-items:center;justify-content:center;min-height:56px;border-radius:16px;background:#fff;color:#C8102E;font-weight:700;font-size:17px;text-decoration:none;text-align:center;padding:10px 12px;box-shadow:0 6px 16px rgba(0,0,0,.18)}
+.choix-noel a:hover{background:#FFF1F3}
+#liste-outils{columns:auto!important}
+@media (min-width:760px){#liste-outils{display:grid;grid-template-columns:3fr 2fr;gap:24px;align-items:start}#liste-outils>.groupe{display:block;margin:0}}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+.outils .groupe .bientot{color:var(--gris);font-size:15px;margin:6px 0 0}
+.outils .groupe .sous{color:var(--gris);font-size:15px;margin:-4px 0 12px}
+</style>
+</head><body>
+
+
+<nav class="nav" aria-label="Navigation principale">
+  <div class="wrap">
+    <a class="marque" href="./">
+      <span class="logo" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 32 32" fill="none" stroke="#1C1D1F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15L15 6l10 9"/><path d="M8 13v12h14V13"/><path d="M13 25v-6h4v6"/><path d="M24 4l2.5 2.5M27 9h3M21.5 3V0.5"/></svg></span>
+      <span>Oz (et sa RUIN'E)</span>
+    </a>
+    <button type="button" class="burger" aria-expanded="false" aria-controls="tiroir" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
+    <div class="tiroir" id="tiroir">
+    <div class="liens"><a href="noel.html" aria-current="page" class="lien-noel">🎄 Noël</a><a href="./#projets">Mes projets</a><a href="outils.html">Mes outils</a><a href="./#videos">Vidéos</a><a href="./#contact">Contact</a></div>
+    <div class="reseaux">
+      <button type="button" id="reseaux-btn" aria-expanded="false" aria-controls="reseaux-menu">@ozir_off <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <ul class="menu" id="reseaux-menu" hidden>
+        <li><a href="https://www.instagram.com/ozir_off/" target="_blank" rel="noopener" data-goatcounter-click="autre-instagram"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>Mon insta</a></li>
+        <li><a href="https://www.tiktok.com/@ozir_off" target="_blank" rel="noopener" data-goatcounter-click="autre-tiktok"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.5 2h-3.3v13.2a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9a6.2 6.2 0 1 0 5.3 6.1V8.6a7.6 7.6 0 0 0 4.5 1.4V6.7a4.5 4.5 0 0 1-4.5-4.7z"/></svg>Mon tiktok</a></li>
+        <li><a href="https://www.youtube.com/@ozir_off" target="_blank" rel="noopener" data-goatcounter-click="autre-youtube"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="5" width="21" height="14" rx="4" fill="currentColor"/><path d="M10 9l5 3-5 3z" fill="#FAF9F5"/></svg>Ma chaîne youtube</a></li>
+        <li><a href="https://www.facebook.com/profile.php?id=61568047780212" target="_blank" rel="noopener" data-goatcounter-click="autre-facebook"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5" fill="currentColor"/><path d="M13.3 20v-6.3h2.1l.3-2.5h-2.4V9.7c0-.7.2-1.2 1.2-1.2h1.3V6.3a17 17 0 0 0-1.9-.1c-1.9 0-3.1 1.1-3.1 3.2v1.8H8.7v2.5h2.1V20z" fill="#FAF9F5"/></svg>Ma page facebook</a></li>
+      </ul>
+    </div>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="boules-pendues" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="surtitre" style="text-align:left;margin:0 0 10px;color:#FFD5DC">Joyeux Noël 🎅</p>
+    <h1>La boutique de Noël</h1>
+    <p class="accroche">Mes décos de Noël et des idées de cadeaux qui sortent un peu de l'ordinaire.</p>
+    <label class="recherche"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q" type="search" placeholder="Chercher une déco, un cadeau…" aria-label="Chercher un outil"></label>
+    <div class="choix-noel"><a href="#rubrique-0">🎄 Les décos</a><a href="#rubrique-1">🎁 Les idées de cadeaux</a></div>
+    <div class="hero-bas"></div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <p class="transparence">Certains liens de cette page sont affiliés : un achat via ces liens me rapporte une petite commission, sans frais en plus pour vous, et finance la résurrection de la RUIN'E. Merci !</p>
+    <div class="outils" id="liste-outils"></div>
+    <p class="outils-vide" id="aucun" hidden>Rien ne correspond à ta recherche.</p>
+    <p style="text-align:center;margin:0 0 20px"><a class="pill pill-noir" href="./#projets">← Retour au site</a></p>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Merci de suivre l'aventure ! Les achats via les liens affiliés contribuent à soutenir le chantier et la création de contenu.</p>
+    <p><a href="oz.html" style="color:inherit">Qui est Oz ?</a> · Oz (et sa RUIN'E) · 2026</p>
+  </div>
+</footer>
+
+<script>
+/* ====== Boutique de Noël : 3 rubriques (décos, event, cadeaux atypiques) ====== */
+const OUTILS=[
+ {
+  "nom": "🎄 Mes décos de Noël",
+  "sous": "Les décos de chez moi et celles de mon event de Noël.",
+  "refs": [
+   {
+    "id": "noel-boule-fourrure",
+    "nom": "🎄 Boule de Noël en fourrure",
+    "url": "https://action.metaffiliation.com/trk.php?mclic=P51378758E3832131&redir=https%3A%2F%2Fwww.carrefour.fr%2Fp%2Fboule-de-noel-en-fourrure-8cm-carrefour-3616958201405",
+    "note": "Boule de Noël de 8 cm recouverte de fausse fourrure, toute douce.",
+    "avis": "Elle apporte un côté cocooning au sapin. Mélange-la avec des boules brillantes, le contraste rend super bien.",
+    "photo": "images/produits/noel-boule-fourrure.jpg",
+    "t": 1,
+    "a": 1
+   },
+   {
+    "id": "noel-boule-sequin",
+    "nom": "✨ Boule de Noël à sequins",
+    "url": "https://action.metaffiliation.com/trk.php?mclic=P51378758E3832131&redir=https%3A%2F%2Fwww.carrefour.fr%2Fp%2Fboule-de-noel-8cm-sequin-carrefour-3616959289464",
+    "note": "Boule de 8 cm couverte de sequins qui accrochent la lumière.",
+    "avis": "Placée près d'une guirlande lumineuse, elle scintille dès qu'on allume le sapin.",
+    "photo": "images/produits/noel-boule-sequin.jpg",
+    "t": 1,
+    "a": 1
+   },
+   {
+    "id": "noel-boule-doree",
+    "nom": "🟡 Boule de Noël dorée",
+    "url": "https://action.metaffiliation.com/trk.php?mclic=P51378758E3832131&redir=https%3A%2F%2Fwww.carrefour.fr%2Fp%2Fboule-de-noel-dore-8cm-carrefour-home-3616958202754",
+    "note": "Boule de Noël classique de 8 cm, finition dorée.",
+    "avis": "La base qui va avec tout : j'en mets plusieurs pour donner une couleur dominante au sapin.",
+    "photo": "images/produits/noel-boule-doree.jpg",
+    "t": 1,
+    "a": 1
+   },
+   {
+    "id": "noel-boule-blanche",
+    "nom": "⚪ Boule de Noël blanche",
+    "url": "https://action.metaffiliation.com/trk.php?mclic=P51378758E3832131&redir=https%3A%2F%2Fwww.carrefour.fr%2Fp%2Fboule-de-noel-8-cm-blanche-carrefour-home-3617702751016",
+    "note": "Boule de Noël blanche de 8 cm.",
+    "avis": "Avec le doré et la fourrure, ça fait un sapin blanc et or bien chic, façon chalet.",
+    "photo": "images/produits/noel-boule-blanche.jpg",
+    "t": 1,
+    "a": 1
+   },
+   {
+    "id": "noel-noeud-or",
+    "nom": "🎀 Nœud doré pailleté",
+    "url": "https://action.metaffiliation.com/trk.php?mclic=P51378758E3832131&redir=https%3A%2F%2Fwww.carrefour.fr%2Fp%2Fnoeud-de-noel-dore-paillete-25x20cm-3615004670141",
+    "note": "Grand nœud de Noël doré à paillettes, 25 x 20 cm.",
+    "avis": "Parfait en cimier à la place de l'étoile, ou sur une porte avec une couronne.",
+    "photo": "images/produits/noel-noeud-or.jpg",
+    "t": 1,
+    "a": 1
+   },
+   {
+    "id": "noel-mini-noeuds-velours",
+    "nom": "🎀 Mini nœuds en velours rouge",
+    "url": "https://action.metaffiliation.com/trk.php?mclic=P51378758E3832131&redir=https%3A%2F%2Fwww.carrefour.fr%2Fp%2Fmini-noeuds-de-noel-en-velours-rouge-8-x-1-5-x-10-cm-carrefour-home-3617702756721",
+    "note": "Lot de petits nœuds de Noël en velours rouge.",
+    "avis": "Je les accroche entre les boules : ça remplit les trous du sapin pour pas cher.",
+    "photo": "images/produits/noel-mini-noeuds-velours.jpg",
+    "t": 1,
+    "a": 1
+   },
+   {
+    "id": "noel-noeud-etoile",
+    "nom": "⭐ Nœud ou étoile à suspendre",
+    "url": "https://action.metaffiliation.com/trk.php?mclic=P51378758E3832131&redir=https%3A%2F%2Fwww.carrefour.fr%2Fp%2Fdecoration-de-noel-noeud-ou-etoile-en-plastique-a-suspendre-carrefour-home-3617702759265",
+    "note": "Décoration de Noël en plastique à suspendre, en forme de nœud ou d'étoile.",
+    "avis": "Incassable : idéal en bas du sapin s'il y a des enfants ou un chat dans le coin.",
+    "photo": "images/produits/noel-noeud-etoile.jpg",
+    "t": 1,
+    "a": 1
+   },
+   {
+    "id": "noel-clochettes",
+    "nom": "🔔 Suspension clochettes",
+    "url": "https://action.metaffiliation.com/trk.php?mclic=P51378758E3832131&redir=https%3A%2F%2Fwww.carrefour.fr%2Fp%2Fsuspension-clochettes-metal-rouge-ou-blanc-avec-motif-feuille-coloris-aleatoire-carrefour-home-3617702746449",
+    "note": "Suspension de clochettes en métal rouges ou blanches, motif feuille (coloris au hasard).",
+    "avis": "Ça marche aussi sur une poignée de porte ou une branche, pas seulement dans le sapin.",
+    "photo": "images/produits/noel-clochettes.jpg",
+    "t": 1,
+    "a": 1
+   },
+   {
+    "id": "noel-suspension-cadeau",
+    "nom": "🎁 Suspension petit cadeau",
+    "url": "https://action.metaffiliation.com/trk.php?mclic=P51378758E3832131&redir=https%3A%2F%2Fwww.carrefour.fr%2Fp%2Fsuspension-boite-cadeau-de-noel-6x6x8-5-cm-en-papier-bleu-carrefour-home-3617702751047",
+    "note": "Petite boîte cadeau de Noël à suspendre, 6 x 6 x 8,5 cm.",
+    "avis": "Des mini-cadeaux dans le sapin, ça fait tout de suite très Noël.",
+    "photo": "images/produits/noel-suspension-cadeau.jpg",
+    "t": 1,
+    "a": 1
+   },
+   {
+    "id": "noel-tapis-neige",
+    "nom": "❄️ Tapis de neige pailleté",
+    "url": "https://action.metaffiliation.com/trk.php?mclic=P51378758E3832131&redir=https%3A%2F%2Fwww.carrefour.fr%2Fp%2Ftapis-de-neige-de-noel-paillette-30x300cm-atmosphera-3560238962879",
+    "note": "Tapis de neige artificielle pailletée, 30 x 300 cm.",
+    "avis": "À dérouler au pied du sapin ou sur une étagère pour poser un petit village de Noël.",
+    "photo": "images/produits/noel-tapis-neige.jpg",
+    "t": 1,
+    "a": 1
+   },
+   {
+    "id": "noel-veilleuse-pingouin",
+    "nom": "🐧 Veilleuse pingouin",
+    "url": "https://action.metaffiliation.com/trk.php?mclic=P51378758E3832131&redir=https%3A%2F%2Fwww.carrefour.fr%2Fp%2Fveilleuse-pingouin-carrefour-3617702952048",
+    "note": "Veilleuse lumineuse en forme de pingouin.",
+    "avis": "Petite lumière douce pour l'ambiance du soir, et les enfants adorent.",
+    "photo": "images/produits/noel-veilleuse-pingouin.jpg",
+    "t": 1,
+    "a": 1
+   },
+   {
+    "id": "noel-verre-paille",
+    "nom": "🥤 Verre de Noël avec paille",
+    "url": "https://action.metaffiliation.com/trk.php?mclic=P51378758E3832131&redir=https%3A%2F%2Fwww.carrefour.fr%2Fp%2Fverre-de-noel-avec-paille-pain-d-epice-carrefour-home-3616953064647",
+    "note": "Verre de Noël avec paille, motif pain d'épice.",
+    "avis": "Pour servir le chocolat chaud ou un cocktail de Noël, ça fait son effet sur la table.",
+    "photo": "images/produits/noel-verre-paille.jpg",
+    "t": 1,
+    "a": 1
+   },
+   {
+    "id": "noel-papier-reversible-25m",
+    "nom": "🎁 Papier cadeau réversible 25 m",
+    "url": "https://action.metaffiliation.com/trk.php?mclic=P51378758E3832131&redir=https%3A%2F%2Fwww.carrefour.fr%2Fp%2Fpapier-cadeaux-reversible-25m-double-face-3266790037375",
+    "note": "Grand rouleau de papier cadeau double face de 25 m.",
+    "avis": "Deux motifs dans un seul rouleau : de quoi emballer tous les cadeaux de la famille sans racheter.",
+    "photo": "images/produits/noel-papier-reversible-25m.jpg",
+    "t": 1,
+    "a": 1
+   },
+   {
+    "id": "noel-papier-cadeau-2m",
+    "nom": "🎁 Papier cadeau 2 m",
+    "url": "https://action.metaffiliation.com/trk.php?mclic=P51378758E3832131&redir=https%3A%2F%2Fwww.carrefour.fr%2Fp%2Frouleau-d-emballage-0-70x2m-les-couleurs-de-l-emballage-3266790035319",
+    "note": "Rouleau de papier cadeau de 0,70 x 2 m.",
+    "avis": "Le petit rouleau pas cher pour varier les motifs sous le sapin.",
+    "photo": "images/produits/noel-papier-cadeau-2m.jpg",
+    "t": 1,
+    "a": 1
+   }
+  ]
+ },
+ {
+  "nom": "🎁 Idées de cadeaux atypiques",
+  "sous": "Pour ceux qui ont déjà tout (ou presque).",
+  "refs": [
+   {
+    "id": "noel-papier-reversible-25m-c",
+    "nom": "🎁 Et pour l'emballer : papier cadeau réversible 25 m",
+    "url": "https://action.metaffiliation.com/trk.php?mclic=P51378758E3832131&redir=https%3A%2F%2Fwww.carrefour.fr%2Fp%2Fpapier-cadeaux-reversible-25m-double-face-3266790037375",
+    "note": "Grand rouleau de papier cadeau double face de 25 m.",
+    "avis": "Deux motifs dans un seul rouleau : de quoi emballer tous les cadeaux de la famille sans racheter.",
+    "photo": "images/produits/noel-papier-reversible-25m.jpg",
+    "t": 1,
+    "a": 1
+   },
+   {
+    "id": "noel-papier-cadeau-2m-c",
+    "nom": "🎁 Et pour l'emballer : papier cadeau 2 m",
+    "url": "https://action.metaffiliation.com/trk.php?mclic=P51378758E3832131&redir=https%3A%2F%2Fwww.carrefour.fr%2Fp%2Frouleau-d-emballage-0-70x2m-les-couleurs-de-l-emballage-3266790035319",
+    "note": "Rouleau de papier cadeau de 0,70 x 2 m.",
+    "avis": "Le petit rouleau pas cher pour varier les motifs sous le sapin.",
+    "photo": "images/produits/noel-papier-cadeau-2m.jpg",
+    "t": 1,
+    "a": 1
+   }
+  ]
+ }
+];
+
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const norm=s=>String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");
+const fleche='<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>';
+const oeil='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>';
+
+
+
+/* ====== Fiche produit : détail sous l'œil (téléphone) et petite fiche au survol (ordinateur) ====== */
+const MENTION="Un clic sur le lien du produit vous redirige vers le site marchand. Prix et disponibilité à vérifier sur place.";
+const nomCourt=n=>String(n).replace(/^[\p{Extended_Pictographic}️‍\s]+/u,"");
+function lignesFiche(r){return [
+  r.note?`<p>${esc(r.note)}</p>`:`<p>Utilisé sur le chantier de la RUIN'E.</p>`,
+  r.avis?`<div class="f-avis"><b>💡 Le conseil d'Oz</b><p>${esc(r.avis)}</p></div>`:""].join("")}
+function detailHTML(r){return lignesFiche(r)+`<p class="f-mention" style="font-size:13px">${MENTION}</p>`}
+function rendre(){
+  $("#liste-outils").innerHTML=OUTILS.map((g,j)=>`<section class="groupe" id="rubrique-${j}" data-texte="${esc(norm([g.nom,...g.refs.map(r=>r.nom+" "+(r.note||""))].join(" ")))}"><h4>${esc(g.nom)}</h4>${g.sous?`<p class="sous">${esc(g.sous)}</p>`:""}${g.refs.length?"":`<p class="bientot">Bientôt ici 🎅</p>`}<ul class="refs">${g.refs.map((r,k)=>`<li class="ref" data-texte="${esc(norm(r.nom+" "+(r.note||"")))}">
+      <a class="lien" data-id="${esc(r.id)}" href="${esc(r.url)}" ${r.url&&r.url!=="#"?`target="_blank" rel="${r.a?"sponsored ":""}noopener"`:""}${r.t?` data-goatcounter-click="item-${esc(r.id)}" data-goatcounter-title="${esc(r.nom)}"`:""}><span>${esc(r.nom)}</span>${fleche}</a></li>`).join("")}</ul></section>`).join("");
+}
+rendre();
+const REFS=Object.fromEntries(OUTILS.flatMap(g=>g.refs).map(r=>[r.id,r]));
+(()=>{
+  const survol=matchMedia("(min-width:1000px) and (hover:hover)");
+  const zone=document.querySelector("#liste-projets,#liste-outils");if(!zone)return;
+  const fiche=document.createElement("div");fiche.className="fiche";fiche.hidden=true;fiche.setAttribute("role","dialog");document.body.appendChild(fiche);
+  let courant=null,tOuvre=0,tFerme=0;
+  const trouve=li=>{const id=li.querySelector("a.lien")?.dataset.id;return REFS[id]};
+  function ouvrir(li){
+    const r=trouve(li);if(!r)return;
+    if(courant)courant.classList.remove("actif");courant=li;li.classList.add("actif");
+    const lien=r.url&&r.url!=="#";
+    fiche.innerHTML=`<div class="fiche-photo">${r.photo?`<img src="${esc(r.photo)}" alt="${esc(nomCourt(r.nom))} – utilisé sur le chantier de rénovation de la RUIN'E" loading="lazy">`:`<span>Photo à venir</span>`}</div>
+      <h5>${esc(nomCourt(r.nom))}</h5>${lignesFiche(r)}
+      <div class="fiche-actions">${lien?`<a href="${esc(r.url)}" target="_blank" rel="${r.a?"sponsored ":""}noopener"${r.t?` data-goatcounter-click="item-${esc(r.id)}" data-goatcounter-title="${esc(r.nom)}"`:""}>Voir le produit ↗</a>`:""}<button type="button" data-fermer>Fermer</button></div>`;
+    fiche.hidden=false;
+    const b=li.getBoundingClientRect(),W=fiche.offsetWidth,H=fiche.offsetHeight;
+    let left=b.right-W+24;left=Math.max(16,Math.min(left,innerWidth-W-16));
+    let top=b.top-H-10;if(top<12)top=Math.min(b.bottom+10,innerHeight-H-12);
+    fiche.style.left=(left+scrollX)+"px";fiche.style.top=(Math.max(12,top)+scrollY)+"px";
+  }
+  function fermer(){fiche.hidden=true;if(courant)courant.classList.remove("actif");courant=null}
+  zone.addEventListener("mouseover",e=>{if(!survol.matches)return;const li=e.target.closest(".ref");if(!li)return;clearTimeout(tFerme);if(li===courant)return;clearTimeout(tOuvre);tOuvre=setTimeout(()=>ouvrir(li),180)});
+  zone.addEventListener("mouseout",e=>{if(!survol.matches)return;const li=e.target.closest(".ref");if(!li||li.contains(e.relatedTarget))return;clearTimeout(tOuvre);tFerme=setTimeout(fermer,250)});
+  fiche.addEventListener("mouseenter",()=>clearTimeout(tFerme));
+  fiche.addEventListener("mouseleave",()=>{tFerme=setTimeout(fermer,250)});
+  fiche.addEventListener("click",e=>{if(e.target.closest("[data-fermer]"))return fermer();if(e.target.closest("a"))return;const l=fiche.querySelector(".fiche-actions a");if(l)l.click()});
+  document.addEventListener("keydown",e=>{if(e.key==="Escape")fermer()});
+  addEventListener("scroll",()=>{if(!fiche.hidden&&courant){const b=courant.getBoundingClientRect();if(b.bottom<0||b.top>innerHeight)fermer()}},{passive:true});
+})();
+$("#q").addEventListener("input",e=>{
+  const mots=norm(e.target.value).split(/\s+/).filter(Boolean);let n=0;
+  document.querySelectorAll("#liste-outils .groupe").forEach(g=>{
+    const okG=mots.every(m=>g.dataset.texte.includes(m));let vis=0;
+    g.querySelectorAll(".ref").forEach(r=>{const ok=okG&&(mots.every(m=>norm(g.querySelector("h4").textContent).includes(m))||mots.every(m=>r.dataset.texte.includes(m)));r.hidden=!ok&&mots.length>0;if(!r.hidden)vis++});
+    g.hidden=mots.length>0&&!vis;if(!g.hidden)n++;
+  });
+  $("#aucun").hidden=n>0;
+});
+
+(()=>{const n=document.querySelector(".nav"),b=n.querySelector(".burger");b.addEventListener("click",e=>{e.stopPropagation();const o=n.classList.toggle("ouvert");b.setAttribute("aria-expanded",String(o));b.setAttribute("aria-label",o?"Fermer le menu":"Ouvrir le menu")});
+n.querySelectorAll(".tiroir a").forEach(a=>a.addEventListener("click",()=>{n.classList.remove("ouvert");b.setAttribute("aria-expanded","false")}));
+document.addEventListener("click",e=>{if(!e.target.closest(".nav")){n.classList.remove("ouvert");b.setAttribute("aria-expanded","false")}});})();
+const rb=$("#reseaux-btn"),rm=$("#reseaux-menu");
+rb.addEventListener("click",e=>{e.stopPropagation();const o=rb.getAttribute("aria-expanded")==="true";rb.setAttribute("aria-expanded",String(!o));rm.hidden=o});
+document.addEventListener("click",e=>{if(!e.target.closest(".reseaux")){rb.setAttribute("aria-expanded","false");rm.hidden=true}});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){rb.setAttribute("aria-expanded","false");rm.hidden=true}});
+</script>
+<script data-goatcounter="https://ozetsaruine.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+
+</body></html>

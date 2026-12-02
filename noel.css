@@ -1,0 +1,36 @@
+/* Décoration de Noël du site : active du 1er décembre au 6 janvier (classe "noel" posée par noel.js).
+   Pour l'enlever : supprimer les deux lignes noel.css / noel.js dans les pages. */
+html.noel{--noel-rouge:#C8102E;--noel-vert:#1F6B3A;--noel-neige:#fff}
+/* Guirlande lumineuse sous la barre de navigation */
+html.noel .nav{position:relative}
+html.noel .nav::after{content:"";position:absolute;left:0;right:0;bottom:-27px;height:30px;pointer-events:none;z-index:6;
+  background:url(images/noel/guirlande.svg) 0 0/72px 30px repeat-x}
+@media (prefers-reduced-motion:no-preference){html.noel .nav::after{animation:noel-clignote 2.4s steps(2) infinite}}
+@keyframes noel-clignote{50%{filter:brightness(1.35) saturate(1.2)}}
+/* Bandeau jaune : neige qui tient en bas */
+html.noel .hero{position:relative;overflow:hidden}
+html.noel .hero{padding-bottom:110px}
+html.noel .hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:140px;pointer-events:none;z-index:3;
+  background:url(images/noel/paysage.svg) 0 100%/640px 140px repeat-x}
+@media (max-width:600px){html.noel .hero{padding-bottom:84px}html.noel .hero::after{height:104px;background-size:477px 104px}}
+html.noel .hero h1::after{content:" 🎄";font-size:.7em}
+/* Carte « Boutique de Noël » (accueil) */
+.carte-noel{display:none}
+html.noel .carte-noel{display:flex;align-items:center;gap:14px;margin-top:12px;background:var(--noel-rouge);color:#fff;border-radius:18px;padding:14px 18px;text-decoration:none;
+  box-shadow:0 6px 18px rgba(200,16,46,.28)}
+html.noel .carte-noel b{display:block;font-size:17px}
+html.noel .carte-noel span span{opacity:.9;font-size:14px}
+html.noel .carte-noel .cn-icone{font-size:30px}
+html.noel .carte-noel .cn-fleche{margin-left:auto;font-size:22px}
+html.noel .carte-noel:hover{background:#A50D26}
+html.noel .lien-noel{color:var(--noel-rouge)!important;font-weight:700}
+.lien-noel{display:none}html.noel .lien-noel{display:inline}
+/* Flocons */
+#noel-neige{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+html.noel .hero>.wrap{position:relative;z-index:1}
+/* Boules de Noël suspendues sur l'accueil */
+.boules-accueil{display:none}
+html.noel .boules-accueil{display:block;position:absolute;top:0;right:max(16px,calc((100vw - 1280px)/2 + 20px));width:min(200px,34vw);aspect-ratio:1;
+  background:url(images/noel/boules-accueil.svg) top right/100% auto no-repeat;pointer-events:none;z-index:2}
+@media (prefers-reduced-motion:no-preference){html.noel .boules-accueil{transform-origin:top center;animation:noel-balance 6s ease-in-out infinite alternate}}
+@keyframes noel-balance{from{transform:rotate(-.8deg)}to{transform:rotate(.8deg)}}

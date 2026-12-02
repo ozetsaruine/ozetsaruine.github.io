@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="640" height="140" viewBox="0 -30 640 140">
+<defs>
+ <radialGradient id="bR" cx=".35" cy=".35" r=".7"><stop offset="0" stop-color="#ff8a8a"/><stop offset=".45" stop-color="#d4142f"/><stop offset="1" stop-color="#7d0a1a"/></radialGradient>
+ <radialGradient id="bO" cx=".35" cy=".35" r=".7"><stop offset="0" stop-color="#fff3b0"/><stop offset=".45" stop-color="#e5b000"/><stop offset="1" stop-color="#8a6500"/></radialGradient>
+ <g id="cadeau-r"><rect x="-8" y="-13" width="16" height="13" fill="#C8102E"/><rect x="-9" y="-15" width="18" height="4" fill="#a50d26"/><rect x="-1.6" y="-15" width="3.2" height="15" fill="#F5C518"/><path d="M0-15 q-7-7-7-1 q2 2 7 1 q5 1 7-1 q0-6-7 1" fill="none" stroke="#F5C518" stroke-width="1.6"/></g>
+ <g id="cadeau-v"><rect x="-6" y="-10" width="12" height="10" fill="#1F6B3A"/><rect x="-7" y="-12" width="14" height="3" fill="#174f2b"/><rect x="-1.3" y="-12" width="2.6" height="12" fill="#fff"/><path d="M0-12 q-5-5-5 0 q4 1 5 0 q1 1 5 0 q0-5-5 0" fill="none" stroke="#fff" stroke-width="1.3"/></g>
+ <g id="cadeau-o"><rect x="-5" y="-8" width="10" height="8" fill="#E5B000"/><rect x="-1.1" y="-8" width="2.2" height="8" fill="#C8102E"/><rect x="-5" y="-4.6" width="10" height="2" fill="#C8102E"/></g>
+
+ <linearGradient id="vert" x1="0" x2="1"><stop offset="0" stop-color="#2F7A4C"/><stop offset=".55" stop-color="#1E5636"/><stop offset="1" stop-color="#113524"/></linearGradient>
+ <g id="sapin">
+  <rect x="-2" y="0" width="4" height="6" fill="#5b3a1e"/>
+  <path d="M0 -46 Q1.8 -36.4 7.0 -28.5 L4.7 -32.6 L2.3 -29.2 L-0.0 -32.8 L-2.3 -29.2 L-4.7 -33.0 L-7.0 -28.5 Q-1.8 -36.4 0 -46Z" fill="url(#vert)"/><path d="M0 -38 Q2.8 -27.2 11.0 -18.5 L8.2 -22.5 L5.5 -20.0 L2.8 -23.2 L0.0 -19.6 L-2.8 -22.6 L-5.5 -18.6 L-8.2 -22.9 L-11.0 -18.5 Q-2.8 -27.2 0 -38Z" fill="url(#vert)"/><path d="M0 -29 Q3.8 -17.6 15.0 -8.5 L12.0 -13.2 L9.0 -9.3 L6.0 -13.0 L3.0 -9.8 L0.0 -13.0 L-3.0 -8.8 L-6.0 -12.9 L-9.0 -9.0 L-12.0 -13.1 L-15.0 -8.5 Q-3.8 -17.6 0 -29Z" fill="url(#vert)"/><path d="M0 -19 Q4.8 -7.0 19.0 2.5 L15.8 -1.5 L12.7 2.1 L9.5 -2.0 L6.3 1.4 L3.2 -1.4 L0.0 2.2 L-3.2 -1.9 L-6.3 2.0 L-9.5 -2.3 L-12.7 2.0 L-15.8 -2.3 L-19.0 2.5 Q-4.8 -7.0 0 -19Z" fill="url(#vert)"/><path d="M-1.4 -42.0 Q0 -46.0 1.4 -42.0 Q0 -39.5 -1.4 -42.0Z M3.1 -30.5 Q4.9 -34.0 6.6 -29.5 Q4.9 -31.5 3.1 -30.5Z M-6.6 -29.5 Q-4.9 -34.0 -3.1 -30.5 Q-4.9 -31.5 -6.6 -29.5Z" fill="#fff"/><path d="M-2.2 -34.0 Q0 -38.0 2.2 -34.0 Q0 -31.5 -2.2 -34.0Z M5.0 -20.5 Q7.7 -24.0 10.4 -19.5 Q7.7 -21.5 5.0 -20.5Z M-10.4 -19.5 Q-7.7 -24.0 -5.0 -20.5 Q-7.7 -21.5 -10.4 -19.5Z" fill="#fff"/><path d="M-3.0 -25.0 Q0 -29.0 3.0 -25.0 Q0 -22.5 -3.0 -25.0Z M6.8 -10.5 Q10.5 -14.0 14.2 -9.5 Q10.5 -11.5 6.8 -10.5Z M-14.2 -9.5 Q-10.5 -14.0 -6.8 -10.5 Q-10.5 -11.5 -14.2 -9.5Z" fill="#fff"/><path d="M-3.8 -15.0 Q0 -19.0 3.8 -15.0 Q0 -12.5 -3.8 -15.0Z M8.6 0.5 Q13.3 -3.0 18.1 1.5 Q13.3 -0.5 8.6 0.5Z M-18.1 1.5 Q-13.3 -3.0 -8.6 0.5 Q-13.3 -0.5 -18.1 1.5Z" fill="#fff"/>
+ </g>
+<g id="sapin-decore">
+  <g transform="scale(1.9)"><use xlink:href="#sapin"/></g>
+  <path d="M-12 -62 Q4 -54 14 -66" stroke="#F5C518" stroke-width="1.6" fill="none"/>
+  <path d="M-22 -40 Q2 -28 24 -44" stroke="#F5C518" stroke-width="1.6" fill="none"/>
+  <path d="M-32 -16 Q0 -2 34 -20" stroke="#F5C518" stroke-width="1.6" fill="none"/>
+  <circle cx="-6" cy="-58" r="3" fill="url(#bR)"/><circle cx="9" cy="-60" r="2.6" fill="url(#bO)"/>
+  <circle cx="-14" cy="-36" r="3.4" fill="url(#bO)"/><circle cx="4" cy="-32" r="3.4" fill="url(#bR)"/><circle cx="18" cy="-38" r="3" fill="url(#bR)"/>
+  <circle cx="-24" cy="-12" r="3.6" fill="url(#bR)"/><circle cx="-6" cy="-6" r="3.6" fill="url(#bO)"/><circle cx="12" cy="-8" r="3.6" fill="url(#bR)"/><circle cx="27" cy="-15" r="3.2" fill="url(#bO)"/>
+  <g fill="#fff6c2"><circle cx="-18" cy="-50" r="1.3"/><circle cx="14" cy="-50" r="1.3"/><circle cx="-2" cy="-44" r="1.3"/><circle cx="-30" cy="-26" r="1.3"/><circle cx="26" cy="-28" r="1.3"/><circle cx="2" cy="-18" r="1.3"/></g>
+  <path d="M0 -96 l3.2 6.6 7.2.8-5.4 4.8 1.6 7.1L0 -80.6l-6.6 3.7 1.6-7.1-5.4-4.8 7.2-.8z" fill="#F5C518" stroke="#c99400" stroke-width=".6"/>
+ </g>
+</defs>
+<path d="M0 66 Q120 34 240 58 T480 50 T640 66 V110 H0Z" fill="#EEF3F8"/>
+<g transform="translate(150 48) scale(.7)"><use xlink:href="#sapin"/></g>
+<g transform="translate(410 48) scale(.75)"><use xlink:href="#sapin"/></g>
+<path d="M0 80 Q80 60 160 76 T320 70 T480 78 T640 80 V110 H0Z" fill="#fff"/>
+<g transform="translate(52 74)"><use xlink:href="#sapin"/></g>
+<g transform="translate(84 72) scale(.7)"><use xlink:href="#sapin"/></g>
+<g transform="translate(316 70) scale(.9)"><use xlink:href="#sapin"/></g>
+<g transform="translate(540 76) scale(.8)"><use xlink:href="#sapin"/></g>
+<g transform="translate(572 78) scale(.6)"><use xlink:href="#sapin"/></g>
+<!-- bonhomme de neige -->
+<g transform="translate(448 78)">
+ <circle cy="-8" r="9" fill="#fff" stroke="#d5dde6"/><circle cy="-22" r="6.5" fill="#fff" stroke="#d5dde6"/>
+ <rect x="-5" y="-34" width="10" height="7" rx="1" fill="#1C1D1F"/><rect x="-7" y="-28" width="14" height="2" fill="#1C1D1F"/>
+ <path d="M0-21 l6 1.5-6 1z" fill="#F28C28"/><circle cx="-2.3" cy="-24" r=".9" fill="#1C1D1F"/><circle cx="2.3" cy="-24" r=".9" fill="#1C1D1F"/>
+ <path d="M-6-16 h12" stroke="#C8102E" stroke-width="2.4"/><path d="M4-16 l2 6" stroke="#C8102E" stroke-width="2.2"/>
+ <path d="M-8-12 L-17-18 M8-12 L17-18" stroke="#7a4a24" stroke-width="1.4"/>
+</g>
+
+<!-- grand sapin de Noël décoré et pile de cadeaux -->
+<g transform="translate(218 82)"><use xlink:href="#sapin-decore"/></g>
+<g transform="translate(203 97)"><use xlink:href="#cadeau-r"/></g>
+<g transform="translate(232 98)"><use xlink:href="#cadeau-v"/></g>
+<g transform="translate(218 100)"><use xlink:href="#cadeau-o"/></g>
+<g transform="translate(246 100)"><use xlink:href="#cadeau-r" transform="scale(.7)"/></g>
+<!-- sucre d'orge -->
+<g transform="translate(372 84) rotate(-8)">
+ <path d="M0 0 V-22 a6 6 0 0 1 12 0" fill="none" stroke="#b9c3cc" stroke-width="5.4" stroke-linecap="round"/>
+ <path d="M0 0 V-22 a6 6 0 0 1 12 0" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+ <path d="M0 0 V-22 a6 6 0 0 1 12 0" fill="none" stroke="#C8102E" stroke-width="4" stroke-dasharray="2.5 3.5"/>
+</g>
+<!-- petit chalet illuminé avec couronne -->
+<g transform="translate(600 84)">
+ <rect x="-15" y="-18" width="30" height="18" fill="#7a4a24"/>
+ <path d="M-19 -17 L0 -32 L19 -17Z" fill="#5b3a1e"/><path d="M-20 -16 L0 -33 L20 -16 L17 -15 L0 -29 L-17 -15Z" fill="#fff"/>
+ <rect x="-11" y="-13" width="7" height="7" fill="#FFD66B"/><rect x="4" y="-13" width="7" height="7" fill="#FFD66B"/>
+ <circle cx="0" cy="-22" r="3" fill="none" stroke="#1F6B3A" stroke-width="2"/><circle cx="0" cy="-19.5" r="1" fill="#C8102E"/>
+ <path d="M-15 -17 Q-10 -14 -5 -17 Q0 -14 5 -17 Q10 -14 15 -17" fill="none" stroke="#F5C518" stroke-width=".8" stroke-dasharray="1 2"/>
+</g>
+<g transform="translate(574 87)"><use xlink:href="#cadeau-v"/></g>
+</svg>

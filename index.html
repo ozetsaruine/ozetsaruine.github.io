@@ -284,6 +284,8 @@ h1,h2,h3{font-family:var(--f-titre);font-weight:700;line-height:1.1;margin:0;tex
 footer{text-align:center;color:var(--gris);font-size:15px;padding-block:56px calc(40px + env(safe-area-inset-bottom,0px))}
 footer p{margin:0 auto 18px;max-width:52ch}
 </style>
+<link rel="stylesheet" href="noel.css">
+<script src="noel.js"></script>
 </head><body>
 
 <!-- ============ PAGE DE LIENS (style Linktree) ============
@@ -383,7 +385,7 @@ html.lt-off #lt{display:none}
     </a>
     <button type="button" class="burger" aria-expanded="false" aria-controls="tiroir" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
     <div class="tiroir" id="tiroir">
-    <div class="liens"><a href="#projets">Mes projets</a><a href="outils.html">Mes outils</a><a href="#videos">Vidéos</a><a href="#contact">Contact</a></div>
+    <div class="liens"><a href="noel.html" class="lien-noel">🎄 Noël</a><a href="#projets">Mes projets</a><a href="outils.html">Mes outils</a><a href="#videos">Vidéos</a><a href="#contact">Contact</a></div>
     <div class="reseaux">
       <button type="button" id="reseaux-btn" aria-expanded="false" aria-controls="reseaux-menu">@ozir_off <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
       <ul class="menu" id="reseaux-menu" hidden>
@@ -398,6 +400,7 @@ html.lt-off #lt{display:none}
 </nav>
 
 <header class="hero">
+  <div class="boules-accueil" aria-hidden="true"></div>
   <div class="wrap">
     <div class="hero-grille">
     <div class="hero-texte">
@@ -413,6 +416,11 @@ html.lt-off #lt{display:none}
       <span class="co-icone" aria-hidden="true">🧰</span>
       <span class="co-texte"><b>Ma caisse à outils</b><span>Tous les outils du chantier, rangés par type de travaux</span></span>
       <span class="co-fleche" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    </a>
+    <a class="carte-noel" href="noel.html" data-goatcounter-click="autre-page-noel">
+      <span class="cn-icone" aria-hidden="true">🎄</span>
+      <span><b>La boutique de Noël</b><span>Mes décos et des idées de cadeaux atypiques</span></span>
+      <span class="cn-fleche" aria-hidden="true">→</span>
     </a>
     </div>
     <div class="portrait">

@@ -14,7 +14,7 @@
   "taille_ko": 31,
   "page": "https://www.leroymerlin.fr/produits/pistolet-a-peinture-haute-pression-wagner-hea-control-pro-250r-550w-79541924.html"
  },
- "_le": "2026-12-02T17:01:14+00:00",
+ "_le": "2026-12-02T17:04:26+00:00",
  "chaux-hydraulique-prb": {
   "ok": true,
   "taille_ko": 46,
@@ -733,5 +733,65 @@
   "ok": true,
   "taille_ko": 39,
   "page": "https://www.carrefour.fr/p/2-flocons-de-neige-3d-en-bois-pour-sapin-de-noel-4006166797767"
+ },
+ "cmp-a-grappe": {
+  "ok": true,
+  "taille_ko": 27,
+  "page": "https://www.action.com/fr-fr/p/3225239/"
+ },
+ "cmp-a-bougies": {
+  "ok": true,
+  "taille_ko": 14,
+  "page": "https://www.action.com/fr-fr/p/3224930/"
+ },
+ "cmp-a-sapins": {
+  "ok": true,
+  "taille_ko": 25,
+  "page": "https://www.action.com/fr-fr/p/3206725/"
+ },
+ "cmp-a-xl": {
+  "ok": true,
+  "taille_ko": 25,
+  "page": "https://www.action.com/fr-fr/p/3009932/"
+ },
+ "cmp-a-papier": {
+  "ok": true,
+  "taille_ko": 18,
+  "page": "https://www.action.com/fr-fr/p/3002396/"
+ },
+ "cmp-a-son": {
+  "ok": true,
+  "taille_ko": 17,
+  "page": "https://www.action.com/fr-fr/p/3206733/"
+ },
+ "cmp-a-gnome": {
+  "ok": true,
+  "taille_ko": 7,
+  "page": "https://www.action.com/fr-fr/p/3206746/"
+ },
+ "cmp-c-grappe": {
+  "ok": true,
+  "taille_ko": 35,
+  "page": "https://www.carrefour.fr/p/x-8720573269155"
+ },
+ "cmp-c-sapins": {
+  "ok": true,
+  "taille_ko": 26,
+  "page": "https://www.carrefour.fr/p/x-3560237283203"
+ },
+ "cmp-c-xl": {
+  "ok": true,
+  "taille_ko": 39,
+  "page": "https://www.carrefour.fr/p/x-3616959299289"
+ },
+ "cmp-c-gnome": {
+  "ok": true,
+  "taille_ko": 12,
+  "page": "https://www.carrefour.fr/p/x-3616952984922"
+ },
+ "cmp-c-gnome43": {
+  "ok": true,
+  "taille_ko": 12,
+  "page": "https://www.carrefour.fr/p/x-3617702915937"
  }
 }

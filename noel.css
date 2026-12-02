@@ -34,3 +34,14 @@ html.noel .boules-accueil{display:block;position:absolute;top:0;right:max(16px,c
   background:url(images/noel/boules-accueil.svg) top right/100% auto no-repeat;pointer-events:none;z-index:2}
 @media (prefers-reduced-motion:no-preference){html.noel .boules-accueil{transform-origin:top center;animation:noel-balance 6s ease-in-out infinite alternate}}
 @keyframes noel-balance{from{transform:rotate(-.8deg)}to{transform:rotate(.8deg)}}
+/* Petites décos de Noël sur chaque projet de l'accueil (une différente selon le projet) */
+html.noel .projet{position:relative;overflow:visible}
+html.noel .projet::before{content:"";position:absolute;pointer-events:none;z-index:3;background:url(images/noel/deco-houx.svg) center/contain no-repeat;
+  width:78px;height:60px;top:-22px;right:22px}
+html.noel .projet:nth-child(4n+2)::before{background-image:url(images/noel/deco-boule.svg);width:34px;height:70px;top:-6px;right:34px}
+html.noel .projet:nth-child(4n+3)::before{background-image:url(images/noel/deco-sucre.svg);width:40px;height:64px;top:-26px;right:30px;transform:rotate(14deg)}
+html.noel .projet:nth-child(4n)::before{background-image:url(images/noel/deco-cadeau.svg);width:56px;height:52px;top:-24px;right:26px;transform:rotate(-8deg)}
+/* neige posée sur le haut de chaque carte */
+html.noel .projet::after{content:"";position:absolute;left:14px;right:14px;top:-5px;height:22px;pointer-events:none;z-index:2;
+  background:url(images/noel/neige-bord.svg) 0 0/160px 22px repeat-x}
+@media (max-width:600px){html.noel .projet::before{transform:scale(.8);transform-origin:top right}}

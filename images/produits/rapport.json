@@ -14,7 +14,7 @@
   "taille_ko": 31,
   "page": "https://www.leroymerlin.fr/produits/pistolet-a-peinture-haute-pression-wagner-hea-control-pro-250r-550w-79541924.html"
  },
- "_le": "2026-12-02T14:11:44+00:00",
+ "_le": "2026-12-02T15:58:52+00:00",
  "chaux-hydraulique-prb": {
   "ok": true,
   "taille_ko": 46,
@@ -643,5 +643,9 @@
   "ok": true,
   "taille_ko": 6,
   "page": "https://www.darty.com/nav/achat/informatique/imprimante-imprimante/imprimante_photo/canon_zoemini_2_rose_dore.html"
+ },
+ "noel-plaid-terraillon-koomy": {
+  "ok": false,
+  "erreur": "HTTPError: HTTP Error 403: Forbidden"
  }
 }

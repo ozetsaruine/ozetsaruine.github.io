@@ -23,7 +23,9 @@ html.noel .carte-noel span span{opacity:.9;font-size:14px}
 html.noel .carte-noel .cn-icone{font-size:30px}
 html.noel .carte-noel .cn-fleche{margin-left:auto;font-size:22px}
 html.noel .carte-noel:hover{background:#A50D26}
-html.noel .lien-noel{color:var(--noel-rouge)!important;font-weight:700}
+html.noel .lien-noel{display:inline-flex!important;align-items:center;gap:6px;background:var(--noel-rouge);color:#fff!important;font-weight:600;border-radius:999px;padding:9px 16px!important;text-decoration:none}
+html.noel .lien-noel:hover{background:#A50D26;color:#fff!important}
+html.noel .lien-noel[aria-current]{box-shadow:0 0 0 2px #fff,0 0 0 4px var(--noel-rouge)}
 .lien-noel{display:none}html.noel .lien-noel{display:inline}
 /* Flocons */
 #noel-neige{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
@@ -48,3 +50,4 @@ html.noel .projet::after{content:"";position:absolute;left:14px;right:14px;top:-
 
 /* Neige de toute la page : derrière tout le contenu */
 #noel-neige-page{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1}
+@media (max-width:900px){html.noel .lien-noel{margin:26px 0 10px;align-self:flex-start;width:max-content}}

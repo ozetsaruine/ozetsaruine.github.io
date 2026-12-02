@@ -14,7 +14,7 @@
   "taille_ko": 31,
   "page": "https://www.leroymerlin.fr/produits/pistolet-a-peinture-haute-pression-wagner-hea-control-pro-250r-550w-79541924.html"
  },
- "_le": "2026-12-02T17:19:21+00:00",
+ "_le": "2026-12-02T17:21:06+00:00",
  "chaux-hydraulique-prb": {
   "ok": true,
   "taille_ko": 46,
@@ -898,5 +898,15 @@
   "ok": true,
   "taille_ko": 11,
   "page": "https://www.carrefour.fr/p/pull-de-noel-femme-marine-m-tex-3617703179796"
+ },
+ "noel-pull-ourson": {
+  "ok": true,
+  "taille_ko": 13,
+  "page": "https://www.carrefour.fr/p/pull-de-noel-homme-ecru-m-tex-3617703197523"
+ },
+ "noel-chaussettes-rennes": {
+  "ok": true,
+  "taille_ko": 20,
+  "page": "https://www.carrefour.fr/p/chaussettes-de-noel-femme-rouge-t35-37-tex-3616959429402"
  }
 }

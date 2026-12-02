@@ -14,7 +14,7 @@
   "taille_ko": 31,
   "page": "https://www.leroymerlin.fr/produits/pistolet-a-peinture-haute-pression-wagner-hea-control-pro-250r-550w-79541924.html"
  },
- "_le": "2026-12-02T17:08:36+00:00",
+ "_le": "2026-12-02T17:10:12+00:00",
  "chaux-hydraulique-prb": {
   "ok": true,
   "taille_ko": 46,
@@ -838,5 +838,15 @@
   "ok": true,
   "taille_ko": 37,
   "page": "https://media.monoprix.fr/assets/images/fashion/3614914083614/0/1900x1900.jpg"
+ },
+ "cmp-ch-f-rouge": {
+  "ok": true,
+  "taille_ko": 20,
+  "page": "https://media.carrefour.fr/media/referential/media/7568edef9f1a408abf683dbc0bf1bcbe/p_540x540/3616959429402_0.jpg"
+ },
+ "cmp-ch-f-ecru": {
+  "ok": true,
+  "taille_ko": 17,
+  "page": "https://media.carrefour.fr/media/referential/media/1240d711e01a485e835802bed3c23c42/p_540x540/3616959429389_0.jpg"
  }
 }

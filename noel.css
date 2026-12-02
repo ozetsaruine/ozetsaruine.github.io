@@ -61,3 +61,4 @@ html.noel #liste-outils>.groupe::after{content:"";position:absolute;left:14px;ri
   background:url(images/noel/neige-bord.svg) 0 0/160px 22px repeat-x,url(images/noel/stalactites.svg) 7px 8px/160px 20px repeat-x}
 @media (max-width:600px){html.noel #liste-outils>.groupe::before{transform:scale(.8);transform-origin:top right}}
 @media (max-width:600px){html.noel #liste-outils>.groupe>h4{padding-right:52px}}
+html.noel .reseaux{z-index:7}html.noel .menu{z-index:7}

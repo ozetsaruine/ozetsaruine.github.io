@@ -45,3 +45,6 @@ html.noel .projet:nth-child(4n)::before{background-image:url(images/noel/deco-ca
 html.noel .projet::after{content:"";position:absolute;left:14px;right:14px;top:-5px;height:22px;pointer-events:none;z-index:2;
   background:url(images/noel/neige-bord.svg) 0 0/160px 22px repeat-x}
 @media (max-width:600px){html.noel .projet::before{transform:scale(.8);transform-origin:top right}}
+
+/* Neige de toute la page : derrière tout le contenu */
+#noel-neige-page{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1}

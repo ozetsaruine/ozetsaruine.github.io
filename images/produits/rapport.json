@@ -14,7 +14,7 @@
   "taille_ko": 31,
   "page": "https://www.leroymerlin.fr/produits/pistolet-a-peinture-haute-pression-wagner-hea-control-pro-250r-550w-79541924.html"
  },
- "_le": "2026-12-02T17:22:48+00:00",
+ "_le": "2026-12-02T17:55:35+00:00",
  "chaux-hydraulique-prb": {
   "ok": true,
   "taille_ko": 46,
@@ -913,5 +913,25 @@
   "ok": true,
   "taille_ko": 33,
   "page": "https://www.leroymerlin.fr/produits/casque-antibruit-snr-33-db-3m-worktunes-connect-97677569.html"
+ },
+ "cmp-koze": {
+  "ok": true,
+  "taille_ko": 29,
+  "page": "https://media.adeo.com/media/1549670/media.jpg"
+ },
+ "cmp-dipsy": {
+  "ok": true,
+  "taille_ko": 21,
+  "page": "https://media.adeo.com/media/3443956/media.png"
+ },
+ "cmp-bokken": {
+  "ok": true,
+  "taille_ko": 6,
+  "page": "https://media.adeo.com/media/3178854/media.png"
+ },
+ "cmp-basic": {
+  "ok": true,
+  "taille_ko": 32,
+  "page": "https://media.adeo.com/media/447924/media.jpg"
  }
 }

@@ -14,7 +14,7 @@
   "taille_ko": 31,
   "page": "https://www.leroymerlin.fr/produits/pistolet-a-peinture-haute-pression-wagner-hea-control-pro-250r-550w-79541924.html"
  },
- "_le": "2026-12-02T16:11:03+00:00",
+ "_le": "2026-12-02T16:19:21+00:00",
  "chaux-hydraulique-prb": {
   "ok": true,
   "taille_ko": 46,
@@ -663,5 +663,20 @@
   "ok": true,
   "taille_ko": 16,
   "page": "https://www.rowenta.fr/p/x-pert-580-aspirateur-balai-sans-fil-performances-de-nettoyage-efficaces-150-w-40-min/7211005434"
+ },
+ "noel-teifoc-maison": {
+  "ok": true,
+  "taille_ko": 23,
+  "page": "noel"
+ },
+ "noel-cathy-flower-house": {
+  "ok": true,
+  "taille_ko": 58,
+  "page": "noel"
+ },
+ "noel-dremel-versatip": {
+  "ok": true,
+  "taille_ko": 15,
+  "page": "noel"
  }
 }

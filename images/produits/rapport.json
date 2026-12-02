@@ -14,7 +14,7 @@
   "taille_ko": 31,
   "page": "https://www.leroymerlin.fr/produits/pistolet-a-peinture-haute-pression-wagner-hea-control-pro-250r-550w-79541924.html"
  },
- "_le": "2026-11-17T20:01:50+00:00",
+ "_le": "2026-12-02T13:51:32+00:00",
  "chaux-hydraulique-prb": {
   "ok": true,
   "taille_ko": 46,
@@ -558,5 +558,75 @@
   "ok": true,
   "taille_ko": 9,
   "page": "https://www.leroymerlin.fr/produits/mastic-silicone-sika-sikaseal-180-salle-de-bain-carrelage-gachette-blanc-200ml-88779260.html"
+ },
+ "noel-noeud-or": {
+  "ok": true,
+  "taille_ko": 22,
+  "page": "https://www.carrefour.fr/p/noeud-de-noel-dore-paillete-25x20cm-3615004670141"
+ },
+ "noel-papier-reversible-25m": {
+  "ok": true,
+  "taille_ko": 6,
+  "page": "https://www.carrefour.fr/p/papier-cadeaux-reversible-25m-double-face-3266790037375"
+ },
+ "noel-papier-cadeau-2m": {
+  "ok": true,
+  "taille_ko": 8,
+  "page": "https://www.carrefour.fr/p/rouleau-d-emballage-0-70x2m-les-couleurs-de-l-emballage-3266790035319"
+ },
+ "noel-boule-sequin": {
+  "ok": true,
+  "taille_ko": 25,
+  "page": "https://www.carrefour.fr/p/boule-de-noel-8cm-sequin-carrefour-3616959289464"
+ },
+ "noel-boule-doree": {
+  "ok": true,
+  "taille_ko": 20,
+  "page": "https://www.carrefour.fr/p/boule-de-noel-dore-8cm-carrefour-home-3616958202754"
+ },
+ "noel-mini-noeuds-velours": {
+  "ok": true,
+  "taille_ko": 16,
+  "page": "https://www.carrefour.fr/p/mini-noeuds-de-noel-en-velours-rouge-8-x-1-5-x-10-cm-carrefour-home-3617702756721"
+ },
+ "noel-boule-blanche": {
+  "ok": true,
+  "taille_ko": 12,
+  "page": "https://www.carrefour.fr/p/boule-de-noel-8-cm-blanche-carrefour-home-3617702751016"
+ },
+ "noel-noeud-etoile": {
+  "ok": true,
+  "taille_ko": 34,
+  "page": "https://www.carrefour.fr/p/decoration-de-noel-noeud-ou-etoile-en-plastique-a-suspendre-carrefour-home-3617702759265"
+ },
+ "noel-suspension-cadeau": {
+  "ok": true,
+  "taille_ko": 14,
+  "page": "https://www.carrefour.fr/p/suspension-boite-cadeau-de-noel-6x6x8-5-cm-en-papier-bleu-carrefour-home-3617702751047"
+ },
+ "noel-boule-fourrure": {
+  "ok": true,
+  "taille_ko": 14,
+  "page": "https://www.carrefour.fr/p/boule-de-noel-en-fourrure-8cm-carrefour-3616958201405"
+ },
+ "noel-tapis-neige": {
+  "ok": true,
+  "taille_ko": 5,
+  "page": "https://www.carrefour.fr/p/tapis-de-neige-de-noel-paillette-30x300cm-atmosphera-3560238962879"
+ },
+ "noel-verre-paille": {
+  "ok": true,
+  "taille_ko": 11,
+  "page": "https://www.carrefour.fr/p/verre-de-noel-avec-paille-pain-d-epice-carrefour-home-3616953064647"
+ },
+ "noel-veilleuse-pingouin": {
+  "ok": true,
+  "taille_ko": 8,
+  "page": "https://www.carrefour.fr/p/veilleuse-pingouin-carrefour-3617702952048"
+ },
+ "noel-clochettes": {
+  "ok": true,
+  "taille_ko": 20,
+  "page": "https://www.carrefour.fr/p/suspension-clochettes-metal-rouge-ou-blanc-avec-motif-feuille-coloris-aleatoire-carrefour-home-3617702746449"
  }
 }

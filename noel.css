@@ -57,7 +57,7 @@ html.noel #liste-outils>.groupe::before{content:"";position:absolute;pointer-eve
 html.noel #liste-outils>#rubrique-0::before{background-image:url(images/noel/deco-cadeau.svg);width:56px;height:52px;top:-24px;right:26px;transform:rotate(-8deg)}
 html.noel #liste-outils>#rubrique-1::before{background-image:url(images/noel/deco-houx.svg);width:78px;height:60px;top:-22px;right:22px}
 html.noel #liste-outils>#rubrique-2::before{background-image:url(images/noel/deco-boule.svg);width:34px;height:70px;top:-6px;right:34px}
-html.noel #liste-outils>.groupe::after{content:"";position:absolute;left:14px;right:14px;top:-5px;height:22px;pointer-events:none;z-index:2;
-  background:url(images/noel/neige-bord.svg) 0 0/160px 22px repeat-x}
+html.noel #liste-outils>.groupe::after{content:"";position:absolute;left:14px;right:14px;top:-5px;height:28px;pointer-events:none;z-index:2;
+  background:url(images/noel/neige-bord.svg) 0 0/160px 22px repeat-x,url(images/noel/stalactites.svg) 7px 8px/160px 20px repeat-x}
 @media (max-width:600px){html.noel #liste-outils>.groupe::before{transform:scale(.8);transform-origin:top right}}
 @media (max-width:600px){html.noel #liste-outils>.groupe>h4{padding-right:52px}}

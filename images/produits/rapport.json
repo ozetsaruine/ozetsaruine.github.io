@@ -14,7 +14,7 @@
   "taille_ko": 31,
   "page": "https://www.leroymerlin.fr/produits/pistolet-a-peinture-haute-pression-wagner-hea-control-pro-250r-550w-79541924.html"
  },
- "_le": "2026-12-02T17:07:09+00:00",
+ "_le": "2026-12-02T17:08:36+00:00",
  "chaux-hydraulique-prb": {
   "ok": true,
   "taille_ko": 46,
@@ -798,5 +798,45 @@
   "ok": true,
   "taille_ko": 22,
   "page": "https://www.carrefour.fr/p/x-3560231247454"
+ },
+ "cmp-p-tex-ecru": {
+  "ok": true,
+  "taille_ko": 13,
+  "page": "https://media.carrefour.fr/media/referential/media/b4a5a34a7eda43738e5c1ac2f448b971/p_540x540/3617703197530_0.jpg"
+ },
+ "cmp-p-season": {
+  "ok": true,
+  "taille_ko": 27,
+  "page": "https://media.carrefour.fr/media/referential/media/6d5006630bf4464cb2c0c811e09f3abd/p_540x540/5060556719356_0.jpg"
+ },
+ "cmp-p-tex-vert": {
+  "ok": true,
+  "taille_ko": 15,
+  "page": "https://media.carrefour.fr/media/referential/media/76fd254eb04842c7a5ebdb5505791ae7/p_540x540/3617703132289_0.jpg"
+ },
+ "cmp-p-grinch": {
+  "ok": true,
+  "taille_ko": 12,
+  "page": "https://media.carrefour.fr/media/referential/media/2228e50d5f6d4381bb0a1a57cc345455/p_540x540/3532180404608_0.jpg"
+ },
+ "cmp-p-tex-femme": {
+  "ok": true,
+  "taille_ko": 15,
+  "page": "https://media.carrefour.fr/media/referential/media/80ccd8b236c7448f9ee45a51391c4266/p_540x540/3617703197295_0.jpg"
+ },
+ "cmp-ch-tex": {
+  "ok": true,
+  "taille_ko": 28,
+  "page": "https://media.carrefour.fr/media/referential/media/52cd29275bb14d8a9e71ef694ed32310/p_540x540/3617702841588_0.jpg"
+ },
+ "cmp-p-mono-cam": {
+  "ok": true,
+  "taille_ko": 23,
+  "page": "https://media.monoprix.fr/assets/images/fashion/3614914082914/0/1900x1900.jpg"
+ },
+ "cmp-p-mono-rond": {
+  "ok": true,
+  "taille_ko": 37,
+  "page": "https://media.monoprix.fr/assets/images/fashion/3614914083614/0/1900x1900.jpg"
  }
 }

@@ -14,7 +14,7 @@
   "taille_ko": 31,
   "page": "https://www.leroymerlin.fr/produits/pistolet-a-peinture-haute-pression-wagner-hea-control-pro-250r-550w-79541924.html"
  },
- "_le": "2026-12-02T17:21:06+00:00",
+ "_le": "2026-12-02T17:22:48+00:00",
  "chaux-hydraulique-prb": {
   "ok": true,
   "taille_ko": 46,
@@ -908,5 +908,10 @@
   "ok": true,
   "taille_ko": 20,
   "page": "https://www.carrefour.fr/p/chaussettes-de-noel-femme-rouge-t35-37-tex-3616959429402"
+ },
+ "noel-3m-worktunes": {
+  "ok": true,
+  "taille_ko": 33,
+  "page": "https://www.leroymerlin.fr/produits/casque-antibruit-snr-33-db-3m-worktunes-connect-97677569.html"
  }
 }

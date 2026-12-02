@@ -14,7 +14,7 @@
   "taille_ko": 31,
   "page": "https://www.leroymerlin.fr/produits/pistolet-a-peinture-haute-pression-wagner-hea-control-pro-250r-550w-79541924.html"
  },
- "_le": "2026-12-02T17:58:54+00:00",
+ "_le": "2026-12-02T17:59:46+00:00",
  "chaux-hydraulique-prb": {
   "ok": true,
   "taille_ko": 46,
@@ -958,5 +958,10 @@
   "ok": true,
   "taille_ko": 13,
   "page": "https://media.adeo.com/media/6110738/media.png"
+ },
+ "noel-lampe-pop-orange": {
+  "ok": true,
+  "taille_ko": 11,
+  "page": "https://www.leroymerlin.fr/produits/lampe-pop-u-orange-ceramique-h-31-cm-g9-91857662.html"
  }
 }

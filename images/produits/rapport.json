@@ -14,7 +14,7 @@
   "taille_ko": 31,
   "page": "https://www.leroymerlin.fr/produits/pistolet-a-peinture-haute-pression-wagner-hea-control-pro-250r-550w-79541924.html"
  },
- "_le": "2026-12-02T16:53:55+00:00",
+ "_le": "2026-12-02T16:59:50+00:00",
  "chaux-hydraulique-prb": {
   "ok": true,
   "taille_ko": 46,
@@ -698,5 +698,40 @@
   "ok": true,
   "taille_ko": 14,
   "page": "https://www.carrefour.fr/p/bougies-led-blanche-carrefour-home-3560238556948"
+ },
+ "cmp-mdm-mug": {
+  "ok": true,
+  "taille_ko": 8,
+  "page": "https://www.maisonsdumonde.com/FR/fr/p/mug-renne-en-gres-marron-blanc-et-rouge-244617.htm"
+ },
+ "cmp-mdm-chaussette": {
+  "ok": true,
+  "taille_ko": 15,
+  "page": "https://www.maisonsdumonde.com/FR/fr/p/chaussette-de-noel-motifs-tartan-rouge-et-vert-237155.htm"
+ },
+ "cmp-mdm-flocon": {
+  "ok": true,
+  "taille_ko": 10,
+  "page": "https://www.maisonsdumonde.com/FR/fr/p/suspension-flocon-blanc-et-marron-noel-208443.htm"
+ },
+ "cmp-mdm-papier": {
+  "ok": true,
+  "taille_ko": 8,
+  "page": "https://www.maisonsdumonde.com/FR/fr/p/papier-cadeau-de-noel-motif-tartan-rouge-vert-et-dore-l200-traditional-christmas-245720.htm"
+ },
+ "cmp-mono-mug": {
+  "ok": true,
+  "taille_ko": 8,
+  "page": "https://www.monoprix.fr/p/maison/tasses-mugs/mug-avec-pere-noel-50cl-6943748.html"
+ },
+ "cmp-mono-chaussette": {
+  "ok": true,
+  "taille_ko": 29,
+  "page": "https://www.monoprix.fr/p/chaussette-de-noel-a-suspendre----modele-aleatoire---37-cm-6639487.html"
+ },
+ "cmp-carr-flocon": {
+  "ok": true,
+  "taille_ko": 39,
+  "page": "https://www.carrefour.fr/p/2-flocons-de-neige-3d-en-bois-pour-sapin-de-noel-4006166797767"
  }
 }

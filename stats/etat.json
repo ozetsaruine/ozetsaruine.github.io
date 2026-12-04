@@ -1,9 +1,5 @@
 {
- "ok": true,
- "message": "Stats à jour",
- "le": "2026-12-03T06:22:47+00:00",
- "du": "2026-11-01",
- "au": "2026-12-03",
- "visites": 3014,
- "clics": 1982
+ "ok": false,
+ "message": "GoatCounter a répondu 404 à /stats/total {\"start\": \"2026-11-01T00:00:00Z\", \"end\": \"2026-12-04T23:59:59Z\"} : {\"error\":\"not found\"}",
+ "le": "2026-12-04T04:22:48+00:00"
 }

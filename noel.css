@@ -97,3 +97,9 @@ html.noel .fleche-noel .fn-fleche{flex:none;margin-bottom:-14px}
   html.noel .fleche-noel .fn-fleche-l{animation:noel-fleche-d 1s ease-in-out infinite alternate}
 }
 @keyframes noel-fleche-d{from{transform:translate(0,0)}to{transform:translate(7px,4px)}}
+/* Couleurs finales (5 déc.) : texte et flèche en rouge, avec un petit contour blanc */
+@media (min-width:901px){
+  html.noel .fleche-noel .fn-texte{color:var(--noel-rouge);-webkit-text-stroke:5px #fff;paint-order:stroke fill;text-shadow:0 3px 8px rgba(120,10,25,.25)}
+  html.noel .fleche-noel .fn-fleche,html.noel .fleche-noel .fn-fleche-l{color:var(--noel-rouge);
+    filter:drop-shadow(1.5px 0 0 #fff) drop-shadow(-1.5px 0 0 #fff) drop-shadow(0 1.5px 0 #fff) drop-shadow(0 -1.5px 0 #fff)}
+}

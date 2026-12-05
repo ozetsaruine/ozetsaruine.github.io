@@ -71,10 +71,8 @@ html.noel .fleche-noel .fn-fleche{flex:none;margin-bottom:-14px}
 
 @media (prefers-reduced-motion:no-preference){
   html.noel .fleche-noel .fn-fleche{animation:noel-fleche 1s ease-in-out infinite alternate}
-  html.noel .fleche-noel .fn-texte{animation:noel-texte 2.2s ease-in-out infinite}
 }
 @keyframes noel-fleche{from{transform:translate(0,0)}to{transform:translate(3px,9px)}}
-@keyframes noel-texte{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(-1deg) scale(1.04)}}
 /* Sur ordinateur : la flèche passe à gauche du texte, et le texte est en blanc (contour rouge pour rester lisible sur le jaune) */
 @media (min-width:901px){
   html.noel .fleche-noel{flex-direction:row-reverse;gap:10px;margin:22px 0 14px 6px}

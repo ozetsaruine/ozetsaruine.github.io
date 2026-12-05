@@ -103,3 +103,9 @@ html.noel .fleche-noel .fn-fleche{flex:none;margin-bottom:-14px}
   html.noel .fleche-noel .fn-fleche,html.noel .fleche-noel .fn-fleche-l{color:var(--noel-rouge);
     filter:drop-shadow(1.5px 0 0 #fff) drop-shadow(-1.5px 0 0 #fff) drop-shadow(0 1.5px 0 #fff) drop-shadow(0 -1.5px 0 #fff)}
 }
+/* Grand écran : la flèche part juste sous le texte et arrive pile sur le bord gauche de la carte de Noël */
+@media (min-width:1760px){
+  html.noel .fleche-noel{bottom:20px}
+  html.noel .fleche-noel .fn-texte{transform:rotate(-7deg)}
+  html.noel .fleche-noel .fn-fleche-l{width:min(220px,100%);height:auto;margin:-2px 0 0 0}
+}

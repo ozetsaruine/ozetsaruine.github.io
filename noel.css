@@ -109,3 +109,14 @@ html.noel .fleche-noel .fn-fleche{flex:none;margin-bottom:-14px}
   html.noel .fleche-noel .fn-texte{transform:rotate(-7deg)}
   html.noel .fleche-noel .fn-fleche-l{width:min(220px,100%);height:auto;margin:-2px 0 0 0}
 }
+/* Texte de la flèche en écriture manuscrite non attachée (Patrick Hand, licence OFL), plus petit, et flèche plus courte, plus près du bouton */
+@font-face{font-family:"Patrick Hand";font-weight:400;font-style:normal;font-display:swap;src:url(fonts/patrick-hand.woff2) format("woff2")}
+html.noel .fleche-noel .fn-texte{font-family:"Patrick Hand","Segoe Print","Comic Sans MS",cursive;font-weight:400;letter-spacing:.01em}
+@media (min-width:901px){
+  html.noel .fleche-noel .fn-texte{font-size:24px;line-height:1.05;-webkit-text-stroke:4px #fff}
+}
+@media (min-width:1760px){
+  html.noel .fleche-noel{right:calc(100% + 8px);bottom:22px;width:min(220px,calc((100vw - 1280px)/2 - 6px))}
+  html.noel .fleche-noel .fn-texte{font-size:clamp(20px,calc((100vw - 1280px)/26),26px)}
+  html.noel .fleche-noel .fn-fleche-l{width:min(150px,100%)}
+}

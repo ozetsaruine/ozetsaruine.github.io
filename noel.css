@@ -64,14 +64,25 @@ html.noel #liste-outils>.groupe::after{content:"";position:absolute;left:14px;ri
 html.noel .reseaux{z-index:7}html.noel .menu{z-index:7}
 /* Flèche « Pas d'idée de cadeau pour Noël ? » qui pointe vers la carte de la boutique de Noël (accueil) */
 .fleche-noel{display:none}
-html.noel .fleche-noel{display:flex;align-items:flex-end;gap:6px;width:max-content;max-width:100%;margin:20px 0 -6px 4px;color:var(--noel-rouge);text-decoration:none}
+html.noel .fleche-noel{pointer-events:none;user-select:none;display:flex;align-items:flex-end;gap:6px;width:max-content;max-width:100%;margin:20px 0 -6px 4px;color:var(--noel-rouge);text-decoration:none}
 html.noel .fleche-noel .fn-texte{font-family:var(--f-titre);font-weight:800;font-size:clamp(22px,3.4vw,30px);line-height:1.05;transform:rotate(-4deg);transform-origin:left bottom;
   text-shadow:0 2px 0 rgba(255,255,255,.55)}
 html.noel .fleche-noel .fn-fleche{flex:none;margin-bottom:-14px}
-html.noel .fleche-noel:hover .fn-texte{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:4px}
+
 @media (prefers-reduced-motion:no-preference){
   html.noel .fleche-noel .fn-fleche{animation:noel-fleche 1s ease-in-out infinite alternate}
   html.noel .fleche-noel .fn-texte{animation:noel-texte 2.2s ease-in-out infinite}
 }
 @keyframes noel-fleche{from{transform:translate(0,0)}to{transform:translate(3px,9px)}}
 @keyframes noel-texte{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(-1deg) scale(1.04)}}
+/* Sur ordinateur : la flèche passe à gauche du texte, et le texte est en blanc (contour rouge pour rester lisible sur le jaune) */
+@media (min-width:901px){
+  html.noel .fleche-noel{flex-direction:row-reverse;gap:10px;margin:22px 0 14px 6px}
+  html.noel .fleche-noel .fn-texte{color:#fff;-webkit-text-stroke:1.5px var(--noel-rouge);paint-order:stroke fill;
+    text-shadow:0 3px 0 var(--noel-rouge),0 6px 14px rgba(200,16,46,.35);transform-origin:right bottom}
+  html.noel .fleche-noel .fn-fleche{transform:scaleX(-1)}
+}
+@media (min-width:901px) and (prefers-reduced-motion:no-preference){
+  html.noel .fleche-noel .fn-fleche{animation:noel-fleche-g 1s ease-in-out infinite alternate}
+}
+@keyframes noel-fleche-g{from{transform:scaleX(-1) translate(0,0)}to{transform:scaleX(-1) translate(3px,9px)}}

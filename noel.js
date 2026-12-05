@@ -37,3 +37,17 @@
       requestAnimationFrame(tour)})(0);
   });
 })();
+
+/* Flèche « Pas d'idée de cadeau pour Noël ? » (grand écran) : on place la pointe pile au milieu de la hauteur du bouton de la boutique de Noël, quelle que soit sa taille réelle. */
+(function(){
+  function caler(){
+    var f=document.querySelector(".fleche-noel"),c=document.querySelector(".carte-noel"),s=f&&f.querySelector(".fn-fleche-l");
+    if(!f||!c||!s)return;
+    if(getComputedStyle(f).position!=="absolute"||getComputedStyle(s).display==="none"){f.style.bottom="";return}
+    var h=s.getBoundingClientRect().height, pointe=h*(1-88/104);
+    var bas=c.getBoundingClientRect().height/2-pointe;
+    f.style.bottom=Math.round(bas)+"px";
+  }
+  addEventListener("DOMContentLoaded",caler);addEventListener("load",caler);addEventListener("resize",caler);
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(caler);
+})();

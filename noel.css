@@ -138,3 +138,4 @@ html.noel .fleche-noel .fn-texte{font-family:"Patrick Hand","Segoe Print","Comic
   html.noel .fleche-noel .fn-fleche-l{width:min(96px,100%)}
 }
 @keyframes noel-fleche-d{from{transform:translate(0,0)}to{transform:translate(5px,0)}}
+@media (min-width:1760px){html.noel .fleche-noel .fn-texte{margin:0 0 14px}}

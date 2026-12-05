@@ -131,3 +131,10 @@ html.noel .fleche-noel .fn-texte{font-family:"Patrick Hand","Segoe Print","Comic
 }
 /* 5 déc. : flèche sans contour blanc */
 @media (min-width:901px){html.noel .fleche-noel .fn-fleche,html.noel .fleche-noel .fn-fleche-l{filter:none}}
+/* 5 déc. : flèche plus petite, pointe centrée sur la hauteur du bouton, l'ensemble remonté, et le mouvement reste horizontal (ne retombe plus vers le texte) */
+@media (min-width:1760px){
+  html.noel .fleche-noel{bottom:32px}
+  html.noel .fleche-noel .fn-texte{margin:0 0 8px}
+  html.noel .fleche-noel .fn-fleche-l{width:min(96px,100%)}
+}
+@keyframes noel-fleche-d{from{transform:translate(0,0)}to{transform:translate(5px,0)}}

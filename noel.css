@@ -129,3 +129,5 @@ html.noel .fleche-noel .fn-texte{font-family:"Patrick Hand","Segoe Print","Comic
   html.noel .fleche-noel .fn-texte{align-self:center;transform-origin:center bottom;font-size:clamp(18px,calc((100vw - 1280px)/30),22px);margin:0 0 2px}
   html.noel .fleche-noel .fn-fleche-l{width:min(120px,100%);align-self:flex-end}
 }
+/* 5 déc. : flèche sans contour blanc */
+@media (min-width:901px){html.noel .fleche-noel .fn-fleche,html.noel .fleche-noel .fn-fleche-l{filter:none}}

@@ -141,4 +141,4 @@ html.noel .fleche-noel .fn-texte{font-family:"Patrick Hand","Segoe Print","Comic
 @media (min-width:1760px){html.noel .fleche-noel .fn-texte{margin:0 0 14px}}
 /* Téléphone : pas de flèche ni de texte « Pas d'idée de cadeau… », et pas de grosse boule jaune (elle passait sur le titre) */
 @media (max-width:900px){html.noel .fleche-noel{display:none}}
-@media (max-width:600px){html.noel .boules-accueil{background-image:url(images/noel/boules-accueil-mobile.svg)}}
+@media (max-width:600px){html.noel .boules-accueil{background-image:url(images/noel/boules-accueil-mobile.svg?v=2)}}

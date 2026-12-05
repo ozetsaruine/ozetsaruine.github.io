@@ -6,8 +6,8 @@
  <radialGradient id="b" cx=".35" cy=".32" r=".75"><stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#e9edf2"/><stop offset="1" stop-color="#9aa6b2"/></radialGradient>
  <g id="att"><rect x="-4" y="-5" width="8" height="6" rx="1" fill="#d9b44a"/><rect x="-4" y="-5" width="8" height="1.6" fill="#f6e3a1"/><path d="M-2.5-5 a2.5 2.5 0 0 1 5 0" fill="none" stroke="#b08a2a" stroke-width="1.2"/></g>
 </defs>
-<g stroke="#e8c96a" stroke-width="1.2" opacity=".9"><line x1="110" y1="0" x2="110" y2="62"/><line x1="172" y1="0" x2="172" y2="36"/></g>
+<g stroke="#e8c96a" stroke-width="1.2" opacity=".9"><line x1="172" y1="0" x2="172" y2="36"/></g>
 
-<g transform="translate(110 62)"><use xlink:href="#att"/><circle cy="18" r="18" fill="url(#r)"/></g>
+
 <g transform="translate(172 36)"><use xlink:href="#att"/><path d="M0 1 l4 9 10 1-7.5 6.5 2.3 9.5L0 22l-8.8 5 2.3-9.5L-14 11l10-1z" fill="url(#o)"/></g>
 </svg>

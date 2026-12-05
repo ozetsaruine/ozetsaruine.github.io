@@ -14,7 +14,7 @@
   "taille_ko": 31,
   "page": "https://www.leroymerlin.fr/produits/pistolet-a-peinture-haute-pression-wagner-hea-control-pro-250r-550w-79541924.html"
  },
- "_le": "2026-12-02T17:59:46+00:00",
+ "_le": "2026-12-05T09:05:10+00:00",
  "chaux-hydraulique-prb": {
   "ok": true,
   "taille_ko": 46,
@@ -963,5 +963,15 @@
   "ok": true,
   "taille_ko": 11,
   "page": "https://www.leroymerlin.fr/produits/lampe-pop-u-orange-ceramique-h-31-cm-g9-91857662.html"
+ },
+ "noel-guirlande-led-eglo": {
+  "ok": true,
+  "taille_ko": 42,
+  "page": "https://www.leroymerlin.fr/produits/guirlande-lumineuse-interieure-exterieure-200-led-blanc-chaud-l-15-m-eglo-79457376.html"
+ },
+ "noel-bougies-led-eglo": {
+  "ok": true,
+  "taille_ko": 6,
+  "page": "https://www.leroymerlin.fr/produits/4-bougies-blanc-chaud-led-flamme-vacillante-75959841.html"
  }
 }

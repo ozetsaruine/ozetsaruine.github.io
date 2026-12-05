@@ -86,14 +86,14 @@ html.noel .fleche-noel .fn-fleche{flex:none;margin-bottom:-14px}
 @keyframes noel-fleche-g{from{transform:scaleX(-1) translate(0,0)}to{transform:scaleX(-1) translate(3px,9px)}}
 /* Très grand écran (il y a de la place à gauche) : le texte passe dans la marge, en biais, et une grande flèche descend vers la carte de Noël */
 .fn-fleche-l{display:none}
-@media (min-width:1900px){
+@media (min-width:1760px){
   html.noel .hero-texte{position:relative}
-  html.noel .fleche-noel{position:absolute;right:calc(100% + 28px);bottom:34px;margin:0;flex-direction:column;align-items:flex-end;gap:0;width:290px}
-  html.noel .fleche-noel .fn-texte{align-self:flex-start;transform:rotate(-10deg);transform-origin:left bottom;font-size:27px;margin:0 0 4px 0;white-space:nowrap}
+  html.noel .fleche-noel{position:absolute;right:calc(100% + 20px);bottom:34px;margin:0;flex-direction:column;align-items:flex-end;gap:0;width:min(300px,calc((100vw - 1280px)/2 - 10px))}
+  html.noel .fleche-noel .fn-texte{align-self:flex-start;transform:rotate(-10deg);transform-origin:left bottom;font-size:clamp(18px,calc((100vw - 1280px)/25 - 1.6px),30px);margin:0 0 4px 0;white-space:nowrap}
   html.noel .fleche-noel .fn-fleche{display:none}
   html.noel .fleche-noel .fn-fleche-l{display:block;color:#fff;filter:drop-shadow(0 2px 0 var(--noel-rouge));margin-right:6px}
 }
-@media (min-width:1900px) and (prefers-reduced-motion:no-preference){
+@media (min-width:1760px) and (prefers-reduced-motion:no-preference){
   html.noel .fleche-noel .fn-fleche-l{animation:noel-fleche-d 1s ease-in-out infinite alternate}
 }
 @keyframes noel-fleche-d{from{transform:translate(0,0)}to{transform:translate(7px,4px)}}

@@ -14,7 +14,7 @@
   "taille_ko": 31,
   "page": "https://www.leroymerlin.fr/produits/pistolet-a-peinture-haute-pression-wagner-hea-control-pro-250r-550w-79541924.html"
  },
- "_le": "2026-12-05T20:27:19+00:00",
+ "_le": "2026-12-07T20:17:38+00:00",
  "chaux-hydraulique-prb": {
   "ok": true,
   "taille_ko": 46,
@@ -978,5 +978,30 @@
   "ok": true,
   "taille_ko": 6,
   "page": "https://www.leroymerlin.fr/produits/boite-range-cables-sans-fil-blanc-73314661.html"
+ },
+ "panneau-perfore-domac": {
+  "ok": true,
+  "taille_ko": 27,
+  "page": "https://www.leroymerlin.fr/produits/panneau-perfore-en-metal-120cm-pa120-domac-70672087.html"
+ },
+ "crochets-panneau-perfore": {
+  "ok": true,
+  "taille_ko": 11,
+  "page": "https://www.leroymerlin.fr/produits/crochet-pour-panneau-perfore-mottez-h-18-x-l-18-x-p-4-cm-63720461.html"
+ },
+ "crochets-magnetiques-domac": {
+  "ok": true,
+  "taille_ko": 27,
+  "page": "https://www.leroymerlin.fr/produits/lot-de-10-crochets-magnetiques-domac-97668423.html"
+ },
+ "support-marteau-domac": {
+  "ok": true,
+  "taille_ko": 14,
+  "page": "https://www.leroymerlin.fr/produits/2-support-magnetique-pour-porte-manteau-domac-97668421.html"
+ },
+ "support-cle-choc-domac": {
+  "ok": true,
+  "taille_ko": 11,
+  "page": "https://www.leroymerlin.fr/produits/support-magnetique-pour-cle-a-choc-domac-97668417.html"
  }
 }

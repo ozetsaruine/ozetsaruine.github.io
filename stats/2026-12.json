@@ -60,17 +60,17 @@
     "item-aspirateur-ryobi": 1,
     "item-joints-terracotta": 1,
     "item-pistolet-colle-ryobi": 1,
-    "item-pistolet-mastic-ryobi": 1,
     "item-detecteur-fumee-xsense": 1,
-    "item-scie-circulaire-bosch": 1,
+    "item-pistolet-mastic-ryobi": 1,
     "item-detecteur-materiaux": 1,
+    "item-scie-circulaire-bosch": 1,
     "item-chaux-hydraulique-prb": 1,
     "item-scie-onglet-dexter": 1,
     "item-pack-ryobi-2-outils": 1,
     "item-receveur": 1,
     "item-redresseur-multicouche-d16": 1,
-    "autre-abonnes": 1,
     "item-colonne-douche": 1,
+    "autre-abonnes": 1,
     "item-isolant-isocoton": 1,
     "item-visseuse-chocs-ryobi": 2,
     "item-lampe-frontale-lexman": 1,
@@ -143,10 +143,10 @@
     "item-laser-ryobi": 1,
     "autre-video-01": 2,
     "nav-android-refuse": 1,
-    "item-poignees-cuisine-ryk": 1,
-    "item-station-accueil-belkin": 7,
     "item-detecteur-fumee-xsense": 1,
+    "item-poignees-cuisine-ryk": 1,
     "item-detecteur-materiaux": 1,
+    "item-station-accueil-belkin": 7,
     "item-chaux-hydraulique-prb": 1,
     "item-noel-affiche-pas-de-calais": 1,
     "item-plateau-bureau-chene": 4,
@@ -208,18 +208,18 @@
     "item-casier-10-tiroirs": 1,
     "autre-video-01": 2,
     "item-tableau-electrique": 1,
+    "nav-android-refuse": 12,
     "item-aspirateur-ryobi": 1,
     "item-pistolet-colle-ryobi": 2,
-    "nav-android-refuse": 12,
+    "item-detecteur-fumee-xsense": 1,
     "item-peinture-popcorn-cuisine": 2,
     "item-poignees-cuisine-ryk": 1,
     "item-miroir-lumineux": 2,
     "item-pistolet-mastic-ryobi": 2,
+    "item-detecteur-materiaux": 3,
     "item-station-accueil-belkin": 7,
-    "item-detecteur-fumee-xsense": 1,
     "item-carrelage-bois": 1,
     "item-scie-circulaire-bosch": 4,
-    "item-detecteur-materiaux": 3,
     "item-chaux-hydraulique-prb": 3,
     "item-noel-affiche-pas-de-calais": 10,
     "item-malles-sundis": 1,
@@ -295,8 +295,8 @@
    }
   },
   "2026-12-07": {
-   "v": 35,
-   "p": 35,
+   "v": 41,
+   "p": 41,
    "c": {
     "nav-android-tente": 2,
     "nav-android-accepte": 2,
@@ -313,11 +313,34 @@
     "item-noel-x-pert-580": 1
    },
    "s": {
-    "Accès direct": 10,
+    "Accès direct": 15,
     "Instagram": 10,
     "Facebook": 4,
     "ozetsaruine.com": 4,
-    "ig": 2
+    "ig": 2,
+    "Google": 1
+   }
+  },
+  "2026-12-08": {
+   "v": 21,
+   "p": 21,
+   "c": {
+    "nav-android-tente": 1,
+    "autre-page-noel": 3,
+    "autre-page-outils": 2,
+    "nav-android-refuse": 1,
+    "item-detecteur-fumee-xsense": 1,
+    "item-detecteur-materiaux": 1,
+    "item-colonne-douche": 1,
+    "autre-youtube": 1,
+    "autre-tiktok": 1
+   },
+   "s": {
+    "Accès direct": 13,
+    "ozetsaruine.com": 4,
+    "Instagram": 2,
+    "ig": 1,
+    "YouTube": 1
    }
   }
  }

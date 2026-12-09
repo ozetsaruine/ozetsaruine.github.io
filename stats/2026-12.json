@@ -345,11 +345,21 @@
    }
   },
   "2026-12-09": {
-   "v": 1,
-   "p": 1,
-   "c": {},
+   "v": 16,
+   "p": 16,
+   "c": {
+    "nav-android-tente": 1,
+    "nav-android-accepte": 1,
+    "item-robinet-cuisine-douchette": 1,
+    "item-dalle-anti-vibration": 1
+   },
    "s": {
-    "Accès direct": 1
+    "Accès direct": 8,
+    "Instagram": 3,
+    "ig": 2,
+    "Google": 1,
+    "YouTube": 1,
+    "ozetsaruine.com": 1
    }
   }
  }

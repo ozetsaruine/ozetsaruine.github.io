@@ -345,21 +345,36 @@
    }
   },
   "2026-12-09": {
-   "v": 16,
-   "p": 16,
+   "v": 42,
+   "p": 42,
    "c": {
-    "nav-android-tente": 1,
-    "nav-android-accepte": 1,
+    "nav-android-tente": 3,
+    "nav-android-accepte": 3,
+    "nav-ios-tente": 1,
+    "nav-ios-accepte": 1,
+    "nav-ios-refuse": 1,
+    "autre-page-outils": 1,
+    "item-veilleuse-pingouin-bureau": 1,
     "item-robinet-cuisine-douchette": 1,
+    "item-boite-range-cables": 3,
     "item-dalle-anti-vibration": 1
    },
    "s": {
-    "Accès direct": 8,
-    "Instagram": 3,
-    "ig": 2,
+    "Accès direct": 17,
+    "Instagram": 12,
+    "ig": 6,
+    "linkdm.co": 3,
+    "ozetsaruine.com": 3,
     "Google": 1,
-    "YouTube": 1,
-    "ozetsaruine.com": 1
+    "YouTube": 1
+   }
+  },
+  "2026-12-10": {
+   "v": 2,
+   "p": 2,
+   "c": {},
+   "s": {
+    "Accès direct": 1
    }
   }
  }

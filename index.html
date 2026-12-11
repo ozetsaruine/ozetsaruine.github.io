@@ -341,6 +341,9 @@ html.lt-off #lt{display:none}
       <!-- Lien partenaire : Probreeze (collab c-probreeze), affiché une semaine : jusqu'au 27/11/2026 inclus -->
       <li data-fin="2026-11-27"><a class="lt-lien" href="https://upf.ai/hr79jduy" target="_blank" rel="sponsored noopener" data-collab="c-probreeze" data-goatcounter-click="lt-probreeze-deshumidificateurs"><span class="lt-vignette" aria-hidden="true">💧</span>Les déshumidificateurs probreeze&nbsp;: -12% en passant par ce lien</a><button type="button" class="lt-plus" data-partage="https://upf.ai/hr79jduy" aria-label="Partager ce lien"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg></button></li>
       <!-- Lien d'Oz : le site classique -->
+      <!-- Lien partenaire : AFERIY (collab c-ferrywhite). EN ATTENTE de la publication de la vidéo (data-attente = masqué).
+           Le jour de la publication : remplacer data-attente par data-fin = date de publication + 14 jours (15 jours affichés). -->
+      <li data-attente><a class="lt-lien" href="https://fr.aferiy.com/?ref=oziroff" target="_blank" rel="sponsored noopener" data-collab="c-ferrywhite" data-goatcounter-click="lt-aferiy-stations"><span class="lt-vignette" aria-hidden="true">⚡</span>Les stations électriques AFERIY de la RUIN'E</a><button type="button" class="lt-plus" data-partage="https://fr.aferiy.com/?ref=oziroff" aria-label="Partager ce lien"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg></button></li>
       <li><a class="lt-lien" href="?site" id="lt-site" data-goatcounter-click="autre-lt-site"><img class="lt-vignette" src="images/oz.jpg" alt="" width="46" height="46">Mon site&nbsp;: tous les projets et les références de la RUIN'E</a><button type="button" class="lt-plus" data-partage="https://ozetsaruine.com/?site" aria-label="Partager ce lien"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg></button></li>
     </ul>
     <p class="lt-pied">Oz (et sa RUIN'E) · Contact : <a href="mailto:ozetsaruine@gmail.com" style="color:inherit">ozetsaruine@gmail.com</a></p>
@@ -354,6 +357,8 @@ html.lt-off #lt{display:none}
   /* Liens à durée limitée : data-fin="AAAA-MM-JJ" = dernier jour affiché (heure de Paris) */
   var auj=new Intl.DateTimeFormat("fr-CA",{timeZone:"Europe/Paris"}).format(new Date());
   lt.querySelectorAll("[data-fin]").forEach(function(li){if(li.getAttribute("data-fin")<auj)li.remove()});
+  /* Liens préparés mais pas encore en ligne (vidéo pas encore publiée) : data-attente */
+  lt.querySelectorAll("[data-attente]").forEach(function(li){li.remove()});
   /* Plus aucun lien de marque en ligne (il ne reste que « Mon site ») : on va directement sur le site.
      La page de liens revient toute seule dès qu'un nouveau lien de marque est ajouté. */
   var actifs=lt.querySelectorAll(".lt-liens a.lt-lien:not(#lt-site)").length;

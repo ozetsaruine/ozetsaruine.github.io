@@ -248,12 +248,12 @@
     "item-boite-aux-lettres": 1,
     "item-chaussures-securite": 1,
     "autre-instagram": 1,
+    "item-noel-kit-pain-epices": 3,
     "item-noel-pull-pain-epices": 4,
     "item-noel-cathy-flower-house": 4,
     "item-vernis-bureau": 3,
     "item-boite-clip-17l": 2,
     "item-coffret-embouts-dexter": 1,
-    "item-noel-kit-pain-epices": 3,
     "item-noel-wagner-w100": 3,
     "item-cable-ethernet-rj45-darty": 2,
     "item-noel-guirlande-sapin": 2,
@@ -397,10 +397,35 @@
    }
   },
   "2026-12-11": {
-   "v": 0,
-   "p": 0,
-   "c": {},
-   "s": {}
+   "v": 18,
+   "p": 18,
+   "c": {
+    "nav-ios-tente": 1,
+    "nav-ios-accepte": 1,
+    "autre-page-outils": 1,
+    "autre-page-noel": 1,
+    "item-veilleuse-pingouin-bureau": 1,
+    "item-boite-range-cables": 1,
+    "item-noel-veilleuse-pingouin-cadeau": 1,
+    "item-noel-kit-pain-epices": 1
+   },
+   "s": {
+    "Accès direct": 10,
+    "ig": 3,
+    "ozetsaruine.com": 5,
+    "YouTube": 1,
+    "Facebook": 1
+   }
+  },
+  "2026-12-12": {
+   "v": 3,
+   "p": 3,
+   "c": {
+    "item-facades-cuisine-ryk": 1
+   },
+   "s": {
+    "Accès direct": 1
+   }
   }
  }
 }

@@ -250,11 +250,11 @@
     "item-boite-onglet-dexter": 3,
     "item-chaussures-securite": 1,
     "item-noel-pull-pain-epices": 4,
+    "item-noel-wagner-w100": 3,
     "item-noel-cathy-flower-house": 4,
     "item-vernis-bureau": 3,
     "item-boite-clip-17l": 2,
     "item-coffret-embouts-dexter": 1,
-    "item-noel-wagner-w100": 3,
     "item-cable-ethernet-rj45-darty": 2,
     "item-noel-guirlande-sapin": 2,
     "item-sous-couche-bureau": 1,
@@ -468,10 +468,14 @@
    }
   },
   "2026-12-14": {
-   "v": 25,
-   "p": 25,
+   "v": 33,
+   "p": 33,
    "c": {
+    "nav-android-tente": 1,
+    "nav-android-accepte": 1,
     "autre-page-outils": 2,
+    "autre-page-noel": 1,
+    "item-veilleuse-pingouin-bureau": 1,
     "item-boite-range-cables": 1,
     "item-facades-cuisine-ryk": 1,
     "autre-video-01": 1,
@@ -479,10 +483,27 @@
     "autre-instagram": 1
    },
    "s": {
-    "Accès direct": 8,
+    "Accès direct": 12,
+    "ig": 9,
     "YouTube": 7,
-    "ig": 6,
-    "ozetsaruine.com": 3
+    "ozetsaruine.com": 4,
+    "Instagram": 2
+   }
+  },
+  "2026-12-15": {
+   "v": 9,
+   "p": 9,
+   "c": {
+    "nav-ios-tente": 1,
+    "nav-ios-accepte": 1,
+    "autre-page-noel": 1,
+    "item-boite-range-cables": 1,
+    "item-noel-wagner-w100": 1
+   },
+   "s": {
+    "ozetsaruine.com": 3,
+    "Accès direct": 2,
+    "ig": 2
    }
   }
  }

@@ -332,8 +332,8 @@
     "item-detecteur-fumee-xsense": 1,
     "item-detecteur-materiaux": 1,
     "item-colonne-douche": 1,
-    "autre-instagram": 1,
     "autre-youtube": 2,
+    "autre-instagram": 1,
     "autre-tiktok": 1
    },
    "s": {
@@ -439,9 +439,9 @@
     "item-noel-affiche-pas-de-calais": 1,
     "autre-abonnes": 1,
     "item-equerre-wolfcraft": 1,
+    "autre-youtube": 1,
     "item-boite-aux-lettres": 1,
     "item-noel-kit-pain-epices": 1,
-    "autre-youtube": 1,
     "item-noel-3m-worktunes": 1
    },
    "s": {
@@ -514,16 +514,23 @@
    }
   },
   "2026-12-16": {
-   "v": 8,
-   "p": 8,
+   "v": 10,
+   "p": 10,
    "c": {
     "autre-page-noel": 2,
-    "item-plan-travail-chene": 1
+    "item-plan-travail-chene": 1,
+    "autre-youtube": 1
    },
    "s": {
-    "Accès direct": 4,
-    "ig": 1
+    "Accès direct": 5,
+    "ig": 2
    }
+  },
+  "2026-12-17": {
+   "v": 0,
+   "p": 0,
+   "c": {},
+   "s": {}
   }
  }
 }

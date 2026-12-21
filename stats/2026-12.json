@@ -581,8 +581,8 @@
     "nav-android-accepte": 1,
     "autre-lt-site": 1,
     "item-detecteur-fumee-xsense": 1,
-    "item-receveur": 1,
     "lt-aferiy-stations": 1,
+    "item-receveur": 1,
     "autre-lt-instagram": 1,
     "autre-lt-youtube": 1
    },
@@ -616,20 +616,26 @@
    }
   },
   "2026-12-21": {
-   "v": 7,
-   "p": 7,
+   "v": 24,
+   "p": 24,
    "c": {
+    "nav-android-tente": 1,
+    "nav-android-accepte": 1,
     "nav-ios-tente": 1,
     "nav-ios-refuse": 1,
     "autre-page-noel": 1,
-    "autre-lt-site": 1,
-    "lt-aferiy-stations": 1
+    "item-boite-range-cables": 1,
+    "autre-lt-site": 3,
+    "lt-aferiy-stations": 4,
+    "autre-lt-youtube": 1,
+    "autre-lt-facebook": 1,
+    "autre-lt-tiktok": 1
    },
    "s": {
-    "Accès direct": 3,
-    "Instagram": 2,
-    "ig": 1,
-    "ozetsaruine.com": 1
+    "Accès direct": 14,
+    "Instagram": 5,
+    "ig": 2,
+    "ozetsaruine.com": 3
    }
   }
  }

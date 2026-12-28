@@ -1,8 +1,8 @@
 {
- "le": "2026-12-01T22:54:17+00:00",
- "total": 103,
- "ok": 4,
- "ok_non_verifie": 99,
+ "le": "2026-12-28T09:31:59+00:00",
+ "total": 122,
+ "ok": 8,
+ "ok_non_verifie": 114,
  "hs": 0,
  "liens": [
   {
@@ -71,6 +71,142 @@
    "id": "radiateur-cuisine",
    "nom": "🔥 Radiateur eau chaude",
    "url": "https://www.leroymerlin.fr/produits/radiateur-eau-chaude-horizontal-prodige-modern-blanc-1240w-h-55-7-x-l-80-cm-35963781.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok",
+   "code": 200,
+   "final": "https://www.electrodepot.fr/refrigerateur-americain-valberg-sbs-529-wd-d-x742c2.html?abc=1&at_source=effiliation&at_medium=affiliate&at_campaign=11_OZ_(et_sa_RUIN'E)&at_content=generique&eff_cpt=23362471",
+   "id": "frigo-americain-valberg-529",
+   "nom": "🧊 Frigo américain",
+   "url": "https://track.effiliation.com/servlet/effi.redir?id_compteur=23362471&url=https%3A%2F%2Fwww.electrodepot.fr%2Frefrigerateur-americain-valberg-sbs-529-wd-d-x742c2.html",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok",
+   "code": 200,
+   "final": "https://www.electrodepot.fr/four-chaleur-tournante-valberg-mfo-70-p-x-cd-343c-v3.html?abc=1&at_source=effiliation&at_medium=affiliate&at_campaign=11_OZ_(et_sa_RUIN'E)&at_content=generique&eff_cpt=23362471",
+   "id": "four-pyrolyse-valberg",
+   "nom": "🔥 Four à pyrolyse",
+   "url": "https://track.effiliation.com/servlet/effi.redir?id_compteur=23362471&url=https%3A%2F%2Fwww.electrodepot.fr%2Ffour-chaleur-tournante-valberg-mfo-70-p-x-cd-343c-v3.html",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok",
+   "code": 200,
+   "final": "https://www.electrodepot.fr/table-induction-valberg-ih-4-tb-2hfzs-007c2.html?abc=1&at_source=effiliation&at_medium=affiliate&at_campaign=11_OZ_(et_sa_RUIN'E)&at_content=generique&eff_cpt=23362471",
+   "id": "plaque-induction-valberg",
+   "nom": "🍳 Plaque à induction",
+   "url": "https://track.effiliation.com/servlet/effi.redir?id_compteur=23362471&url=https%3A%2F%2Fwww.electrodepot.fr%2Ftable-induction-valberg-ih-4-tb-2hfzs-007c2.html",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok",
+   "code": 200,
+   "final": "https://www.electrodepot.fr/lave-linge-frontal-valberg-wf-714-a-10-w180c.html?abc=1&at_source=effiliation&at_medium=affiliate&at_campaign=11_OZ_(et_sa_RUIN'E)&at_content=generique&eff_cpt=23362471",
+   "id": "lave-linge-valberg-7kg",
+   "nom": "🧺 Lave-linge 7 kg",
+   "url": "https://track.effiliation.com/servlet/effi.redir?id_compteur=23362471&url=https%3A%2F%2Fwww.electrodepot.fr%2Flave-linge-frontal-valberg-wf-714-a-10-w180c.html",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/boite-range-cables-sans-fil-blanc-73314661.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "boite-range-cables",
+   "nom": "📦 Boîte range-câbles blanche",
+   "url": "https://www.leroymerlin.fr/produits/boite-range-cables-sans-fil-blanc-73314661.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.carrefour.fr/p/veilleuse-pingouin-carrefour-3617702952048?kwkuniv=P51378758E383100-ccp51378758e3832131&kwks2s=ccp51378758e3832131&utm_source=Kwanko&utm_medium=Affiliation&utm_campaign=Affiliation_Kwanko_Advertiser-Kwanko_Non-alimentaire_Fil-rouge_582531_influencer_Oz_et_sa_RUIN_E_FR",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "veilleuse-pingouin-bureau",
+   "nom": "🐧 Veilleuse pingouin",
+   "url": "https://action.metaffiliation.com/trk.php?mclic=P51378758E3832131&redir=https%3A%2F%2Fwww.carrefour.fr%2Fp%2Fveilleuse-pingouin-carrefour-3617702952048",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/plateau-de-table-chene-lamelle-colle-l-160-x-l-80-cm-x-ep-22-mm-70673890.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "plateau-bureau-chene",
+   "nom": "🪵 Plateau de bureau chêne",
+   "url": "https://www.leroymerlin.fr/produits/plateau-de-table-chene-lamelle-colle-l-160-x-l-80-cm-x-ep-22-mm-70673890.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/sous-couche-incolore-pour-parquet-v33-2-5l-69667885.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "sous-couche-bureau",
+   "nom": "🖌️ Sous-couche bois incolore",
+   "url": "https://www.leroymerlin.fr/produits/sous-couche-incolore-pour-parquet-v33-2-5l-69667885.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/vernis-cuisine-et-bain-luxens-incolore-mat-0-75l-69571306.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "vernis-bureau",
+   "nom": "🖌️ Vernis incolore mat",
+   "url": "https://www.leroymerlin.fr/produits/vernis-cuisine-et-bain-luxens-incolore-mat-0-75l-69571306.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.carrefour.fr/p/station-d-accueil-pc-portable-belkin-station-d-accueil-multiport-usb-c-11-en-1-0745883819843?kwkuniv=P51378758E383100-ccp51378758e3832131&kwks2s=ccp51378758e3832131&utm_source=Kwanko&utm_medium=Affiliation&utm_campaign=Affiliation_Kwanko_Advertiser-Kwanko_Non-alimentaire_Fil-rouge_582531_influencer_Oz_et_sa_RUIN_E_FR",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "station-accueil-belkin",
+   "nom": "🔌 Station d'accueil USB-C 11-en-1",
+   "url": "https://action.metaffiliation.com/trk.php?mclic=P51378758E3832131&redir=https%3A%2F%2Fwww.carrefour.fr%2Fp%2Fstation-d-accueil-pc-portable-belkin-station-d-accueil-multiport-usb-c-11-en-1-0745883819843",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.carrefour.fr/p/haut-parleur-haut-parleur-2-0-z150-980-000814-noir-logitech-5099206048782?kwkuniv=P51378758E383100-ccp51378758e3832131&kwks2s=ccp51378758e3832131&utm_source=Kwanko&utm_medium=Affiliation&utm_campaign=Affiliation_Kwanko_Advertiser-Kwanko_Non-alimentaire_Fil-rouge_582531_influencer_Oz_et_sa_RUIN_E_FR",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "enceintes-logitech-z150",
+   "nom": "🔊 Enceintes PC Logitech Z150",
+   "url": "https://action.metaffiliation.com/trk.php?mclic=P51378758E3832131&redir=https%3A%2F%2Fwww.carrefour.fr%2Fp%2Fhaut-parleur-haut-parleur-2-0-z150-980-000814-noir-logitech-5099206048782",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.carrefour.fr/p/cable-usb-c-usb-c-3a-power-delivery-charge-et-synchronisation-2m-noir-bigben-connected-3571211495390?kwkuniv=P51378758E383100-ccp51378758e3832131&kwks2s=ccp51378758e3832131&utm_source=Kwanko&utm_medium=Affiliation&utm_campaign=Affiliation_Kwanko_Advertiser-Kwanko_Non-alimentaire_Fil-rouge_582531_influencer_Oz_et_sa_RUIN_E_FR",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "cable-usb-c-bigben",
+   "nom": "🔌 Câble USB-C vers USB-C 2 m",
+   "url": "https://action.metaffiliation.com/trk.php?mclic=P51378758E3832131&redir=https%3A%2F%2Fwww.carrefour.fr%2Fp%2Fcable-usb-c-usb-c-3a-power-delivery-charge-et-synchronisation-2m-noir-bigben-connected-3571211495390",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.darty.com/nav/achat/accessoires/connectique_informatique/alimentation/belkin_cv_100w_usbc_2m.html?eaf-publisher=awin&eaf-name=generiqueaff&eaf-creative=chargeur-belkin-100w-dartygeneriqueaff&eaf-creativetype=1x1&eseg-name=AwinID&eseg-item=3130302&dartycid=aff_3130302_generique_awin&sv1=affiliate&sv_campaign_id=3130302&awc=7735_1798450312_cc27ee7d050c40adcab0002c440f2244",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "chargeur-belkin-100w-darty",
+   "nom": "⚡ Chargeur USB-C 100 W Belkin",
+   "url": "https://www.awin1.com/cread.php?awinmid=7735&awinaffid=3130302&campaign=&clickref=chargeur-belkin-100w-darty&clickref2=&clickref3=&clickref4=&clickref5=&clickref6=&ued=https%3A%2F%2Fwww.darty.com%2Fnav%2Fachat%2Faccessoires%2Fconnectique_informatique%2Falimentation%2Fbelkin_cv_100w_usbc_2m.html&platform=pl",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.darty.com/nav/achat/accessoires/connectique_informatique/cables_reseau/accsup_cab_rj45_2m_wh.html?eaf-publisher=awin&eaf-name=generiqueaff&eaf-creative=cable-ethernet-rj45-dartygeneriqueaff&eaf-creativetype=1x1&eseg-name=AwinID&eseg-item=3130302&dartycid=aff_3130302_generique_awin&sv1=affiliate&sv_campaign_id=3130302&awc=7735_1798450312_0b4a94a564901199b2b1585b0f44037c",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "cable-ethernet-rj45-darty",
+   "nom": "🌐 Câble Ethernet RJ45 2 m",
+   "url": "https://www.awin1.com/cread.php?awinmid=7735&awinaffid=3130302&campaign=&clickref=cable-ethernet-rj45-darty&clickref2=&clickref3=&clickref4=&clickref5=&clickref6=&ued=https%3A%2F%2Fwww.darty.com%2Fnav%2Fachat%2Faccessoires%2Fconnectique_informatique%2Fcables_reseau%2Faccsup_cab_rj45_2m_wh.html&platform=pl",
    "page": "index.html"
   },
   {
@@ -171,6 +307,56 @@
    "id": "boites-sundis-6l",
    "nom": "🗂️ Lot de 6 boîtes transparentes 6 L",
    "url": "https://www.leroymerlin.fr/produits/lot-de-6-boites-plastique-transparent-sundis-6l-l-35-5-x-p-20-5-x-h-12-cm-89337243.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/panneau-perfore-en-metal-120cm-pa120-domac-70672087.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "panneau-perfore-domac",
+   "nom": "🔲 Panneau perforé métal 120 cm",
+   "url": "https://www.leroymerlin.fr/produits/panneau-perfore-en-metal-120cm-pa120-domac-70672087.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/crochet-pour-panneau-perfore-mottez-h-18-x-l-18-x-p-4-cm-63720461.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "crochets-panneau-perfore",
+   "nom": "🪝 Lot de 40 crochets pour panneau perforé",
+   "url": "https://www.leroymerlin.fr/produits/crochet-pour-panneau-perfore-mottez-h-18-x-l-18-x-p-4-cm-63720461.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/lot-de-10-crochets-magnetiques-domac-97668423.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "crochets-magnetiques-domac",
+   "nom": "🧲 Lot de 10 crochets magnétiques",
+   "url": "https://www.leroymerlin.fr/produits/lot-de-10-crochets-magnetiques-domac-97668423.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/2-support-magnetique-pour-porte-manteau-domac-97668421.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "support-marteau-domac",
+   "nom": "🔨 Supports magnétiques porte-marteau",
+   "url": "https://www.leroymerlin.fr/produits/2-support-magnetique-pour-porte-manteau-domac-97668421.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "page": "index.html"
+  },
+  {
+   "etat": "ok_non_verifie",
+   "code": 403,
+   "final": "https://www.leroymerlin.fr/produits/support-magnetique-pour-cle-a-choc-domac-97668417.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+   "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
+   "id": "support-cle-choc-domac",
+   "nom": "🔧 Support magnétique pour clé à choc",
+   "url": "https://www.leroymerlin.fr/produits/support-magnetique-pour-cle-a-choc-domac-97668417.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
    "page": "index.html"
   },
   {
@@ -345,7 +531,7 @@
   {
    "etat": "ok_non_verifie",
    "code": 403,
-   "final": "https://www.manomano.fr/p/mortier-de-jointoiement-mapei-ultracolor-plus-100-sac-de-2kg-50069337?model_id=72384258&sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1796165654_f153223e60e011815fb815e3e1941506&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
+   "final": "https://www.manomano.fr/p/mortier-de-jointoiement-mapei-ultracolor-plus-100-sac-de-2kg-50069337?model_id=72384258&sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1798450315_d1ab35f37cedc10dfcdc7a0130227abd&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
    "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
    "id": "joints-terracotta",
    "nom": "🟤 Joint de carrelage terracotta",
@@ -435,7 +621,7 @@
   {
    "etat": "ok_non_verifie",
    "code": 403,
-   "final": "https://www.manomano.fr/p/sikaseal-180-mastic-joints-salle-de-bain-gachette-200-ml-couleur-transparent-66513144?product_id=222372993&sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1796165654_258cb0cbfc29236ff92d382f40ab461c&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
+   "final": "https://www.manomano.fr/p/sikaseal-180-mastic-joints-salle-de-bain-gachette-200-ml-couleur-transparent-66513144?product_id=222372993&sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1798450316_fae128076e1228fd32c611fad90b6061&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
    "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
    "id": "mastic-sikaseal-180-gachette",
    "nom": "🧴 Silicone salle de bain à gâchette",
@@ -615,7 +801,7 @@
   {
    "etat": "ok_non_verifie",
    "code": 403,
-   "final": "https://www.manomano.fr/p/antirouille-biosource-incolore-owatrol-rustol-owatrol-92-biosource-1-litre-88267098?sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1796165655_30d47ece35dc646639a20f64daedaaae&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
+   "final": "https://www.manomano.fr/p/antirouille-biosource-incolore-owatrol-rustol-owatrol-92-biosource-1-litre-88267098?sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1798450316_20891a1a65c10393a394c7ef0d1f731b&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
    "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
    "id": "rustol-92-biosource",
    "nom": "🛡️ Stop rouille incolore",
@@ -654,7 +840,7 @@
   {
    "etat": "ok_non_verifie",
    "code": 403,
-   "final": "https://www.manomano.fr/p/xs01-m-detecteur-de-fumee-intelligent-interconnecte-88071136?model_id=93654768&sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1796165656_9dd55a2a82c73bca317394f5f36fdba5&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
+   "final": "https://www.manomano.fr/p/xs01-m-detecteur-de-fumee-intelligent-interconnecte-88071136?model_id=93654768&sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1798450317_bce7ec74742dc8b0d4dce79eec971df4&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
    "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
    "id": "detecteur-fumee-xsense",
    "nom": "🔥📲 Détecteurs de fumée connectés",
@@ -784,7 +970,7 @@
   {
    "etat": "ok_non_verifie",
    "code": 403,
-   "final": "https://www.manomano.fr/p/pistolet-cartouche-ryobi-rcg18-0-18v-oneplus-sans-batterie-ni-chargeur-62145454?model_id=65182413&sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1796165656_6857f0e8e552f7baa21cd62234ce8243&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
+   "final": "https://www.manomano.fr/p/pistolet-cartouche-ryobi-rcg18-0-18v-oneplus-sans-batterie-ni-chargeur-62145454?model_id=65182413&sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1798450317_d8c5c686eea72ab10d3db03865d45932&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
    "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
    "id": "pistolet-mastic-ryobi",
    "nom": "🔫 Pistolet à mastic sans fil",
@@ -804,7 +990,7 @@
   {
    "etat": "ok_non_verifie",
    "code": 403,
-   "final": "https://www.manomano.fr/p/laser-vert-360-ryobi-25m-de-porte-rb360gll-52000564?sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1796165656_84215d2685f0fd154052935c35df8c98&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
+   "final": "https://www.manomano.fr/p/laser-vert-360-ryobi-25m-de-porte-rb360gll-52000564?sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1798450318_361e436a6f068b8196582fd8525c7bcd&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
    "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
    "id": "laser-ryobi",
    "nom": "🟢 Laser vert 360°",
@@ -854,7 +1040,7 @@
   {
    "etat": "ok_non_verifie",
    "code": 403,
-   "final": "https://www.manomano.fr/p/ryobi-85421052?sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1796165656_e53e614d4f6b7ce4d2e8437bc62b3a58&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
+   "final": "https://www.manomano.fr/p/ryobi-85421052?sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1798450318_39ffd0eb235c6e7ac1a5df65a46f1e3e&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
    "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
    "id": "visseuse-chocs-ryobi",
    "nom": "🔩 Visseuse à chocs sans fil",
@@ -904,7 +1090,7 @@
   {
    "etat": "ok_non_verifie",
    "code": 403,
-   "final": "https://www.manomano.fr/p/ryobi-meuleuse-dangle-600-w-115-mm-2583094?model_id=2583094&sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1796165657_5e934b95abcf2fd1b6c9f39213f078cf&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
+   "final": "https://www.manomano.fr/p/ryobi-meuleuse-dangle-600-w-115-mm-2583094?model_id=2583094&sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1798450318_8b45779f6aea9c5ecb9477a0a6e8cb53&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
    "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
    "id": "meuleuse-ryobi",
    "nom": "⚙️ Meuleuse d'angle",
@@ -924,7 +1110,7 @@
   {
    "etat": "ok_non_verifie",
    "code": 403,
-   "final": "https://www.manomano.fr/p/aspirateur-main-ryobi-rhv18-0-18v-one-plus-600ml-sans-batterie-ni-chargeur-62304899?product_id=79070529&sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1796165657_ca3153481bcaf6dc5de8cb3e3f44a1c7&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
+   "final": "https://www.manomano.fr/p/aspirateur-main-ryobi-rhv18-0-18v-one-plus-600ml-sans-batterie-ni-chargeur-62304899?product_id=79070529&sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1798450318_b7c8bd636bcbcc6b4f7eb5fffbd546a2&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
    "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
    "id": "aspirateur-ryobi",
    "nom": "🧹 Aspirateur à main sans fil",
@@ -934,7 +1120,7 @@
   {
    "etat": "ok_non_verifie",
    "code": 403,
-   "final": "https://www.manomano.fr/p/rc18150-250g-pack-chargeur-ultra-rapide-5a-2-batteries-lithium-18v-one-5ah-237839677?sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1796165657_77c8ecf774182d24ac59d6c6df57fbcc&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
+   "final": "https://www.manomano.fr/p/rc18150-250g-pack-chargeur-ultra-rapide-5a-2-batteries-lithium-18v-one-5ah-237839677?sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1798450318_c460851ee87464b69fd926afbf9c7fa2&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
    "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
    "id": "batteries-chargeur-ryobi",
    "nom": "🔌 Chargeur + 2 batteries 5 Ah",
@@ -954,7 +1140,7 @@
   {
    "etat": "ok_non_verifie",
    "code": 403,
-   "final": "https://www.manomano.fr/p/respirateur-reutilisable-couverture-integrale-16-en-1-respirateur-a-vapeur-organique-pour-la-peinture-le-polissage-le-soudage-et-autres-protections-de-travail-74634911?sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1796165657_04cb1f14c419325dc0f0cd7d30e1264f&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
+   "final": "https://www.manomano.fr/p/respirateur-reutilisable-couverture-integrale-16-en-1-respirateur-a-vapeur-organique-pour-la-peinture-le-polissage-le-soudage-et-autres-protections-de-travail-74634911?sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1798450319_d9eca53ce1812021ec36864e9d14fa83&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
    "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
    "id": "masque-respiratoire-integral",
    "nom": "😷 Masque respiratoire intégral",

@@ -19,6 +19,62 @@ window.LIENS={
 "u": "https://www.leroymerlin.fr/produits/radiateur-eau-chaude-horizontal-prodige-modern-blanc-1240w-h-55-7-x-l-80-cm-35963781.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
 "n": "🔥 Radiateur eau chaude"
 },
+"frigo-americain-valberg-529": {
+"u": "https://track.effiliation.com/servlet/effi.redir?id_compteur=23362471&url=https%3A%2F%2Fwww.electrodepot.fr%2Frefrigerateur-americain-valberg-sbs-529-wd-d-x742c2.html",
+"n": "🧊 Frigo américain"
+},
+"four-pyrolyse-valberg": {
+"u": "https://track.effiliation.com/servlet/effi.redir?id_compteur=23362471&url=https%3A%2F%2Fwww.electrodepot.fr%2Ffour-chaleur-tournante-valberg-mfo-70-p-x-cd-343c-v3.html",
+"n": "🔥 Four à pyrolyse"
+},
+"plaque-induction-valberg": {
+"u": "https://track.effiliation.com/servlet/effi.redir?id_compteur=23362471&url=https%3A%2F%2Fwww.electrodepot.fr%2Ftable-induction-valberg-ih-4-tb-2hfzs-007c2.html",
+"n": "🍳 Plaque à induction"
+},
+"lave-linge-valberg-7kg": {
+"u": "https://track.effiliation.com/servlet/effi.redir?id_compteur=23362471&url=https%3A%2F%2Fwww.electrodepot.fr%2Flave-linge-frontal-valberg-wf-714-a-10-w180c.html",
+"n": "🧺 Lave-linge 7 kg"
+},
+"boite-range-cables": {
+"u": "https://www.leroymerlin.fr/produits/boite-range-cables-sans-fil-blanc-73314661.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+"n": "📦 Boîte range-câbles blanche"
+},
+"veilleuse-pingouin-bureau": {
+"u": "https://action.metaffiliation.com/trk.php?mclic=P51378758E3832131&redir=https%3A%2F%2Fwww.carrefour.fr%2Fp%2Fveilleuse-pingouin-carrefour-3617702952048",
+"n": "🐧 Veilleuse pingouin"
+},
+"plateau-bureau-chene": {
+"u": "https://www.leroymerlin.fr/produits/plateau-de-table-chene-lamelle-colle-l-160-x-l-80-cm-x-ep-22-mm-70673890.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+"n": "🪵 Plateau de bureau chêne"
+},
+"sous-couche-bureau": {
+"u": "https://www.leroymerlin.fr/produits/sous-couche-incolore-pour-parquet-v33-2-5l-69667885.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+"n": "🖌️ Sous-couche bois incolore"
+},
+"vernis-bureau": {
+"u": "https://www.leroymerlin.fr/produits/vernis-cuisine-et-bain-luxens-incolore-mat-0-75l-69571306.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+"n": "🖌️ Vernis incolore mat"
+},
+"station-accueil-belkin": {
+"u": "https://action.metaffiliation.com/trk.php?mclic=P51378758E3832131&redir=https%3A%2F%2Fwww.carrefour.fr%2Fp%2Fstation-d-accueil-pc-portable-belkin-station-d-accueil-multiport-usb-c-11-en-1-0745883819843",
+"n": "🔌 Station d'accueil USB-C 11-en-1"
+},
+"enceintes-logitech-z150": {
+"u": "https://action.metaffiliation.com/trk.php?mclic=P51378758E3832131&redir=https%3A%2F%2Fwww.carrefour.fr%2Fp%2Fhaut-parleur-haut-parleur-2-0-z150-980-000814-noir-logitech-5099206048782",
+"n": "🔊 Enceintes PC Logitech Z150"
+},
+"cable-usb-c-bigben": {
+"u": "https://action.metaffiliation.com/trk.php?mclic=P51378758E3832131&redir=https%3A%2F%2Fwww.carrefour.fr%2Fp%2Fcable-usb-c-usb-c-3a-power-delivery-charge-et-synchronisation-2m-noir-bigben-connected-3571211495390",
+"n": "🔌 Câble USB-C vers USB-C 2 m"
+},
+"chargeur-belkin-100w-darty": {
+"u": "https://www.awin1.com/cread.php?awinmid=7735&awinaffid=3130302&campaign=&clickref=chargeur-belkin-100w-darty&clickref2=&clickref3=&clickref4=&clickref5=&clickref6=&ued=https%3A%2F%2Fwww.darty.com%2Fnav%2Fachat%2Faccessoires%2Fconnectique_informatique%2Falimentation%2Fbelkin_cv_100w_usbc_2m.html&platform=pl",
+"n": "⚡ Chargeur USB-C 100 W Belkin"
+},
+"cable-ethernet-rj45-darty": {
+"u": "https://www.awin1.com/cread.php?awinmid=7735&awinaffid=3130302&campaign=&clickref=cable-ethernet-rj45-darty&clickref2=&clickref3=&clickref4=&clickref5=&clickref6=&ued=https%3A%2F%2Fwww.darty.com%2Fnav%2Fachat%2Faccessoires%2Fconnectique_informatique%2Fcables_reseau%2Faccsup_cab_rj45_2m_wh.html&platform=pl",
+"n": "🌐 Câble Ethernet RJ45 2 m"
+},
 "rangements-vis": {
 "u": "https://www.leroymerlin.fr/produits/tiroir-a-vis-polystyrene-33-tiroirs-allit-h-43-5x-l-30-3x-p-13-6-cm-69215104.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
 "n": "🔩 Casier à vis 33 tiroirs"
@@ -58,6 +114,26 @@ window.LIENS={
 "boites-sundis-6l": {
 "u": "https://www.leroymerlin.fr/produits/lot-de-6-boites-plastique-transparent-sundis-6l-l-35-5-x-p-20-5-x-h-12-cm-89337243.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
 "n": "🗂️ Lot de 6 boîtes transparentes 6 L"
+},
+"panneau-perfore-domac": {
+"u": "https://www.leroymerlin.fr/produits/panneau-perfore-en-metal-120cm-pa120-domac-70672087.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+"n": "🔲 Panneau perforé métal 120 cm"
+},
+"crochets-panneau-perfore": {
+"u": "https://www.leroymerlin.fr/produits/crochet-pour-panneau-perfore-mottez-h-18-x-l-18-x-p-4-cm-63720461.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+"n": "🪝 Lot de 40 crochets pour panneau perforé"
+},
+"crochets-magnetiques-domac": {
+"u": "https://www.leroymerlin.fr/produits/lot-de-10-crochets-magnetiques-domac-97668423.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+"n": "🧲 Lot de 10 crochets magnétiques"
+},
+"support-marteau-domac": {
+"u": "https://www.leroymerlin.fr/produits/2-support-magnetique-pour-porte-manteau-domac-97668421.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+"n": "🔨 Supports magnétiques porte-marteau"
+},
+"support-cle-choc-domac": {
+"u": "https://www.leroymerlin.fr/produits/support-magnetique-pour-cle-a-choc-domac-97668417.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",
+"n": "🔧 Support magnétique pour clé à choc"
 },
 "roues-50mm-frein": {
 "u": "https://www.leroymerlin.fr/produits/4-roues-pivotante-sur-plaque-diam-50-mm-avec-frein-82629525.html?at_medium=Affiliation&at_source=affilae&at_campaign=oz&ae=1666",

@@ -14,7 +14,7 @@
   "taille_ko": 31,
   "page": "https://www.leroymerlin.fr/produits/pistolet-a-peinture-haute-pression-wagner-hea-control-pro-250r-550w-79541924.html"
  },
- "_le": "2026-12-28T09:33:38+00:00",
+ "_le": "2026-12-28T09:34:27+00:00",
  "chaux-hydraulique-prb": {
   "ok": true,
   "taille_ko": 46,
@@ -1006,22 +1006,22 @@
  },
  "frigo-americain-valberg-529": {
   "ok": true,
-  "taille_ko": 3,
+  "taille_ko": 10,
   "page": "https://www.electrodepot.fr/refrigerateur-americain-valberg-sbs-529-wd-d-x742c2.html"
  },
  "four-pyrolyse-valberg": {
   "ok": true,
-  "taille_ko": 3,
+  "taille_ko": 24,
   "page": "https://www.electrodepot.fr/four-chaleur-tournante-valberg-mfo-70-p-x-cd-343c-v3.html"
  },
  "plaque-induction-valberg": {
   "ok": true,
-  "taille_ko": 3,
+  "taille_ko": 10,
   "page": "https://www.electrodepot.fr/table-induction-valberg-ih-4-tb-2hfzs-007c2.html"
  },
  "lave-linge-valberg-7kg": {
   "ok": true,
-  "taille_ko": 3,
+  "taille_ko": 19,
   "page": "https://www.electrodepot.fr/lave-linge-frontal-valberg-wf-714-a-10-w180c.html"
  }
 }

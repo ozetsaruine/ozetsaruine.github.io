@@ -320,6 +320,12 @@ html.lt-off #lt{display:none}
 #lt .lt-vignette{position:absolute;left:8px;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;object-fit:cover;display:grid;place-items:center;font-size:24px;background:#FBEFB4}
 #lt .lt-plus{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;border:0;background:transparent;cursor:pointer;display:grid;place-items:center;color:#1C1D1F}
 #lt .lt-plus:hover{background:rgba(0,0,0,.06)}
+/* Lien avec une grande image au-dessus (option « lt-avec-image ») :
+   <li><a class="lt-lien lt-avec-image" …><img class="lt-image" src="images/liens/….webp" alt="…" width="…" height="…" loading="lazy"><span class="lt-texte">Texte</span></a><button class="lt-plus" …></li> */
+#lt .lt-avec-image{flex-direction:column;align-items:stretch;padding:0;border-radius:28px;overflow:hidden}
+#lt .lt-image{display:block;width:100%;height:auto;aspect-ratio:8/5;object-fit:cover}
+#lt .lt-texte{display:flex;align-items:center;justify-content:center;min-height:62px;padding:8px 56px}
+#lt .lt-avec-image+.lt-plus{top:auto;bottom:11px;transform:none}
 #lt .lt-pied{margin-top:auto;padding-top:40px;font-size:13px;opacity:.75;text-align:center}
 #lt .lt-toast{position:fixed;left:50%;bottom:max(24px,env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:#1C1D1F;color:#fff;padding:10px 16px;border-radius:999px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none}
 #lt .lt-toast.on{opacity:1}
@@ -340,7 +346,7 @@ html.lt-off #lt{display:none}
     <ul class="lt-liens">
       <!-- Lien partenaire : xTool (collab c-xtool). Contrat : lien en bio 7 jours.
            Apparaît tout seul le 06/01/2027 à 12h (publication de la vidéo), affiché jusqu'au 13/01/2027 inclus -->
-      <li data-debut="2027-01-06 12:00" data-fin="2027-01-13"><a class="lt-lien" href="https://social.xtool.com/4AQSjAu" target="_blank" rel="sponsored noopener" data-collab="c-xtool" data-goatcounter-click="lt-xtool-offre-hiver"><span class="lt-vignette" aria-hidden="true">🪵</span>xTool&nbsp;: jusqu'à -57&nbsp;% avec l'offre d'hiver</a><button type="button" class="lt-plus" data-partage="https://social.xtool.com/4AQSjAu" aria-label="Partager ce lien"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg></button></li>
+      <li data-debut="2027-01-06 12:00" data-fin="2027-01-13"><a class="lt-lien lt-avec-image" href="https://social.xtool.com/4AQSjAu" target="_blank" rel="sponsored noopener" data-collab="c-xtool" data-goatcounter-click="lt-xtool-offre-hiver"><img class="lt-image" src="images/liens/xtool-m2.webp" alt="La machine de découpe laser xTool M2 en train de découper un motif oriental" width="633" height="402" loading="lazy"><span class="lt-texte">xTool&nbsp;: jusqu'à -57&nbsp;% avec l'offre d'hiver</span></a><button type="button" class="lt-plus" data-partage="https://social.xtool.com/4AQSjAu" aria-label="Partager ce lien"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg></button></li>
       <!-- Lien partenaire : Probreeze (collab c-probreeze), affiché une semaine : jusqu'au 27/11/2026 inclus -->
       <li data-fin="2026-11-27"><a class="lt-lien" href="https://upf.ai/hr79jduy" target="_blank" rel="sponsored noopener" data-collab="c-probreeze" data-goatcounter-click="lt-probreeze-deshumidificateurs"><span class="lt-vignette" aria-hidden="true">💧</span>Les déshumidificateurs probreeze&nbsp;: -12% en passant par ce lien</a><button type="button" class="lt-plus" data-partage="https://upf.ai/hr79jduy" aria-label="Partager ce lien"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg></button></li>
       <!-- Lien d'Oz : le site classique -->

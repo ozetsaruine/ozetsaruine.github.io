@@ -1,5 +1,5 @@
 {
- "le": "2026-12-28T09:31:59+00:00",
+ "le": "2027-01-01T06:48:16+00:00",
  "total": 122,
  "ok": 8,
  "ok_non_verifie": 114,
@@ -192,7 +192,7 @@
   {
    "etat": "ok_non_verifie",
    "code": 403,
-   "final": "https://www.darty.com/nav/achat/accessoires/connectique_informatique/alimentation/belkin_cv_100w_usbc_2m.html?eaf-publisher=awin&eaf-name=generiqueaff&eaf-creative=chargeur-belkin-100w-dartygeneriqueaff&eaf-creativetype=1x1&eseg-name=AwinID&eseg-item=3130302&dartycid=aff_3130302_generique_awin&sv1=affiliate&sv_campaign_id=3130302&awc=7735_1798450312_cc27ee7d050c40adcab0002c440f2244",
+   "final": "https://www.darty.com/nav/achat/accessoires/connectique_informatique/alimentation/belkin_cv_100w_usbc_2m.html?eaf-publisher=awin&eaf-name=generiqueaff&eaf-creative=chargeur-belkin-100w-dartygeneriqueaff&eaf-creativetype=1x1&eseg-name=AwinID&eseg-item=3130302&dartycid=aff_3130302_generique_awin&sv1=affiliate&sv_campaign_id=3130302&awc=7735_1798786089_edfaf8ffd65b25b1520171675c381c55",
    "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
    "id": "chargeur-belkin-100w-darty",
    "nom": "⚡ Chargeur USB-C 100 W Belkin",
@@ -202,7 +202,7 @@
   {
    "etat": "ok_non_verifie",
    "code": 403,
-   "final": "https://www.darty.com/nav/achat/accessoires/connectique_informatique/cables_reseau/accsup_cab_rj45_2m_wh.html?eaf-publisher=awin&eaf-name=generiqueaff&eaf-creative=cable-ethernet-rj45-dartygeneriqueaff&eaf-creativetype=1x1&eseg-name=AwinID&eseg-item=3130302&dartycid=aff_3130302_generique_awin&sv1=affiliate&sv_campaign_id=3130302&awc=7735_1798450312_0b4a94a564901199b2b1585b0f44037c",
+   "final": "https://www.darty.com/nav/achat/accessoires/connectique_informatique/cables_reseau/accsup_cab_rj45_2m_wh.html?eaf-publisher=awin&eaf-name=generiqueaff&eaf-creative=cable-ethernet-rj45-dartygeneriqueaff&eaf-creativetype=1x1&eseg-name=AwinID&eseg-item=3130302&dartycid=aff_3130302_generique_awin&sv1=affiliate&sv_campaign_id=3130302&awc=7735_1798786089_89a3ae568dba4f347855dd8127ad658f",
    "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
    "id": "cable-ethernet-rj45-darty",
    "nom": "🌐 Câble Ethernet RJ45 2 m",
@@ -531,7 +531,7 @@
   {
    "etat": "ok_non_verifie",
    "code": 403,
-   "final": "https://www.manomano.fr/p/mortier-de-jointoiement-mapei-ultracolor-plus-100-sac-de-2kg-50069337?model_id=72384258&sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1798450315_d1ab35f37cedc10dfcdc7a0130227abd&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
+   "final": "https://www.manomano.fr/p/mortier-de-jointoiement-mapei-ultracolor-plus-100-sac-de-2kg-50069337?model_id=72384258&sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1798786092_98b7610c7292480d9e8bad6848672e31&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
    "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
    "id": "joints-terracotta",
    "nom": "🟤 Joint de carrelage terracotta",
@@ -621,7 +621,7 @@
   {
    "etat": "ok_non_verifie",
    "code": 403,
-   "final": "https://www.manomano.fr/p/sikaseal-180-mastic-joints-salle-de-bain-gachette-200-ml-couleur-transparent-66513144?product_id=222372993&sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1798450316_fae128076e1228fd32c611fad90b6061&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
+   "final": "https://www.manomano.fr/p/sikaseal-180-mastic-joints-salle-de-bain-gachette-200-ml-couleur-transparent-66513144?product_id=222372993&sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1798786092_836357db9c77e785f21ba5763e0fa580&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
    "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
    "id": "mastic-sikaseal-180-gachette",
    "nom": "🧴 Silicone salle de bain à gâchette",
@@ -801,7 +801,7 @@
   {
    "etat": "ok_non_verifie",
    "code": 403,
-   "final": "https://www.manomano.fr/p/antirouille-biosource-incolore-owatrol-rustol-owatrol-92-biosource-1-litre-88267098?sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1798450316_20891a1a65c10393a394c7ef0d1f731b&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
+   "final": "https://www.manomano.fr/p/antirouille-biosource-incolore-owatrol-rustol-owatrol-92-biosource-1-litre-88267098?sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1798786093_008f1c34a990ea8b5925326fdb1b5b06&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
    "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
    "id": "rustol-92-biosource",
    "nom": "🛡️ Stop rouille incolore",
@@ -840,7 +840,7 @@
   {
    "etat": "ok_non_verifie",
    "code": 403,
-   "final": "https://www.manomano.fr/p/xs01-m-detecteur-de-fumee-intelligent-interconnecte-88071136?model_id=93654768&sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1798450317_bce7ec74742dc8b0d4dce79eec971df4&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
+   "final": "https://www.manomano.fr/p/xs01-m-detecteur-de-fumee-intelligent-interconnecte-88071136?model_id=93654768&sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1798786094_914d7473065f5eda902ffd5144fce8d5&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
    "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
    "id": "detecteur-fumee-xsense",
    "nom": "🔥📲 Détecteurs de fumée connectés",
@@ -970,7 +970,7 @@
   {
    "etat": "ok_non_verifie",
    "code": 403,
-   "final": "https://www.manomano.fr/p/pistolet-cartouche-ryobi-rcg18-0-18v-oneplus-sans-batterie-ni-chargeur-62145454?model_id=65182413&sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1798450317_d8c5c686eea72ab10d3db03865d45932&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
+   "final": "https://www.manomano.fr/p/pistolet-cartouche-ryobi-rcg18-0-18v-oneplus-sans-batterie-ni-chargeur-62145454?model_id=65182413&sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1798786095_eeb19a891cacece7baf421c6c2788bc7&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
    "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
    "id": "pistolet-mastic-ryobi",
    "nom": "🔫 Pistolet à mastic sans fil",
@@ -990,7 +990,7 @@
   {
    "etat": "ok_non_verifie",
    "code": 403,
-   "final": "https://www.manomano.fr/p/laser-vert-360-ryobi-25m-de-porte-rb360gll-52000564?sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1798450318_361e436a6f068b8196582fd8525c7bcd&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
+   "final": "https://www.manomano.fr/p/laser-vert-360-ryobi-25m-de-porte-rb360gll-52000564?sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1798786095_17077f52cce31c738267e5a124ff2c05&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
    "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
    "id": "laser-ryobi",
    "nom": "🟢 Laser vert 360°",
@@ -1040,7 +1040,7 @@
   {
    "etat": "ok_non_verifie",
    "code": 403,
-   "final": "https://www.manomano.fr/p/ryobi-85421052?sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1798450318_39ffd0eb235c6e7ac1a5df65a46f1e3e&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
+   "final": "https://www.manomano.fr/p/ryobi-85421052?sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1798786095_6cf6baa88e1cbb5ee4ef3aedbafd708f&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
    "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
    "id": "visseuse-chocs-ryobi",
    "nom": "🔩 Visseuse à chocs sans fil",
@@ -1090,7 +1090,7 @@
   {
    "etat": "ok_non_verifie",
    "code": 403,
-   "final": "https://www.manomano.fr/p/ryobi-meuleuse-dangle-600-w-115-mm-2583094?model_id=2583094&sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1798450318_8b45779f6aea9c5ecb9477a0a6e8cb53&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
+   "final": "https://www.manomano.fr/p/ryobi-meuleuse-dangle-600-w-115-mm-2583094?model_id=2583094&sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1798786095_5885b3377e07e1be8120af518b84eef9&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
    "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
    "id": "meuleuse-ryobi",
    "nom": "⚙️ Meuleuse d'angle",
@@ -1110,7 +1110,7 @@
   {
    "etat": "ok_non_verifie",
    "code": 403,
-   "final": "https://www.manomano.fr/p/aspirateur-main-ryobi-rhv18-0-18v-one-plus-600ml-sans-batterie-ni-chargeur-62304899?product_id=79070529&sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1798450318_b7c8bd636bcbcc6b4f7eb5fffbd546a2&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
+   "final": "https://www.manomano.fr/p/aspirateur-main-ryobi-rhv18-0-18v-one-plus-600ml-sans-batterie-ni-chargeur-62304899?product_id=79070529&sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1798786096_1d9bf1767fffced06a42c40399000aca&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
    "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
    "id": "aspirateur-ryobi",
    "nom": "🧹 Aspirateur à main sans fil",
@@ -1120,7 +1120,7 @@
   {
    "etat": "ok_non_verifie",
    "code": 403,
-   "final": "https://www.manomano.fr/p/rc18150-250g-pack-chargeur-ultra-rapide-5a-2-batteries-lithium-18v-one-5ah-237839677?sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1798450318_c460851ee87464b69fd926afbf9c7fa2&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
+   "final": "https://www.manomano.fr/p/rc18150-250g-pack-chargeur-ultra-rapide-5a-2-batteries-lithium-18v-one-5ah-237839677?sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1798786096_08ba5992a46f4f724341ba7c884b513f&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
    "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
    "id": "batteries-chargeur-ryobi",
    "nom": "🔌 Chargeur + 2 batteries 5 Ah",
@@ -1140,7 +1140,7 @@
   {
    "etat": "ok_non_verifie",
    "code": 403,
-   "final": "https://www.manomano.fr/p/respirateur-reutilisable-couverture-integrale-16-en-1-respirateur-a-vapeur-organique-pour-la-peinture-le-polissage-le-soudage-et-autres-protections-de-travail-74634911?sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1798450319_d9eca53ce1812021ec36864e9d14fa83&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
+   "final": "https://www.manomano.fr/p/respirateur-reutilisable-couverture-integrale-16-en-1-respirateur-a-vapeur-organique-pour-la-peinture-le-polissage-le-soudage-et-autres-protections-de-travail-74634911?sv1=affiliate&sv_campaign_id=3130302&referer_id=687217&awc=17547_1798786096_543dceca848469ba9b862f755b1032de&utm_source=awin&utm_medium=affiliation&utm_campaign=Awin_Affiliation_FR_ozir_off_3130302",
    "detail": "redirection d'affiliation OK, page produit non vérifiable (le marchand bloque les robots)",
    "id": "masque-respiratoire-integral",
    "nom": "😷 Masque respiratoire intégral",

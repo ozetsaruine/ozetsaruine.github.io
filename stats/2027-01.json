@@ -1,0 +1,23 @@
+{
+ "jours": {
+  "2027-01-01": {
+   "v": 9,
+   "p": 9,
+   "c": {
+    "nav-ios-tente": 1,
+    "nav-ios-accepte": 1,
+    "nav-ios-refuse": 1,
+    "autre-lt-site": 1,
+    "item-chaux-hydraulique-prb": 1,
+    "item-ragreage-prb": 1,
+    "item-rustol-92-biosource": 1
+   },
+   "s": {
+    "Accès direct": 4,
+    "Instagram": 3,
+    "ig": 1,
+    "YouTube": 1
+   }
+  }
+ }
+}
